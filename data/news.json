@@ -1,6 +1,854 @@
 {
-  "updated_at": "2026-11-28T20:59:45.093843+00:00",
+  "updated_at": "2026-11-29T02:04:39.993152+00:00",
   "source": "Google News RSS; broad Persian and international searches without a fixed date limit",
-  "count": 0,
-  "news": []
+  "count": 121,
+  "news": [
+    {
+      "title": "ویدیو| خلاصه بازی تراکتور ۰ - ذوب آهن ۲/ فریاد اعتراض در تبریز! - خبر ورزشی",
+      "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPbkVFTGxTTi1BYWRCX1FmZGszUEJDWS1XSDdtRWwyTTJ1R0pJLTEtdUhyQnBvbENHRjJRMnRsbExvWGVYcnBWc29HRDJNcGxMa3V6bmRVTnJhT19JU01HeENuenlneWNNX21JUFhPXzMtY3p2eWZYdHBSVWNkazdFQjZfYnV0RmE5c1BwejhMRXIzZ1BPd3RTa2pLd0RoTmR6TzM3YXZVbm5lRXhNcktLN2FIS2FWbTMtQWJONE1JNENnZldSMi0wSTd2aE5heDY1b0dpelVXVlhmQTNIR0otU2JadmVQUnctSWhGU3VPcVFGbWxjXzExTGxqRnZmdEttNnRnQ3RfR21yVHdsMUxmM2hwZkM4dDQ4cm1jbVNERGhZbmYwUUplSkVFbkJKME9HaU1ZMA?oc=5",
+      "published": "2026-11-28T21:46:05+00:00",
+      "source": "خبر ورزشی",
+      "description": "ویدیو| خلاصه بازی تراکتور ۰ - ذوب آهن ۲/ فریاد اعتراض در تبریز! &nbsp;&nbsp; خبر ورزشی"
+    },
+    {
+      "title": "دریافت 11 گل در 5 بازی اخیر؛ قهر عجیب تراکتورِ نکونام با کلین‌شیت - فوتبال ۳۶۰",
+      "link": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxQSlByT3Q4bnRxd1g1YUdfS04tcnJxRHhyOWNYT3BjdU5XcG14Ync5YTdtQ3J2QTFZbjRrZmZDSlNkdkpOY3A0RUtWX2gzQ2Y3UGZCZFZTZUpXTjRrazBwWXpXenFOMWpzbVU4Z2lKbnd5SG9FVnJrazZFRW5CRDFrc0Z4N0s5SlNzYUFvel9SdEpmM3BHNkFkbXpDdUp1Sm9RaU1Ob1JwRlVLeERXOU5IWjJpS1pQdHNvV3BlSmQzZkV2RVVZdklIcjFqcVBhMEFoQjB1UkVnX1BUa21MdlI5ZFh0MzYyMEN6S0RSc09LUUJzRXhXRWVaWm0ybVRUQTJtZXhCUVJ0TVhBRTlIbkdnRUgxaGZSTlJFMXBCSFI0YUx4eFNoZXBybDdubGxGV2NFanlzSkVkeHlJXzFKZng1V1Y4aDAzdmZqYk1hZE5KWHBqVmVRdTlWZUZvLWV6VjhDbkg3UXFQQXE4bW1HUWRfQWVOSmFXNmpoWWtVYUJPQkM5WGVWdzdWZHNfd0FtOERwWDNtcU8tcVhCRFplR214aUdidmE2Z3pIRm5qNnJFV0tkT21aQzJGTUhCVjFreTlzOXc5N0w2aXNmc0RuVThqY3BxalZPTkt0WEhjWm5TSnZYclhoRWZ0dS1ua1huQWdfSU1EVw?oc=5",
+      "published": "2026-11-28T19:30:22+00:00",
+      "source": "فوتبال ۳۶۰",
+      "description": "دریافت 11 گل در 5 بازی اخیر؛ قهر عجیب تراکتورِ نکونام با کلین‌شیت &nbsp;&nbsp; فوتبال ۳۶۰"
+    },
+    {
+      "title": "تیر خلاص ذوب آهن به تراکتور،؛ یک گل، یک خاطره و یک قانون ابدی! - خبر ورزشی",
+      "link": "https://news.google.com/rss/articles/CBMizwNBVV95cUxOTGhzR2xCTXdNSmM1cnVrQTQ1bUVsX3NFWmhfVE5wM0thWHdTV0lwcFI1Z0dEY0VuMEM5QjNjY0tTMU1zOGp6aWRLczNmUF8wQWFQeXRad3RSSDd6UzFPSGxvTUNEN2NTM1BMQXJxWDRhSzhyQmxpWWxrMUUzV0VDUmIzZ0ctZ2thLXNPR2tGU19CaTVFV1ZFbkNsOWt1VEdZdUdLQWdEZ0hXTXhHb3NiVHQ1aEFva0xkaGpDSUFkUnZEbnh4cHhJdDZoWF9jcVBaOUhsRTJ5RDA4MXo2c00ycEtiNkl2Wm5yVDg2dGg2MEV0VkFaVEJ0RkxHOUI0SldXRTVMNnVaaXgwZFJZT0R5Z1JxRU9CaFVOaXdmOGFia0xyaURkWVduS1NlVXBUZ2ZiZmxIbG01RnVTSldQOXpjdzVJUWZjWWJ3cENESlhTUVpUUktuZWJHZXRZSG9xUlZwVVFOS0QtNjdBMmF0RzZQQUpfVjQydnpHNHNwYUdhd0FYNW1TQWpwd0FHbS10eGdVWndzWnJEZTQybm5OTy1YeEVjRlhhRWVPMkdUTVVCellXbjE0emZFczZtU1ZLZUtvZlYwOTlkZEtHTmtNV1lv?oc=5",
+      "published": "2026-11-28T15:44:59+00:00",
+      "source": "خبر ورزشی",
+      "description": "تیر خلاص ذوب آهن به تراکتور،؛ یک گل، یک خاطره و یک قانون ابدی! &nbsp;&nbsp; خبر ورزشی"
+    },
+    {
+      "title": "تیر خلاص ذوب آهن به تراکتور؛ یک گل، یک یادگاری و یک قانون همیشگی! - ساعت 24",
+      "link": "https://news.google.com/rss/articles/CBMixgNBVV95cUxPaEJFMVU5a243TmRhTlhMNkdLOF9UTHJMMVlBd0JzV3Y4dlAxRUw5c3hITzI3eFFDcUtWU3FUaktBYjlXT0VqNW0wa1YyX3o3LVl6dWxqX3dPSlNFeGNZaGlDQWFIUHlVZkI2cEh2anRTdF92TVEyZWp5OWl1R0dJNkVKYS1IcUF3QmhGSU0xb3lQX0lHVWpsWnloblVzRlU5VUxEd2Q0a2dRejQ5UDRHaEtiN1I1aXM4eUF5aEhfT1VmNEF6cExqdFV4VFVjd2hYU2VQQXpyNXo5NGY4eFlJYndrNFNaY29GT3pjZUF5M2lQNUFpSm50TXdaMGhKdl9FeFNYNzFrMFRWcjdLelkzQVR2eHJCQzFKTE5FRTF6ZlNuOGluX1M3RDhzUDNycWVDdE1scy1fY2xxdkV4RklhbG5BZ2RVTHBIRnljaWFUc0hJdzBJUVRGZVhJajJpeTJacksxRkJ5R1F0VEhMTFdZNTRXbmVWYWJzSnEzM2ducHhaeFFtYUZPNkRaSW9YSXQzOGM4ODQ3VmtfRFdLcTQwSGRLNkhUcXVFdWxfcWotLTZWNUhvclJRelVhRjdpSlNweDBCYlJ30gHLA0FVX3lxTE02MGFSeENNZXVOWWRQMFF3Y2tILU9jdW5Ed2ZKaTkzQkZfTF9hR1d5R0FUeHJWSDBwT1FzNGNWNDQ3cEtfelhxdDFWZktFU2toblotVjY2QjVud1RlRjRLMmYtOWY3QTIwQjRjMmVyUXdiSnBTZDF1enYtY3RCMkstY2xDcnlWMEVtVDdhVlpWdHJUSjIzNldEZGxLSlRHeTYxYnlwVjdTVGZsSmMtZ0hUT0NuRHJTd09pZFdHcHpMVnVnX2lZeUFNcnpENjZIZVh1LUVVSnE1eTEwZlVWTUxzUlhwVXp0WkJNaERXS2VWblFDZmE3UG9wOWpXTXJPLTNWZFlwUmtCRjBBTmtTTEE5UWJubG5ENUNQay14N2U1a2RVZFBibGxYQkRxakVaT20wTXNSWGpwM0RFTG83aUgtRXdjWlZ3UzdzdG5GU2VLd29jX1E2Tng3UFYyMVl3YjdMMTcyTms5R0J4MzdQZHktVUh1ZTRjbjc2a3BKRTBKamlPYkFSUm9JNXBLdWxzUnpQZ0JwaEJCNy1jdVZlSmZsaks2bGlwY0lwcDk3R1NTU1IxcjQxX2Ywalp0ZFQwZmx2c3ZJWWRhZzNRQQ?oc=5",
+      "published": "2026-11-28T15:43:06+00:00",
+      "source": "ساعت 24",
+      "description": "تیر خلاص ذوب آهن به تراکتور؛ یک گل، یک یادگاری و یک قانون همیشگی! &nbsp;&nbsp; ساعت 24"
+    },
+    {
+      "title": "استارت تغییرات در تراکتور؛ بازوبند کاپیتانی برای دنی هم شگون نداشت! - شهر خبر",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Mb0xZLU9UbDN2MHI3UWhRQzMwMkVuZnlNSjI3YUJTaDU4SFBHcWdrWW9DOUJoSmQyb0MyNjd6WUNpSFJ0MFJtb25NUU5jdTVqaURYYVJMZ0NXYkQ1bGc?oc=5",
+      "published": "2026-11-28T15:22:00+00:00",
+      "source": "شهر خبر",
+      "description": "استارت تغییرات در تراکتور؛ بازوبند کاپیتانی برای دنی هم شگون نداشت! &nbsp;&nbsp; شهر خبر"
+    },
+    {
+      "title": "خلاصه بازی تراکتور 0-2 ذوب آهن - فوتبال برتر",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPdHJFLU13dXhFMmtKVnlKUWJzdGRwZktHX2YyeUlNRlM3TkVENERIQTFzUk5jdnJhdXhYbFVGR3VJZExBV3RYRFNtRjliVm9aOXJIYXBzTDctQy1DX05hSmRmWS00Vk1DWlFpS29hSFN6ZnBwQXE0WVY5MVZPeFVJWkJFYjQ0ZU1yOTFUMTBSNVR1NlpDME1URHlFU2pfRDZzS0xVXzBCaUV0VFVEVHo0ekVURV95Mm9MTURQTXQtbjFoZEpTVjNmb3A4Z0YtX2lXRWxHeGRIVllMSXhYb3U2ZktlVTBuS1ZRWGpuRjRBZlZxNDczNW9YM1RmXzXSAT9BVV95cUxNV1d2ay01QXppQUtfZEYxZWlCcW5qVGZSNThzXzIwVEZiVFUzWF9rVlRGY0hQQVAyeDMtaEhEMU0?oc=5",
+      "published": "2026-11-28T14:56:07+00:00",
+      "source": "فوتبال برتر",
+      "description": "خلاصه بازی تراکتور 0-2 ذوب آهن &nbsp;&nbsp; فوتبال برتر"
+    },
+    {
+      "title": "تراکتور صفر - ذوب آهن 2؛ تراکتور در خانه غافلگیر شد+خلاصه بازی، گل‌ها و حواشی - پارسینه",
+      "link": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxPbmxFVFZ4YTZIZmt1SkQzNVNUZnZiVHpMZUp6X01XR2N0NF9mcF9EcHVUdE1yYUZXTFEwTUpzNlpySHFTUGUtZ09uVE16ZHZxX0o1RUNUXzgyZGhCSzM1OGJMNUFKd2dlSnBTRVpGeTJCaGtfeXctMHBNRXR5a2lvVTRjNzBhNzZTZkh2cTVrUl9LSWc0NE5tbVVUc3lodC1zbDlEeURyZ0xyZFlHU2NSRlhnM1dzMGF4LXMydElXZERFRjNjbWlHNnRwcTRyMUYxeUVxVGQzMUw1SGZWc005NkFqbUVyYm1xQ3owQjhkYkdQWkpXQ0ExZ2RwSVpuUW5KOVAxOHN0QzljTGRHZ0tIYnBkRE9IYTZGWnd4cDM1YVpHdDZoeEZOSnkwVG1kckdnQTNMUkFJd1FJRi1oNmVnc052N3duNDFmc0UwWlRkNVZ3MlYyRWphTU9LTlF6bnkxc1o3VVE1WmV0S3E5LWFrd2tWWGktVmJkUVl1NGlFNDVDY0hYdTZBMVYyUlM2Sk50bXdSanZOUjlMZi15cTdCSUJSQUdGUDNmWnNSRFFxWDJxV21Hb215RThIbUgxeXlBYTVXQ3pPeVBLek81dVVGd2hvWnJPUGlqeFhFME1ZUVVlLXltVERGY3BLdXNtOFU0UmlhTkR0REprMUFaTnBVQVgxM2xiN2JCQXVvdC1BWlFSQ2VhWlZHQ3ZBMWV3dnhUaFlBZjBnV3NkYnBWaDg2b2YwZ1hyUWYtU1dKTktfNTNDYWVvS0ZFMjlaczJGR3hYd2xmOUpYTGVpMXBwdTNn?oc=5",
+      "published": "2026-11-28T14:41:35+00:00",
+      "source": "پارسینه",
+      "description": "تراکتور صفر - ذوب آهن 2؛ تراکتور در خانه غافلگیر شد+خلاصه بازی، گل‌ها و حواشی &nbsp;&nbsp; پارسینه"
+    },
+    {
+      "title": "تراکتور در یادگار امام تسلیم ذوب‌آهن شد؛ هواداران علیه نکونام شعار دادند - vista.ir",
+      "link": "https://news.google.com/rss/articles/CBMitwRBVV95cUxOb1J6TzNNT0tKbmZhYVlfUXBwTU1odUNza21ZRVlRdDRUUnJWMWFGYjYzSDVSaXp1NWRQVjA0MzdJc2NwSG1JOXAyTlNQY1N0cEpoZGNpUldUa0VDcFZ1QWVGZGFSUUlqSTZ5c1BjbXZ2eHN5TXI0Q180RzlBODY2NWpTRUhGeDdaNVU5Y3FlQ1NlZVlzRjUwYVYwRUVNVm4wM1NzMnpxRE5NRUZvdThoU291ZTRCM1Rydmd6Z1BOODRPcmNsTXJ2M2lNeEl3b2RIcG51NFRSZGcxQUQ3UDIzdDVYM0dFd1Y1OTdIWE5kNUZhWGhZbWhSaXA4elZwdkE3YTk3VkdRblpMU0JWdDdFMW9aQ2d3M2tpdlloSGgtS2ZfR0hkbEduTFRNXzREOHQ2Q3ZwR2xrVlhWMmlSUVd5OGpwTFhBNWpVZEIyVm43U0Q2aFI2VlYtb0p5Sm9kZDl2NmIxVzUyMWhnR1FaeDEwWThzSGxnRlhJcVBvbko0LThsZHl6MEdlU3JQZTNFR1RfUktSNlFqM3J2VGhESTVvc0ZhdFNjeTZaME1mWDVQVkpYaXEwUnRYTzdNdmpsY1c2dFFOOHY3SVFIZmh1U2RLeWkzOVBnVmRfUy03bVZoWlR6blFXN2Q3WHFsNWZWVEdlSkVTaTdSdl9ySkhId2NOdVNGYlNyTFlMQ0tiYWpLQ1hlb1ROaVdYUy1icjlwcDJtUXFQOGN5SGk2RFhqeXpDVUREbTRoV2c?oc=5",
+      "published": "2026-11-28T14:40:16+00:00",
+      "source": "vista.ir",
+      "description": "تراکتور در یادگار امام تسلیم ذوب‌آهن شد؛ هواداران علیه نکونام شعار دادند &nbsp;&nbsp; vista.ir"
+    },
+    {
+      "title": "خلاصه بازی تراکتور 0-2 ذوب آهن - فوتبالی",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPejRKaXZqWDdCR215TS1kWU1ERUFlR2RPRUx0SXk4aXotanRsdVdUYVkwSVlkWmEtWWpZeUIyZ3VSX3JHalpLWUY1Nko1Q1pvQW5oQ252WFVra0RaMjE2RFZGQW40R3FveDE3U0t3b2hOV05MZXU2X09vVnQwY3RZeUthSUNxUXIwejBhSHM4TThRdU9nNjlTTHF6NkY3S01WTHk0ZmY1S0NrbWR0eVdpelRINU9FZnNPQ0E3WGVoR0lJa2dSazBUS2RpR1ZtS19pQ1ExN0hNQUQxUUxMeXNDNmJiWmZ4SWhJSllaUnM2Y2JGSWZQTnNNU0ZCNXEtSFdVX0Jfa0t5TQ?oc=5",
+      "published": "2026-11-28T14:21:48+00:00",
+      "source": "فوتبالی",
+      "description": "خلاصه بازی تراکتور 0-2 ذوب آهن &nbsp;&nbsp; فوتبالی"
+    },
+    {
+      "title": "تراکتور در سراشیبی سقوط؛ دومین شکست پس از فاجعه آسیایی - صبح فوتبالی",
+      "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxQSEJTaERPajVSbWRNNUJlaTFJamlOdFZELU5GY1ptU08xT2xNZHZEVnBibGNwODQyQm91anFWeG00VmpFUkJpOFhxd0pDdl9TTjN5aGhaSE9aSzVSMGZabTk0cG5sSGJCeWZ1cVRqdTBlMm1LRm1odGZvUGhPM0JRSjM4UUpxLV9sTUppUWFueXdXT0t2RndFeHBoTzZaYzczM2FydmgwQ01GZm9rS3hEUnI1ZkhvTld3UG16RG5kVDJpNWZNZEJxLVl0bFQtSFRuY05YWnEySHVudEdIclBoVHZFVmk5enVVdW9GYWtndWVKNlloRzAtNzVwSEZQWXc4TnNzZ05CSU5ZSnZ2WTZIc3FyVWhtQjdKWVE4V3RSZzg4bGpQMFBIOEFzV3R4eEF5ZWNzVHhnV3MtSm9Ia2tMcjZQNmt1bG1yb1lhUHlpc05yMnVwUWpvYWdpSkRRTEZJc2ZIMC1OcW1XSEVuWkFFa2dxMUgyeTV3bDlIODVDOWlBaENJX1k3ZWh2YmE1TmxpNEllc2dGSW1lT1c3MG1Xam9STXNWelZkN3BfTjNRd3NqTjBZS3JRd3lab3FNUQ?oc=5",
+      "published": "2026-11-28T14:09:53+00:00",
+      "source": "صبح فوتبالی",
+      "description": "تراکتور در سراشیبی سقوط؛ دومین شکست پس از فاجعه آسیایی &nbsp;&nbsp; صبح فوتبالی"
+    },
+    {
+      "title": "خلاصه بازی تراکتور ۰-۲ ذوب‌آهن؛ بغض ربیعی ترکید، چه اشتباهی کردید! - فوتبال ۳۶۰",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPUzk2aVJ5Q1p2QUY5SmxfTEJUYVc4a1dWMG94blk2cXp5XzlKRmtpSmZoN2pzSHVuVkRRWlp4cnNUQWQ4dFFzeGZrVUp4SXhVellfWDFDandYeVNmajhRTXBId2poVlJnMVZkVy1adFZvNHR1TWd4R19HV3ZTcEdWb0tyUWFpMGdzNWRuV1JZLW1LV3dMNTVGaW5QVFhocm1YMlVMWlk3OGRHYk43RnZFa2ZwdW10WEtra21HQkd5aWxIQ3RBU0JkeE1CV3FfTC1COWsxZTBRa0pmV2RLa0hQa1A1Z2wzOHJLNmc0Tmp4al9uREVVN1VQOE9IdjdLZjBzWTk4RHU5Y09HZS1t?oc=5",
+      "published": "2026-11-28T14:01:25+00:00",
+      "source": "فوتبال ۳۶۰",
+      "description": "خلاصه بازی تراکتور ۰-۲ ذوب‌آهن؛ بغض ربیعی ترکید، چه اشتباهی کردید! &nbsp;&nbsp; فوتبال ۳۶۰"
+    },
+    {
+      "title": "تراکتور ۰ - ۲ ذوب آهن؛‌ اولین باخت خانگی با طعم حیا کن رها کن - فوتبالی",
+      "link": "https://news.google.com/rss/articles/CBMivwNBVV95cUxQSC1sNkl0dktVMDl5X01seXFaSDYtbTliM1F3aElTYXY4RFdaWmdiMW9QbjVlZkx5ZkV6U3Q4azRwSF9QQVJ1QlpuSEtaVlNIRTU4c3dDTDMzdTEyWkxvUTNMQTZhdjF2NDZKOWlvaTFFMUhFMGQ5d0FzdGsyQVJKVkRkLTlyc0huc0ViYVZFOFJFdjVGMjlSZ29ja0Q0SUlBOHE0XzlBWVp1WDQ5andWZ2ZuTUIyR0IyX0hyRDA2S0hzb0hENk9FX0luVHJxZUxmUFNNWDZMTU5uZy0zbUNlMkdQSlBGbnhWXzNkMXotUThhTmplMEx4OUpSOXczVC1KNDJLWGRWWUhBYmFFOUxYUkFuUThXM1l1a0piRktYcXp6MGY2bDlRY2JhMG5sT3FKMkw1dFVhamtaUHZSal9oc1paQlhqZWZLMk1YZExXRHlkai14TWxHbnUyN3J1SjdDeVRhemREZVUtV3g3ajZzeXBFYk1Ic0VyaXQ0eE1HUWJ1MXgxWlhWMUExS19ad0J5RkxYSDlTTDJ5Vnd4MHVlREpmVTg5RUIwak5JX0gtcV9IOThCZFpwbTdvMUdTNVnSAU9BVV95cUxQUHdFSk1ESzM1RHgyV1J0NGd5ZEFPMk9wSG1nbVNyV0dQMVZPSGs5Wkw1WThQS0lmSzdsSTN6R1N3S3NOZ0s5VS1NckVfZnpJ?oc=5",
+      "published": "2026-11-28T13:59:46+00:00",
+      "source": "فوتبالی",
+      "description": "تراکتور ۰ - ۲ ذوب آهن؛‌ اولین باخت خانگی با طعم حیا کن رها کن &nbsp;&nbsp; فوتبالی"
+    },
+    {
+      "title": "تراکتور 0-2 ذوب‌‌آهن؛ بغض ربیعی مقابل چشمان نکونام ترکید - فوتبال ۳۶۰",
+      "link": "https://news.google.com/rss/articles/CBMisANBVV95cUxPN2VTcXE4aGdDd19lblpvcVdqX2RNWlFuSlFmWHNqZjVUX3ExOUd1Q09icTBSV2hudzRuMzVOSDEwamkxV21Xb2JJSHNTYmo0cHB1Vjgwd3ozTDlfZERpaGE5dERKbG1RMkE4MmxpVTA0eE1Qd3BxQlRMQmgzY0gxdVVRekRrQkIwRUVobDlRRHctRVo3b3hhNDZxdUdRS0hEY3JLV3hURDJPMUdDcVFtU2xjOXVRYUVOSmd1TWRuSW5BVlJtejJSUHFIZUdWZUI0TUFYdDc1dTl5QThIZDgzVy12YzNsTm91Y2JJMHRkVDNVTTJMTTRzZDg2R0VRQjdCclZuWGVxTlpVX1RHdU9fUHlsY0E4bmFlMzBHM3Y2YjdUd0pISWNvZm9wemYwVDJPQ0VNeEVISElwYld2U3FYbGkzNjJjdlJVY2E4TUl0UlE0LTBGTG90WFVTSzhURmZ0NkRvcHJ6V1o4ZmpReDJDNjQzUVM0bzdmanhjOUxJbWlnTWF5aGpWT3ZQb0hsZ0hSeHh1LUpEblozWmhqckxnQ01WR1NyR1VlT19yLUl2eVI?oc=5",
+      "published": "2026-11-28T13:56:10+00:00",
+      "source": "فوتبال ۳۶۰",
+      "description": "تراکتور 0-2 ذوب‌‌آهن؛ بغض ربیعی مقابل چشمان نکونام ترکید &nbsp;&nbsp; فوتبال ۳۶۰"
+    },
+    {
+      "title": "باخت تلخ تراکتور مقابل شاگردان ربیعی - خبرگزاری مهر",
+      "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPN0ljUjdEdUxQZi04ZEx3NVJES3MzdHJtWENJY2tRVWxuMUl3dTNoWkZpT3ZzT19QYjBGZEljemNOZW9QY1JxS1o0Q3RiUThOdGpEWG9oa2JUVjFnMDZBUDRoS0ZBMURxN0V0WnRCZTd2ekYzNG1UcThRYTlTUUtZd2x2bGFqNTlzU3BsdWlxV2NCZ1dBSDdEbVRxX3FZNUJUMmRqS2RwNHJubFlibHFwcVNTZE5aeE1iVVk0YmVmVDl1SDhzam44TkJOR3RiQzV1SF81SzRZaFkzaWwyTGVzZWs0VFR1Skp6UUVRUkdHQlRIRDBJcG9VWElHYnVwRDZDS2pPUmpPMng0dFJFZ19CUmZrVjVpTnY2T2VOUnpsRUhVVHlXVEE0U3U3bzVzdw?oc=5",
+      "published": "2026-11-28T13:51:00+00:00",
+      "source": "خبرگزاری مهر",
+      "description": "باخت تلخ تراکتور مقابل شاگردان ربیعی &nbsp;&nbsp; خبرگزاری مهر"
+    },
+    {
+      "title": ":::Noandish.com::: خلاصه بازی تراکتور 0 - 2 ذوب آهن: حیا کن رها کن به نکونام هم رسید! (ویدئو) - نواندیش",
+      "link": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxQMlNZM0JWR1VkYzlvcURzdmt5T0FmZld1NVRwdUU0VW9mS1lMMXNKUDUybDNjWjVHSURKRzVmZkpGT1lyMlZfYkRLa2g0d193b0ZSWGJ1MVI0ZjM5a0ItakRBX1R5d3RNWWc3RFo3Mjd4MTduTFZ0N0ZuUjRUNHljelk0b1ZldEV3TlFUWkphWlFMYTMwUm80V1VvQTk1SFV5b3dRRGVKTDNKOGR3eWh3Z0g3a1h5dG5xUnVKS19GODZSXzNkT2NEUmhHYXhSTFpqejItTXh6ZHJ5WFg1X1B1bk93SnhkLXJMTmQ3ZzdXWTZSck0tXzMxOHl5Ukh4SlpXR3JzYTJtbXBIOTdleF82SlhVM3JSd3F2MUdCWnR2ODJNSHhyWGJuRU1EdmZ4RkFDWHZMWXYwd181bHFfV0tkMFYwa1lZN0pwV3FKV0htQ3F6aVplbjV6dnFVdTlpZ0h4dlRNdmhMVFpFdzVMMkM3VWNKZ0xlNVRvaW52S3hLQlBNcndiZmdncV9HQW5FSjQwZUlfaENod0p5aUpkZ25yZmx4Z0JKWVdvdzJfTFk4bEFWRDJ2TzJpZ3BWUkRwdW0wM01hXzJOQVNLaElsa1NaT2NxTGdEck55SlNjb2FtY3E4M0gyRVhLQ2dJQ3VSYTk0UGQwSHo3ZFNXMFk?oc=5",
+      "published": "2026-11-28T13:50:22+00:00",
+      "source": "نواندیش",
+      "description": ":::Noandish.com::: خلاصه بازی تراکتور 0 - 2 ذوب آهن: حیا کن رها کن به نکونام هم رسید! (ویدئو) &nbsp;&nbsp; نواندیش"
+    },
+    {
+      "title": "خلاصه بازی تراکتور و ذوب آهن/حواشی و گل‌ها - vista.ir",
+      "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNcVhhSnVYMFNDamhlbTMwVjFnNEZBdzAydWliN211V1RIanVOOVZHQjJhcmxkeTJQWElUT3FZeGRjd2lqU185cVJZVkRSMlBJZzAySUJBZ244UUxUVy05RkM1RGp3Umhrcl81OTFhcGZJMkhrRHBfTEVIX2xnZFF3V2lzV3VoSDlVWjFJbVFMb3paRHl6Zk9PenpRdVJmczk3NGJtSGJ3Q0ZmOEQyNFYtc1dwQjlRVHdlVGRFdDQ0bEZCUXBLZVpzXzlxVTNENkJtRXMyMUFhQmpUUHJYaEZCVzA0bHlieEM2NkUzZWVMM3dVSWtRY3NVWTZSOEJPYy1FdVFERW5Ld3hZRFBLcmpjMVExbG4wMjBCVHFOeUVyb0ROZ0N2dEJoeW1aTjBnN2NqM0FVeXBEcGpxZTV5cmxVT3FidzhZb0VybG0xSlVwaXBob1RPWnV4VjdVcw?oc=5",
+      "published": "2026-11-28T13:50:13+00:00",
+      "source": "vista.ir",
+      "description": "خلاصه بازی تراکتور و ذوب آهن/حواشی و گل‌ها &nbsp;&nbsp; vista.ir"
+    },
+    {
+      "title": "گل دوم ذوب‌آهن به تراکتور توسط محمدی - صبح فوتبالی",
+      "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPOXhMVllHd0RZU3paVDVQVllVV3ktSG1XZktDY2lDRllocDhkdV9aRnVzd0g1N3hVbDc1X1RmMlBIdzVwMVVvVDVsazhGYzZrVE53amROdTkzQUx6WDhBMHo1d2V5SXo5OTJ3TmtYeUxZX1ZWSjFXbjJQMXpLMV9uMFdzdGZMa0N0Y25mSGh3SC1yNlV1OEhiOWFsU1FPaGZlb0RwdkwzSmUza2ZtZWJzWm9qVW1aUTJrUllyTjlLWFU4Q1ZQSzVhZHNJMHFtc242VE9xQldWdFRDeFVZS0xFa2hxQXVGU1o5TV85S0IwT2NNdE9GX0FyN1dTUHJGZk5HWm5za2pWRHBmbHJ0MWNjZExoUlZQZFBxQndQLU5UaF9lNmIxZmRkMG54MmloVzBId0tabzQ3eU5RUU5jZmVmNkVsSQ?oc=5",
+      "published": "2026-11-28T13:48:20+00:00",
+      "source": "صبح فوتبالی",
+      "description": "گل دوم ذوب‌آهن به تراکتور توسط محمدی &nbsp;&nbsp; صبح فوتبالی"
+    },
+    {
+      "title": "خلاصه بازی تراکتور ۰ - ۲ ذوب‌آهن | لیگ برتر ایران هفته ۱۴ - صبح فوتبالی",
+      "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxOMllER2wtSkFKTVYyQnJQREsyUXpVRXI1Y2xWWi02TFNpNXVpQXdkTU1DQkJVOHZzYWVVNjNIdDQwWG1Bems4dU1VZHExTnE2NU1EcVhOZlJFM3BsdTdTYld6VUFIQ01vX1R4MlNnb2lXT3VnR3FjdmNZUm1vSWI5NFA1cUd5YnRtaWVfRmh1YnNibjhlODd6NXJ5S3JkMnBLb3kyYUtWMkRxRWRBNU1wV3hVZnJYdEhwNUh0YkxMLURZbmQ4cWhlLW1uVjAzaEQ3M1p3OG51MUYzdWUyeHdaTEM2TG94YjJRTDNhWmxpSkt2b2lrMkY0b2c2YjhjU0FOUXRyaVJXbU90V3hwdkJHRWJUSUFoZTBJNkpOUW5NQlhmT0hqMndLQUgtYTYwcWNraHRWdnNlTmFpMXpzY0VoSmFRc012ZEN6TWRkU0xsSjJiX1RpMkNibi1OYzJSajVaQUtpcWpFQy1xcmp2bU1aVFdJdEJiRzd6VThZTFJMckhEQnR0RUJkWEN0b3Axem5MZ3Z2RGhR?oc=5",
+      "published": "2026-11-28T13:44:15+00:00",
+      "source": "صبح فوتبالی",
+      "description": "خلاصه بازی تراکتور ۰ - ۲ ذوب‌آهن | لیگ برتر ایران هفته ۱۴ &nbsp;&nbsp; صبح فوتبالی"
+    },
+    {
+      "title": "خلاصه بازی تراکتور و ذوب آهن/حواشی و گل‌ها - rouydad24",
+      "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxORzg5bEppbXVSTkFVUTQtelVBdGtOcUdmeXUyZlJycnJlM2U3UEprYXB0NG1WUFRHdVhnNkFPa1h5TjFtOU9NVkEteVlUdzVJUmpqX3lsSC1lZGt0dlpxR0RwbzdvSFEwQ1VvaHB1cjJrUkFCYjlfZkFDUDNOZ1dYU1hKQllhcVRqbUh1Q0VrS2hYMXBYTU9Md1dUeURuV3o2SEtvb0lhZHFWWkVaUGhTUllqLVhyS29QTUlVM3B4djVkT3Bxc2V5bXUtZncwalRtOUdpNS1xY1FKdURHLXZuQ0FaLUhIV291cHFaay1FNDR2dlZMVnV5TUNQX1MzUkhHZ01yNVhyRGV0N3ZObjdXWlI4VEJhOVdWcmtPNUVKTDlkTjdSSVczVnNBNEpET2JZUWltaHk3dVhtYkdxSmxKS082YnZkdFZWRWtxcUpZdkNVTlJsWEdqWGt0MjdGbHhTY0RPczBn?oc=5",
+      "published": "2026-11-28T13:30:37+00:00",
+      "source": "rouydad24",
+      "description": "خلاصه بازی تراکتور و ذوب آهن/حواشی و گل‌ها &nbsp;&nbsp; rouydad24"
+    },
+    {
+      "title": "گل اول ذوب آهن به تراکتور را ببینید ویدیو|شرق - خبرپو",
+      "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxONDN3LWF0dTJ4RUNTaFZtQzI3RE9rUTBJT085dVRKdno4MWZkWlBtcTQ2cVU4N2ZZQjk3NUxOaElvaHBHSnVKUmVVZllNX01ITE9wX3Fvc2Fyem5jQzl6d201T3J3TmZPS2VaX3loMExBZXZZZ2ctaGo1aGZOTDRyeGpDc2Jiem5sb01uSl9ZNkRhYjdlZ2NBb0tVOGNicUxQVFBIWGhPMEN2NVkyUWtXZkM3ODBTUUFmYlZuVkUtU0dMYVQzbWFtRGxJMkVPVGExN2pVNS1IUGdmZzBhWWFQQ3hOdjJkdEgtOHVueWg3SjdJVExHQ3ZxRDN6QTBsMHVGWm52UVppNE5IaGpQSktBeXdWTjY3U3o1bWQ5Q29LbnYzNkhvNWxsUm1TekkzclYwUE5keFZsSFhTWWF4aEdJUE9XSV9Kdm5XejlwUTdNY2NaT0xhM2tJaUNuYTY2S1ZuMjJxS2Q5Wl9lM3VwTXByZTZjMzk0U1NRWlpiRS1wRERlMUQxand5YVJFcHIwMkJyYmJlTEwwelNEVFIwV0N5OUVjbHI4alpZdnBKelJGeU5wMlhV?oc=5",
+      "published": "2026-11-28T13:21:13+00:00",
+      "source": "خبرپو",
+      "description": "گل اول ذوب آهن به تراکتور را ببینید ویدیو|شرق &nbsp;&nbsp; خبرپو"
+    },
+    {
+      "title": "نتیجه‌هایی بازی تراکتور ۰ - ۲ ذوب‌آهن؛ نتیجه لحظه‌ای، گلزنان و اتفاقات حساس مسابقه - صبح فوتبالی",
+      "link": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxQbTZPUTFGVDJPNWR5ZVFRWHB2TkF3WmYya2RzLXgxekpxWWlQdHItNFlwd2diOGthM0RNZHJmWXBhR1owLUxUWVExVXRFdF9UUTNPdE1wQ3o5T2szcDBrSm5XMXJCVDBKMjgzZlJVb1doRlBSZ2gyTGUyMHViNTNjRjZyc25CdE15VDEybEJyVWdYRWoyMVQ5ZXpTbUVfSmxPYWpmUnp3ZXB2RnpsWjljZ0dHaldSdUpQMjRZaUFRSDdialVyOFNsWk9EWDRQS01LUnpZS0Mzemd1ZUJla2ZFbElHUnZ2T0NyNjF2Wi1UOGtsR1lHSUVGNTRaLTVDcTFKYV9na2k0OUJuMDBqQXllX2IteXplMnBhUTZ5YTl3ZURkckwwUDVFUDBTY0ljUkRiREFoZWNSY2xGcVp6RV8zQkd4MF9rRXdOeV9qa01DQ1N2b2licXFuRllhUVotbjFTbm9BdEh3d1k5LUJiVnBkQ2N5QmRpRExGOXhRUUNoNmhWcDdFVWtFdGU3RXlWTWR1U0w3RXRuZGx1Q29ENmFtTU9zM3hTLUtQcENJSjJkbnZZWE02YURaMF84R045RWxuWGp6eW5rbTkxZFFpNTd3Z1pMVWFhUkg3bkNJYV9GSENCWGlJRjhSRVctMURTZnp0elhQZXp3ZXRFV2VySk1nOGd1cjl0ZjFCd2dYTmtkVDUtVDIxS0VrVUVHMTdmQ3Q5bmJvazE4aUg2ZkdSN1JDcG1ZX2dldWFaaVhKZ2R1bXNrNnRvR040bW5rWUd3a002?oc=5",
+      "published": "2026-11-28T11:11:25+00:00",
+      "source": "صبح فوتبالی",
+      "description": "نتیجه‌هایی بازی تراکتور ۰ - ۲ ذوب‌آهن؛ نتیجه لحظه‌ای، گلزنان و اتفاقات حساس مسابقه &nbsp;&nbsp; صبح فوتبالی"
+    },
+    {
+      "title": "ترکیب رسمی تراکتور مقابل ذوب‌آهن اعلام شد؛ سورپرایز نکونام در خط حمله و دروازه سرخ‌پوشان! - صبح فوتبالی",
+      "link": "https://news.google.com/rss/articles/CBMinwVBVV95cUxNaTZ2V1hIcjg5T0lsSzNuR3lhNkg0ODlHTWVaWnNKZ2NqZXdXczNCZ1RVTDQ1Tl9FQ0pXa3N1NDZ0anJvcHBIOEhDTkd2dG9nTFhCVkZERTlHMUlMMG5mVUdySkc0MXR3UmhFU1NVa0pGMWVfeHNURkpDZGp0UFF1Y09yUDdMM2hqY1J2SFdBbnYyYy1QOTBWU1VHN3dEQTZzMU1nWmZiOUx5aERsNVNCSFYwMEFXbHdodmJwT293MXljWWVPdFNsWS1HVTRYQ2UtRU5DMHo2Sjk5Qk1nWjhhdUpid1V6b2JVc3dZdXgzWThWZVBYRGlibEV1TzZIdVZSS1ZKQ3VXRnFoUnlqa0tpeXdzWTY5SzFZWXJEUUVXbmpHQVJaUHZTRzVXcEtvX2FHWDJWZ1oyamp3amtBSkxYNlEzMGw3Unl6ekIyNTJsQm1vNTVPSmZxdWJmZ05DNzY5a2szdmNsSjNySnBsbzU3cHZuUFJ0ZDc1cjBxRHFWQkFpdkd4dnVBUjdmRFUzcVh6NkJsaWRvd3hCNFVtYnZpbTNoZ0I2anNPM25MWDBtTXFyN2FYOTYzVk1rVnJrVDdJeS1IUXdQZ1BGcU9hQlQ1M2J3Tm0xRXViNFhDVGhEYmxUV1BqdmxZYS0yVkhOVTlMR3VhOEkwSGdMTENaRy1oUlBxbERHdW44cGRuUDQ1ZzZiT1pJMGxzRkdJdGxGdHZiSmYtcEU0QzhkVTJCM3VXTVV2M3NLX0tqQ2lRWlBFa0xSWGFCMFVZUXBfdDB5MlExUlM0aUVLdWFRMEhpdHRFOE14Q251dlk2aTRzN3paSjlXLVdmeldjZmYyUXZpRlhxVTFGVFZwYmQ5N2pZX1ZDX0pmZFlQRDgteGRxUXBpdw?oc=5",
+      "published": "2026-11-28T11:09:05+00:00",
+      "source": "صبح فوتبالی",
+      "description": "ترکیب رسمی تراکتور مقابل ذوب‌آهن اعلام شد؛ سورپرایز نکونام در خط حمله و دروازه سرخ‌پوشان! &nbsp;&nbsp; صبح فوتبالی"
+    },
+    {
+      "title": "ترکیب تراکتور مقابل ذوب‌آهن در هفته چهاردهم لیگ برتر اعلام شد - خبرگزاری دانشجو | SNN.IR",
+      "link": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxPdjdFcy1KSXN2Vy1OUkFmTFZyZVBVd3FVazRQeW1uM29HRTVGX1FVTVFBbG10RW94b2M2TFlGUE1EdEV3eFBmUVdRY29CdnhYWEFaX0R3aXUyZU04WXRIcURSUm9VU0JjOHpNVXU3QUluWXdzOWcwTW55QzUtT0gyOGg1aHhtVGdSdjVZUmhqcXBPYWJyN2h3UlNDMEQzb2JnaDNlTUFVLXQ0eDFSZFZjUEx2UURCeGp6bi1McGY4STRvVllMSmg0Z0xjYnpkVlVnWEMyRTVNMWRUQzhJcjkwNkNWZ25YTmdZN0ZHMmdlUklnQTB4dmVmcWQ4Rkg3bHlXQ2ZxUmtWc3JXOC1GMnJvX2lEZmNKMG9mN1R1aHd6U1dvMjIxUU45bnhUOU41eE5LOE9BQjRlRFhaVFl1ZUNmWXpzd3h0ZDNaSEtCM3VwdmtmemRIQnd0V01zemJUOGJ6bVlQMnZCY2p6aUd4UmVLS2ZXMUpORHBTWXhiUzZjWHNGR0tTckkyMVZEUXB3RlhnalR4SllILVJmRWN3MFdPTzdyb0N6Nll3VFV5NmJMcV9tRTZqbUUzdnNfaFZrd2tXMTIwd1RBNHUzZW9mcTVKS1ROSDZvWmJuOWJ1bTZXQy1iOWhv?oc=5",
+      "published": "2026-11-28T10:47:08+00:00",
+      "source": "خبرگزاری دانشجو | SNN.IR",
+      "description": "ترکیب تراکتور مقابل ذوب‌آهن در هفته چهاردهم لیگ برتر اعلام شد &nbsp;&nbsp; خبرگزاری دانشجو | SNN.IR"
+    },
+    {
+      "title": "آخرین اخبار - بازی تراکتور ذوب آهن - vista.ir",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMDFLbUpRQzVmdUpoTzhKd0NhQmdsaXVnYTVjWXozc3pXdVBMS3RpOTljYkYzZnJpVUlTMkNyOGxjRnNWMXE1RU9OcHdVOExEcXZZeldHVHJYNXhVUHUtalFvbGQ4TmQ4VENmRUlOc2NlVWxKQzc4VEdrNWREclVqbmp2UldzaGVqRWpLUlNNdW1QT0dWT3FhUG80cDhHUUtIUVEyRWN6SDdOR08yVy1ZUWQtSFpScUQ0T0VJVERIT0dlN3My?oc=5",
+      "published": "2026-11-28T06:42:07+00:00",
+      "source": "vista.ir",
+      "description": "آخرین اخبار - بازی تراکتور ذوب آهن &nbsp;&nbsp; vista.ir"
+    },
+    {
+      "title": "ساعت بازی تراکتور و ذوب آهن در لیگ برتر + ترکیب و آمار - www.sametnews.ir",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNekpseU1wRk10UFc5bHV6TzJGUnJSSGFQb0lrVlNjdWJkSThQMTdoMkljRGZ5dU1ZdU9sZ0dMS3JSc25vcHplemRDZHlqdWs0YWdpRlQyWm9lQ01rV1dnVVpsY2dRQmtBZ3RYcmhBcjU3dW1TUjBWTnRia2FvUWNwTUhVZWd4ajdVQVVnaEloaWUteWQ1SUh4VXdRMk5TQWRPMFl5Z3hMeTNKZDkteFQtc081azhORXlOR25QTnltMFN2cUFEVkpJMXpzTFY3R2tyS3RCYjlBR0RWM0RsWGdfV192V1lxaXFSWGh3Nk1ZajNlN09EdkE?oc=5",
+      "published": "2026-11-26T16:56:37+00:00",
+      "source": "www.sametnews.ir",
+      "description": "ساعت بازی تراکتور و ذوب آهن در لیگ برتر + ترکیب و آمار &nbsp;&nbsp; www.sametnews.ir"
+    },
+    {
+      "title": "الوصل و ثبت نتیجه پر گل برابر تراکتور و استقلال در بازی های آسیایی - vista.ir",
+      "link": "https://news.google.com/rss/articles/CBMigARBVV95cUxPYjR1ZzJYUE1kck9XckJQNWZGbUwzWlNFd3dlUEppSkIxZGdwaFNEUjU2ZGREcklaWC1IUXZMUExTR3U3dGJtOEhzNlQ2YW9YRHh2X1I4dkEzVDFSVlU3TlB5bV9RQTdvNU1JQzVCWEtYOVIwRTRPOHFBTXg4QzhVZUV3R0k5Ykp1U2FOMDJqbk42NzltQThJUWc3RVJLRVZvTXktdEgyclBwSWpvYmlGeWRJSlpNZ195VnhHOGVrb3VPTTZRNW1hdjVDQ1dkcjlnZW9UaWc3Y2dUN0RhdDlfQWhGWGt1Rk8yQ1FYdllOVmNPWEpLdDhZTXRUUDJLb05BdjloVFdDV2xnTmhwd1BoWDg1M1JmQUI1MGZmdHBfNng2aEZpODJxRzZwQnVZWndDQWFncG5rOU81WUtRV0c1a2I2Z3FMUjdqRk1OazlWRW1zLWlZM0dsM2lGak1PQm5jYXR4MzNPaEJRZTY4M3o3MHRHbFc2cm9YWWlsUWZzMDRnTi1iUXA3d2piNU5SS1VFSEx3QWl2clZLN0NWOEk1T1JWa050azJCNzFMTFZXdktPQ09OQktZU25RMEFMRTBQQzhiY196SnpabDlvRmRqd1RoZ3pkRVFoZl9jeFVpZW5xRTRQcmtPeVpZeUlWQmxaNnhpbHZBeFFLeU9ZU290Vw?oc=5",
+      "published": "2026-11-25T16:21:34+00:00",
+      "source": "vista.ir",
+      "description": "الوصل و ثبت نتیجه پر گل برابر تراکتور و استقلال در بازی های آسیایی &nbsp;&nbsp; vista.ir"
+    },
+    {
+      "title": "#ACLElite | Tractor FC (IRN) 1-5 Al Wasl FC (UAE) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY3pDZk5CaElFZUFxWWhtaEthY0hYRmMyb2pESVNMbk51MFN3d05tcGxrRFlxUFRFTEZvZTdBWVo0ZnBrZWk5ekVCUG45MXdOY0RpNGlvRmFjSW9hOTkzd0pDUDZKcjlJZ0ZBXzdSVEFBdHZhYWY3Y2p1YmFYZERqN0Q0blpjUDYyNmtmRWVpTkt0WnNGWXk2VDd0RmJ1Q3Q1UXdCenVsT29oUlhsVUdfOXBkaktPX0k?oc=5",
+      "published": "2026-11-24T06:06:26+00:00",
+      "source": "The AFC",
+      "description": "#ACLElite | Tractor FC (IRN) 1-5 Al Wasl FC (UAE) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "MD5: Tractor FC (IRN) 1-5 Al Wasl FC (UAE) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdVFQVFN3Y3hjOHVvXzNHa2xFUlViUTMxMC0wRDRHMUJCeEZ0RjFud0twYTVTcUV2Tm41bTgwR1MtRWJjT3IwTXEwNko2TDZhT1lzLS16MXVCN3k1MFhPQ21pNmpnRHg3aDBiSldqc2RzM0cxYnQ2aEhscnhmRTVZYWV3Mk41NTR2cUluZ0xvWjVsc2Nza2tmVGdwR1FxRThma1M1QXdjNHNncVpL?oc=5",
+      "published": "2026-11-23T18:17:29+00:00",
+      "source": "The AFC",
+      "description": "MD5: Tractor FC (IRN) 1-5 Al Wasl FC (UAE) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "Preview: Tractor FC (IRN) v Al Wasl FC (UAE) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVjVTTGNPWHhaMWhqVFpmMEc1cUVzWl9JdjdZUmxKOEI5RTNvUkxwR3dpUWNMbkNvZjZQQjR0T2ZlVks4Q1d5enlCSTYyNUJNcTJScTdyNG1hQlhIeVhiX2tJcUtvSnZMZVZpRDM5Qk1uejNTdHlqWjlPTFFNcG1OUUI4ZUlaUHNqREZ2WUV6MlplUnRBWVcwellDN1M4SFZ5aU9QYzd2RWF4QlJ4?oc=5",
+      "published": "2026-11-22T05:57:21+00:00",
+      "source": "The AFC",
+      "description": "Preview: Tractor FC (IRN) v Al Wasl FC (UAE) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "MD3: Al Ain FC (UAE) 2-1 Tractor FC (IRN) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMkhuUTdOVEdPU3RhYUFhSlVuaFJmU3ZQUjdGcXctRzhHU2U1WXJKZ3BIZmhfT180RjhaZE83V29FTnJIMzMtQTNQRG16Wk9VRGpkMGFkTlhxNEhDSER3VlNwNzFOdmpZcTcxYVlQaURLT1J3TjlvR2h4RzRIakl4NkVqc1k?oc=5",
+      "published": "2026-11-05T17:44:07+00:00",
+      "source": "The AFC",
+      "description": "MD3: Al Ain FC (UAE) 2-1 Tractor FC (IRN) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "MD4: Tractor FC (IRN) 2-2 PFC Neftchi (UZB) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVGk3RDNSa2R6YnJDaGNwZEZXYUlfNE1fcmQ0M0hmdDRSNkdiWlB5U0FVVFlreWJwSTlub3pmeXBya0JuYTdKNlc0NFJGUUdjYXFVOWJNekp5UVZGM1BUampxZHo4TWwyUGdHWC1RRWZQWG1mSDdVSzhXcGR2YjZBTWJsNTZFVmdjX0RORlVGRFJLaUVaeVd2cHNXTElGYnRtRVN1QWVkdnZuZ1E?oc=5",
+      "published": "2026-11-03T08:00:00+00:00",
+      "source": "The AFC",
+      "description": "MD4: Tractor FC (IRN) 2-2 PFC Neftchi (UZB) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "Preview: Tractor FC (IRN) v PFC Neftchi (UZB) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVUxNc2FzbVRPdXZWSFJtNEhVaDkxWTF1MGVLRnU1dVFPanhhazV1c3Nab0MtSU56dFVzRUFDa0xSX1lTZjBXMnRXZGNvVkpIblRvQ2hCMlNfYnc2RW5MZi1TOXJOazk2bnRsRGRxakxZbXZHakY5cjJNUGh1V0Fka0NtWW1qVkhtSkZmS1JZT3VMZGNmSThYb1Nqd3MtSjZpeGRTc1dWSjdORDg1SVE?oc=5",
+      "published": "2026-11-01T07:00:00+00:00",
+      "source": "The AFC",
+      "description": "Preview: Tractor FC (IRN) v PFC Neftchi (UZB) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "AFC Champions League Elite: Al Ain beats Tractor FC to maintain perfect start; Title holder Al Ahli edges past Al Gharafa - Sportstar",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR2lrS3kxMkp6WGNDWS1la0ViVWdPVkFUdGdQLUU5dUdFTkdtRG43aFFfV2M0Vmh5c2x5Nzl3aE9waEVJZzUzajR6RTV3LUs4WGVjS0l0R1plY3RfdVNMeUtMdHBuejBQeFMxbkZ2LWVLMVNnN1FubWdHSlU2RGtPM3Q0R2RfUmZZYXBmdDg0SExBWnVBc0ItSDIwbmVtWFI2bXZzNnRMMnZvNXY3dTR4UkxvTEM0eEtLdTBnc0M4OV9KWjctUWw1bHBRbUI3UHY1QndYbTJaeUl3REV6ZU9oRWNOUjlJTVFJZU1iQklZaE5VSGRw0gH7AUFVX3lxTFBXVlNFRjF4di1od0ZoZ1ZQTHRHTlNEWGw2d1llbUhmSEJ4UzBKaVItVHdvQVo1RFYwRHQxSnpVV19QOVQ3UVNPUXdvNW1ZU3RldGxLUGM2b2xKSHRCUFhFVmFYLXJUT0J4MjRxUGxUSXlZLU1UNUVmQlBreWk5ZGFGeEc5V0N4QUpMS09YcTZrdmlTcmJjMGNjeFNnSEVERFlINTFSSUd3QWtVYjAxemhUWDdITXk1RURJUldhd0czdExZdHYtV1UwVURFM1g2aldGX1pXVW9oZ0ZDNC0tZGhKYmM4cWlYcUpHajlLTVVUMW1ITEN4VTlwN044?oc=5",
+      "published": "2026-10-27T07:00:00+00:00",
+      "source": "Sportstar",
+      "description": "AFC Champions League Elite: Al Ain beats Tractor FC to maintain perfect start; Title holder Al Ahli edges past Al Gharafa &nbsp;&nbsp; Sportstar"
+    },
+    {
+      "title": "MD3: Al Ain FC (UAE) 2-1 Tractor FC (IRN) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNmVPa1A1bFBQekh0bU5icDRwYU1xYnFCSXBmRU43WnhXanpSZEtUQ1doT0h2RTRmeUlvUDZNMjBBMXVpUVFXNHhoOUNlb25JYV9xSUtVWmtJZ2lTMkhSdFg4OXhoSG9vWElWTWFlTjVsSVoxVnBLb1BDSEE4eVRKR0xLLWlDUmVGX2VnRlE4QkJyRndFSmJmUm01S3pOZUxTTDVWbXFYanA?oc=5",
+      "published": "2026-10-27T07:00:00+00:00",
+      "source": "The AFC",
+      "description": "MD3: Al Ain FC (UAE) 2-1 Tractor FC (IRN) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "Al-Ain vs Tractor FC live score, H2H and lineups - Sofascore",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41U3hUNmd2NWxaRE1lYWxrNm9HTHdJWV9weFdhVGdGM2dvR0tvanYtaWpleUJqV19yTXh5Sk1EY1hWZEg0X0pZbWNNa3ItM3NZZ3AtZHRLSHFfTi1IQ1BqMEFONXFpYk1JNG1NUldUTDVHRTNx?oc=5",
+      "published": "2026-10-26T07:00:00+00:00",
+      "source": "Sofascore",
+      "description": "Al-Ain vs Tractor FC live score, H2H and lineups &nbsp;&nbsp; Sofascore"
+    },
+    {
+      "title": "Preview: Al Ain FC (UAE) v Tractor FC (IRN) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNTQzVm9FU1BIVXlMc1hYWGxCSUVqbGhWek5BYXFIOWhQUnJ1ZFVWdndDd1RxWHBlYXUwNHhQOE15TDVnaE9VX21TX0plTWY0bnRLMGpubndQclJOOHZFTXpCenNqWEk4bTlxc01WSW9NUld0Q2JYXy1KNDg4UTcxRzAyWWlwd3hTeEVTaFJfamdrSk1XTFZ1dlBaeDh3VFkzMXRPRVZHdl9UdTg?oc=5",
+      "published": "2026-10-25T07:00:00+00:00",
+      "source": "The AFC",
+      "description": "Preview: Al Ain FC (UAE) v Tractor FC (IRN) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "Tractor Scores, Stats and Highlights - ESPN",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01M2VENFFlVFlzSFQ3NFVsTnVLWm9BTGVwN1Y0azc3eWJsOTR1Szc2eGxPQlNCUm5nZmRGSUlkOG9lTVV0c3ZrVHZPRlFtMTZOREt1M0VwMG53SktNYkl2Qg?oc=5",
+      "published": "2026-10-22T21:30:40+00:00",
+      "source": "ESPN",
+      "description": "Tractor Scores, Stats and Highlights &nbsp;&nbsp; ESPN"
+    },
+    {
+      "title": "Tractor FC vs Sanat Naft Abadan live score, H2H and lineups - Sofascore",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUWlwRmx2UHFMZGxsN3c1UUtDOEdqQXJ1aWViU0hIb0JtQmhSRlllUTZXRk5NMGV4V2VwR2ZuMWpTSWZhd29lS1lGeDNaVF9LSXUzUlk1dHNFWG9oeGpFNmNWeGNEWkFoVi0zclQtdURsMVNvREpRUXAtWGRBMmNHV3BVbw?oc=5",
+      "published": "2026-10-22T07:00:00+00:00",
+      "source": "Sofascore",
+      "description": "Tractor FC vs Sanat Naft Abadan live score, H2H and lineups &nbsp;&nbsp; Sofascore"
+    },
+    {
+      "title": "Tractor Sazi FC - Sanat Naft FC, - Azadegan League - Match sheet - Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNHhKWE90YThOVnNhMlZZUmFYQXozZjdoTXNzc2pOMXl4ejBHUlp5ejJBYjdFemRrclpRQmhmOTNXWTNiSl9wR053ZkRuTEtKeFNyX1AyQjlZYnRyZ1lQY0xGUnNVM0t1RDdUTDM2a180dlZsaTVFOW1ka0UzbmpESVllWVJjSEVRUEVpZjgxMA?oc=5",
+      "published": "2026-10-13T16:24:36+00:00",
+      "source": "Transfermarkt",
+      "description": "Tractor Sazi FC - Sanat Naft FC, - Azadegan League - Match sheet &nbsp;&nbsp; Transfermarkt"
+    },
+    {
+      "title": "MD2: Tractor FC (IRN) 0-0 Al Shamal SC (QAT) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdzdkVXVNM2kyTnNDV2JFMFZQYmRIOGVPb0htd3pqVjBGTXM4SnY0MTR1VjZERmtPc2JRYVp1cEc1N3UzY1JVR1dxX1ZPTUpxTmFpWTBaSEw2UEVxa2wwNWZsNU1MYUdqUTBlZ2laem9KWkJhenE3RlJiV0dCVE1ZTVk4eFRhak51TktpdEpORGtDRVl3NUs0SEwtT2ZEeTIyOGh6dWtUdC1PT1g4?oc=5",
+      "published": "2026-10-13T07:00:00+00:00",
+      "source": "The AFC",
+      "description": "MD2: Tractor FC (IRN) 0-0 Al Shamal SC (QAT) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "ACLE - Preview: Tractor FC (IRN) v Al Shamal SC (QAT) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN3RkLVd4dHVaRlNYMjBTbnFXcU1fcWVFTEZoSjdnNFRyeDc0Mm9nRy1hcHVkRzEyNmRjdl84WE0yajY4NEs3S0tzcmROUEt3dmtBOEQ4Z3RQeFFWSFFUay1keENLaEo2bWk1X3RZYzBQa0xJSmtIWHpfVFRER2pHeTBzVGJmbWpqR1M1d3ViU1UtUDJLMW01Y1Y1aWVUck5QaVpiakZFeWFVSzI4MU44?oc=5",
+      "published": "2026-10-11T07:00:00+00:00",
+      "source": "The AFC",
+      "description": "ACLE - Preview: Tractor FC (IRN) v Al Shamal SC (QAT) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "Esteghlal Khuzestan vs Tractor FC live score, H2H and lineups - Sofascore",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVDkzVVBuWXZWSWFSZjkxeTVWTE9BNzhxUmM0ZnJ4eFdsalFUcHc1SVlBRFpEa0ZNVml2bkdGSGlQeWNPMnRpZnZna2lkdWw4MXFxMldLenpDSGE2MDJ0SVFLUHJFeGZRblR0QUFEN3V1bG9feTBFdDRuem1teXdsMXZ2UjBsZw?oc=5",
+      "published": "2026-10-09T07:00:00+00:00",
+      "source": "Sofascore",
+      "description": "Esteghlal Khuzestan vs Tractor FC live score, H2H and lineups &nbsp;&nbsp; Sofascore"
+    },
+    {
+      "title": "Al Sadd beat Tractor FC in AFC Champions League Elite - دوري نجوم قطر",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HRlBIOVJmdjZiMUhtX3ZSRl9rOF83NVA3OXl1MUxMLXpRdk1rSmJXd1dobEM5QmRCVE1mSm9yOGJlWEIwUjdsRXBPb2d3UlhHcDFTTnNtd3NfemtzeE40UUdoc1dqNDFMMmpwMm5SZEY4WWtOT05SWUdKOEFJUQ?oc=5",
+      "published": "2026-10-02T07:00:00+00:00",
+      "source": "دوري نجوم قطر",
+      "description": "Al Sadd beat Tractor FC in AFC Champions League Elite &nbsp;&nbsp; دوري نجوم قطر"
+    },
+    {
+      "title": "MD1: Shabab Al Ahli (UAE) 1-0 Tractor FC (IRN) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZmdZTVpjcDBqbF9FaXJnTlVBYThJMU82Q2VxalVQS05pYkpNZHhQTDBCZHpyZzZyZHZxai1YelFibmlBUzV2cEpRVTdvQ091dW90d1dUZFhoa0dxTEthRlBibnkxZ1huZlM4aGNqY1pVdUR1Qk5tN1ZyNFJYZ2RfdjRrRkNmM0haX3gyU3h4bnFPaExBLXNoMS1QczVPS2NSLVV5dk5UYm43c3hZWHNn?oc=5",
+      "published": "2026-09-15T07:00:00+00:00",
+      "source": "The AFC",
+      "description": "MD1: Shabab Al Ahli (UAE) 1-0 Tractor FC (IRN) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "Shabab Al-Ahli Dubai vs Tractor FC live score, H2H and lineups - Sofascore",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOemNMZlBRMWtjRmpHbU42MGpZeW5hXzNXaW1UaUxLVF90NE5LWDVGVmUwTzVoSm0xUUZvell5Zndnb1hncUszRFk0ZmdQT1hrZnROTzY2T01aTGZEaTllSUtWemJGLXNMb21JMm43emIwUUpMcnFuazkyQjNfdFpRd3lZZ2x4Sjl5?oc=5",
+      "published": "2026-09-14T07:00:00+00:00",
+      "source": "Sofascore",
+      "description": "Shabab Al-Ahli Dubai vs Tractor FC live score, H2H and lineups &nbsp;&nbsp; Sofascore"
+    },
+    {
+      "title": "Preview: Shabab Al Ahli (UAE) v Tractor FC (IRN) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSUkwbTJIX2h1RGdJd3NFNW4taTFFT0c3T09XN2M2ZXpIWWdLWEJQS0tpSlhMakVvMWJ2Z1lfSkw4UGgxLVNvX0dyUktzMU5MTldxUzNwWFBkeWE0UEpaYjNMY3p3NFF1SmhxLTZIRTI1UGtCNHdmOU1pOTczWmE3MUYtcWdEWmdmaUN5bFRITlY5UHB4aEs0ZDdvd3RXLVBtaFlYeGp2WDlaa3RDbDVkVFJzRHhmeGpLbkQ4?oc=5",
+      "published": "2026-09-13T07:00:00+00:00",
+      "source": "The AFC",
+      "description": "Preview: Shabab Al Ahli (UAE) v Tractor FC (IRN) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "Tractor FC vs Al Shamal SC live score, H2H and lineups - Sofascore",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFSWJxQ2JxMXh1N1EwWl9BeXlDX1BRT2ZzRU5kempsc2VHZVRxY0hqWFhaMGhGQXR4dkhXZExNRVhOOU1OMUhhN0I0SkVFR3M5NVZHOVAxeE8xX3gyZkRmZXhPTUF0V01iajUzVUQwc2NsVlhNSWJWZ2N4MlZwUQ?oc=5",
+      "published": "2026-08-19T07:10:13+00:00",
+      "source": "Sofascore",
+      "description": "Tractor FC vs Al Shamal SC live score, H2H and lineups &nbsp;&nbsp; Sofascore"
+    },
+    {
+      "title": "Tractor FC 0 - 0 Al Shamal (12/10) - Match Report - 365Scores",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTnNQd08zUVctOHZkbllpTTdBYV9MTXFkN1AwWG1Gbm5SclBhQzZObnlrcDdIZ0didzZUeERZN0NTclZCWUlNS2dfSzh6bHllbE52TGI1eHBROXgyS1IydnFFN3otWGFFaGc3MmxXV3Z3ZE5HVm5IUWlwTHRjQ3JKZ1JKQzJaSVZpdnRmeVRidVRrdFptaUhrRlRjcUxJZnpYN1V2Mzl0RHFnQQ?oc=5",
+      "published": "2026-08-18T19:48:17+00:00",
+      "source": "365Scores",
+      "description": "Tractor FC 0 - 0 Al Shamal (12/10) - Match Report &nbsp;&nbsp; 365Scores"
+    },
+    {
+      "title": "Sepahan S.C. vs Tractor FC live score, H2H and lineups - Sofascore",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Ed0tkSmx6djJwOUtTNk10SVpWYk5iaWJxSU1WVExvRlJuOWZOakVMNkY4UTZ1S0FqOHhNeXZHMzVvRFg3VVd6T0NFbTVrQkdyY2pRNTRMT0p5Rlc2MUpETFI4OTlZUmh4R3NYNzFFUGExbGlHcGFN?oc=5",
+      "published": "2026-08-18T07:00:00+00:00",
+      "source": "Sofascore",
+      "description": "Sepahan S.C. vs Tractor FC live score, H2H and lineups &nbsp;&nbsp; Sofascore"
+    },
+    {
+      "title": "Tractor FC vs Paykan live score, H2H and lineups - Sofascore",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBNExkWWtUcWxyU2dTRDRJVFlJQlFOX2xzZnRuZzZWcHZPLXdRVEhybXpKdlFYUklvSXJ0MHdrc3hSZzJhcVJYUi1tOWNlR20wdmlPUGhwZ3NQanN1Nkh5bVVIYkVPN25LMmdiMWFaN29mU2F5?oc=5",
+      "published": "2026-08-14T07:00:00+00:00",
+      "source": "Sofascore",
+      "description": "Tractor FC vs Paykan live score, H2H and lineups &nbsp;&nbsp; Sofascore"
+    },
+    {
+      "title": "Pakhtakor Tashkent vs Tractor FC live score, H2H and lineups - Sofascore",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSm92dlNOaE5XbVE3MXV6aW1UQ1ZVdzlGbG5pcHFDWXZqNkhya1hyWWQ5eWhodTJjLVBCX1ZnSW1jeEVTTWZLQXpxWmFIeWstT1FKR0JKcTFMcC1tc1NNM1dobmdsZ3NsTlpJc0RtdTl2dURmMEQ0NnpvZEhBYWJYY0ZyOWI?oc=5",
+      "published": "2026-07-12T07:00:00+00:00",
+      "source": "Sofascore",
+      "description": "Pakhtakor Tashkent vs Tractor FC live score, H2H and lineups &nbsp;&nbsp; Sofascore"
+    },
+    {
+      "title": "Tractor FC vs Kheybar Khorramabad FC live score, H2H and lineups - Sofascore",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObUtJRWRrMEZnNDQtd3dRU0tIVjJVTi03YjM4OHdteFE2N2h6dG1jVTlfRVdBMnMwaDV5ckhQbGtYWi0zVlo2ZTNiVm9tdlZxeDFyQVVxWnhBemgtT1E2VU1PSjl5eTN5ZS1MV1Z6X2k2RUdMV3ZHU0FjUFRnc1ltMmxXM0huUmZLSEtF?oc=5",
+      "published": "2026-07-11T07:00:00+00:00",
+      "source": "Sofascore",
+      "description": "Tractor FC vs Kheybar Khorramabad FC live score, H2H and lineups &nbsp;&nbsp; Sofascore"
+    },
+    {
+      "title": "Tractor FC vs Gol Gohar Sirjan live score, H2H and lineups - Sofascore",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM25FUWszNVYwSEFIWGhmY0NpZmZYSXdpcW9YWVluUmdWSVEyQk5fbjJxQlcyZ3UxODloMTlxVzB4eVNjNkhuQXRSeXI2N1JJZTRjUzZ1d1NKbjc1SFRyUmJjcEtxdHZybDNEdlNod0hEVUFJd2JCTmJrLTlGb0g4SmdoSQ?oc=5",
+      "published": "2026-05-09T07:00:00+00:00",
+      "source": "Sofascore",
+      "description": "Tractor FC vs Gol Gohar Sirjan live score, H2H and lineups &nbsp;&nbsp; Sofascore"
+    },
+    {
+      "title": "Tractor SC Standings, Matches and Scores - Futbol24",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1MnZNSzJRbzUwd29XZG9rRTlmY0lfeWpMT2ZFTUFHcFItb24waG5QODZrNS1sV2hpcmdaeTFmMXpibXprdUNLVnBVTjZ0WWVhbnlPeVVENUk?oc=5",
+      "published": "2026-04-21T09:30:13+00:00",
+      "source": "Futbol24",
+      "description": "Tractor SC Standings, Matches and Scores &nbsp;&nbsp; Futbol24"
+    },
+    {
+      "title": "R16: Tractor FC (IRN) 0-3 Shabab Al Ahli (UAE) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSnZNWXdIdDg0d1I3UWtSYnR6Q0VDUWdUUW9WNjdlRjhQdjJKcTVzdm5VTVRUc010SlZaWVBjLXlhR1pHbnpiM1VCd2JRS1B1N2ZPbDZJTTU5WFVUcno5TkljVU0tUkJaMGZFZ190Umo4T0VEMWNHN2hYYzdsMUZ5VHA4M3cyTXJ0NnBfNmd1TGdwRmI3bDB5ZzFBMDBmVS1uTVo0VXVfdF8yLUxpTENNeFp3?oc=5",
+      "published": "2026-04-15T07:00:00+00:00",
+      "source": "The AFC",
+      "description": "R16: Tractor FC (IRN) 0-3 Shabab Al Ahli (UAE) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "Iran's Tractor FC run out of gas to exit Asian Champions League - NST Online",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTWxRamNkUmxkNU9HNkVtUFE5MGhieGtCUFNiZXNyQ2Q3Snlwam1XZ0lCay1QNGt0dW5WaFYzUm5KTXlITFdtamUzVUtsLUFrOFB1ekEwNERSQlk4VXJhNWxPMUxvRlQ3UG9DTm5jb1I5VzRHWDFBQzF1aU92UE0zZ3lkekNWazA5S01idEhsVlBPSzdCWUt2bzRnT3VzdjdDYmV2T2twMTFValhKRnQ0bNIBtgFBVV95cUxQVGJKWHg3RWlPalZqRzNkU3N4TjFYbjQ0dHBxZWt4bGt5UVhLRUxJenJPWVRHYlE1RUl2dHAzbG9KRVJ3STVzVzhiMjQ2Q0JHakZJYkZPRVZpdS1QRWdXeDRMWlluaWRQb0lMUk9FZ2xBVlUtekdabEw3NDY0aXVOM09tQzhPNUdTNUxGNzZDNEhtczFBYU5QMmhibjZxdGlEaW9xOVNVRFJUOF82ZjRkaHlGcXJZUQ?oc=5",
+      "published": "2026-04-14T07:00:00+00:00",
+      "source": "NST Online",
+      "description": "Iran's Tractor FC run out of gas to exit Asian Champions League &nbsp;&nbsp; NST Online"
+    },
+    {
+      "title": "Iran's Tractor FC run out of gas to exit Asian Champions League - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeFlUa1FLRzczd3RGdFVHRXlTUzJzek80UHJoR0RMTHA2TzFyQldvVFc0YWtWSmw3UjMtX2oxdUU0dEI4UmtaLVBBaDBxWnZFYVlIODVQeGM4Z183Z2lwTWt3OXhCWnhUOEtfQUhRS1B1VDRZblFzZTZEUDEtcGxSeDRSNmxMZ25qUG9kbE5icXQ1WmcyeEVnekZHNXoyVENvLVh1WVZUS1FYUQ?oc=5",
+      "published": "2026-04-14T07:00:00+00:00",
+      "source": "Reuters",
+      "description": "Iran's Tractor FC run out of gas to exit Asian Champions League &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "R16 - Preview: Tractor FC (IRN) v Shabab Al Ahli (UAE) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ1AtaVc1QXlXUG14VV8wcWFHS1hPUDdiMFFKOVo0Z2pqaTZaT2VjRzBUS0l2V2cyUnh5dVdDWWhyV0NJRE0xc3JTVWVxeUowQnItTG9TaFlJeC1FWHJKRTJfb1ZldGFiVDRCSDdCRVZka1BlQVc1N29FNDVtVmhxcDZMSGtMclBrWHNadzZTSm52bGJiZUJSNDE3NGhLTDdIelRrRmcwY1pXWTgyaVZQcDZYWkEyRU0?oc=5",
+      "published": "2026-04-13T07:00:00+00:00",
+      "source": "The AFC",
+      "description": "R16 - Preview: Tractor FC (IRN) v Shabab Al Ahli (UAE) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "Iran's Traktor arrives in Jeddah for ACL round of 16 amid war - ESPN",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTnBBa2YyTU5RclNwTHYyWDlsLXNfZW9mQnpMVEFKSnpnVllWUHd1cDFSbjJ6Q3RfMlVvNEc2anFwU2FiVnZmblhid3hUQV84TjI0X2hKVHc3c0R0UERVNzE0TnJiWGExaHZfZjBEWWZwc1pGUVpOR1FPcHBIeXpPbkJqY3JjbG9PdEF4TTdhcW1vTFZvalZ3?oc=5",
+      "published": "2026-04-13T07:00:00+00:00",
+      "source": "ESPN",
+      "description": "Iran's Traktor arrives in Jeddah for ACL round of 16 amid war &nbsp;&nbsp; ESPN"
+    },
+    {
+      "title": "Asian Champions League Elite: Iran’s Tractor FC in line for Saudi quarter-final - South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTFFtZ3hnMVFLYVl1a21HLVUzS0pTRDFuc1JYdV81N19PbXl5MEctaHNIMlhBNldmRUI3RGxkZEtPSWlIWGhjSTJWRG1yLVhGVEoyem8yc1UydXVqTkRKbVRGYmVOOHhIRFQ3MGp4Y3Z0N1pJVW5ERnhNSElBQVI5UEJRRDlNaFRhbWRfd01sZ0hhbExRZnFPcEJncG1vOV82VmJjdExDTFZxc2xoUGxSQVVtQW9JTjc0eE5KUG5ZeERmeTk3eUt6TtIByAFBVV95cUxNcXNQc1R5ZExSMGktWjJoMk9NTDJhbTFnRUxHNXBJaGdxMWF2YnF1N0JWZ19JemFvdXFGa2x4cWs1Q3ROR1lLYU9GUXBIM210X0NIam1OODJWa2h5Q2R6Tllsc0g1aDYyWnNWVW5JRUNwS3F4enFaem1tQ0NaRkpua2QwUDJTV2JzT0l5dWxLUDZuYU1uaUVfb3Y3aXB1YllrdHVuYU5LaVd4ZnpJQjJTaUM5Z29DcDA0MDkxTFZ3cG5xMlMzU1pzag?oc=5",
+      "published": "2026-03-26T07:00:00+00:00",
+      "source": "South China Morning Post",
+      "description": "Asian Champions League Elite: Iran’s Tractor FC in line for Saudi quarter-final &nbsp;&nbsp; South China Morning Post"
+    },
+    {
+      "title": "Asian Champions League quarterfinal sends Iran’s Tractor FC to Saudi Arabia - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUU1rWThFUGs0OTVDLUxNazYzOVYtMDNGSU9VU18tUU1SRFA0Q055a2dSdVZhbnpWNDVVTEhCM3ByT0puR1FQVmUzdnRUR0o3RE5SUUtsMEl0YURhVzY5TXBGZjFFSkVMWnVhcm1PckVxWlpMSXc5QV84VjJCZWhQWUhFazBFNm9vODZLb0pmc2padzJ2elBEbWNUYlR1dHhqT1dBbVNJX2ZtRjIyX01UdW9IMDZra2w30gG-AUFVX3lxTFBBbXZQckY4QTB5eXFiV2U0cVZIbWJkcS1FUHV5ZGpNU0Y0Umd2b3BOSVZfTnUxTnE0VXhwRWRUZWNEWEVvZk5GTWUwN0hjOVVOTVJtRXdwTGhvcG4zQmh4LUFnMnZ1S0JMRWw3LWFLSkd6TWJiR0s4TW9ER2RtM3VLblNtNjdzdmNXZ1JfYWdIaHlmU3dBb1pIcTRFVGFLbXhhSXZYS1ZyWk5CdkJjM2tzcGVtWlc3NkFwYUZxRGc?oc=5",
+      "published": "2026-03-25T07:00:00+00:00",
+      "source": "Al Jazeera",
+      "description": "Asian Champions League quarterfinal sends Iran’s Tractor FC to Saudi Arabia &nbsp;&nbsp; Al Jazeera"
+    },
+    {
+      "title": "MD8: Al Gharafa SC (QAT) 0-2 Tractor FC (IRN) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc1hmMFJvMDdDUENHNHVfdmhTdE9GT1hfVEJScVVlY09GUnc3SmxPaFJtZ1FMVmNhZTBMd1dZOTh0TjBXNmYzTWRpTkcwWVE2d1F3YWhJMFJQUzNpSnpPd1RhU2RKZUV2UnBWeFpESFEyVDI2WTlIS3VsZjdTSU5lUmxUVDl5RGhLTUJfb1M4MXQ1UnZyb1lnV2ljNnhJeUZsZzhRSnByRWs1dTBmTXc?oc=5",
+      "published": "2026-02-18T08:00:00+00:00",
+      "source": "The AFC",
+      "description": "MD8: Al Gharafa SC (QAT) 0-2 Tractor FC (IRN) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "Al Gharafa go down to Tractor FC in AFC Champions League Elite - دوري نجوم قطر",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaVZ3ckxkRXdNb0ZLV2lfa2ZNQ3JVNUZqLWxmOGJrQ25oNzFTczVuUWUtWTA1Z2I2bWxLaTRqYk11TUNyVFd3cVRIc29RVFVjckdiZVNwOFVsbzUtdHY1WU14alo2M0JCcXlVS25zUVY0dVFIWVd6RHZDTlB4RlcxRi1hWlBGeHVGcDZn?oc=5",
+      "published": "2026-02-18T08:00:00+00:00",
+      "source": "دوري نجوم قطر",
+      "description": "Al Gharafa go down to Tractor FC in AFC Champions League Elite &nbsp;&nbsp; دوري نجوم قطر"
+    },
+    {
+      "title": "Preview: Al Gharafa SC (QAT) v Tractor FC (IRN) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ1E2X2x1Y3lBUUhYemtGODBNMnFsbHFKT29YX0dpQXJqWF9GUGl2ajJYd18zcThSMEFOSTJXRXhlUXhCblVXSXN5dkIxcFBINFRlVXJHZzVqbGdBeDA4Z3JLcjBsTlA2azBOUl9xSDdRVFBSYXo0RUtHTGt2MnpVYXlaa0pCYU9yTFJCLUpHLUExVHdWcXpSeTdhU1hTQTAtVWMwaDVNYzRSZkhFbkRfYg?oc=5",
+      "published": "2026-02-16T08:00:00+00:00",
+      "source": "The AFC",
+      "description": "Preview: Al Gharafa SC (QAT) v Tractor FC (IRN) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "MD7: Tractor FC (IRN) 0-2 Al Sadd SC (QAT) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONmlWZ19HWjJqb0VrT1NZVW1ldGVYZFMzV0toc3dObURFQ1hheW5sTjU5RXhDX09GemhPS2pKWXRVM0VXOFhhQjJrSEhVcUZ3SnBDTzh6dUgyeTNaNWtFb3k2WEh0RkxpM3Btb2NubW80SGVsSVI4ZzRnNnJQcGVJUEozcDIxOE5tY3Z4U0piQ09GMUhBYjQwNkgzck1ZZWQtX3I0VURPZzJyZw?oc=5",
+      "published": "2026-02-11T08:00:00+00:00",
+      "source": "The AFC",
+      "description": "MD7: Tractor FC (IRN) 0-2 Al Sadd SC (QAT) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "Preview: Tractor FC (IRN) v Al Sadd SC (QAT) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTVfVVZoazdOYjZyblAzWm4zZUhpeF9YWlVENm1FRENRN0NKQnB0OXR6dkJ0MEpLYUtCa2N4bkNfOHVabkdlNzhwLUloSXpfVHRyVjl0XzFHaHVjTFpSdE55QnRTTC1UN041cEdVVk9lRFlMZXlfdnBtWXVOZ3hNR01fbEpkUU52eDJUVDhISDFtSGxXWFVHQUFZbVBidXlGMUpBWmluVnY1TVBq?oc=5",
+      "published": "2026-02-09T08:00:00+00:00",
+      "source": "The AFC",
+      "description": "Preview: Tractor FC (IRN) v Al Sadd SC (QAT) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "MD6: Tractor FC (IRN) 2-1 Al Duhail SC (QAT) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU1FUbTJLa1ZSTnZ2SzJFRGMwWjNMVDk0UUYwTjZHRUFyMTRaYWJjdDNRblRUdTRuXzBSbTlXczNtRjNTd1dKdGFyLU1UcEJhNUJuTndGaFBJRmJCcnVtZ2FLVHVMNHpYcWhPMFhBY29BWmdZaWlJQTRvZUR0aXROTDBFdEVDNVhoOXE0S09hQmhHUEJPYnQxbmI5VGxYV1ZoNkU3eU5qbWIwSjFO?oc=5",
+      "published": "2025-12-23T08:00:00+00:00",
+      "source": "The AFC",
+      "description": "MD6: Tractor FC (IRN) 2-1 Al Duhail SC (QAT) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "Tractor FC vs Al Duhail live score, H2H and lineups - Sofascore",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Vang2aUcxWXN6S0NKdGt6b0YxZmRrX2xjREh3b1lLVUYxUkMtNDRuUS1xUUpQc3hHNW5yUW1pdUExN0hjYU4wWXRyaUwzNXZpLW8zOW5Na3NNTVhycW9oenNoTGZJbFgzUjRfS3ZTa1JiVnZualg0NA?oc=5",
+      "published": "2025-12-22T08:00:00+00:00",
+      "source": "Sofascore",
+      "description": "Tractor FC vs Al Duhail live score, H2H and lineups &nbsp;&nbsp; Sofascore"
+    },
+    {
+      "title": "Al Duhail take on Tractor FC in Tabriz - Qatar Tribune",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSWhaSmh5N3hhN3lFN0ZHcWJFT0FqVzFBNVZaZHhBUm55RlVzQXNXUjRPQnVEUDRoSUFiTGxVS3NEV09Mc2h3MGhGdW1FbmFKdDRUYlBOZnp4YnAxYUhfNDFudHdzeDZqUVBJM3BIRzhnMG1USVpwZjlHbEhlYlg5RERzd3NyUlZHRnY3UWo3TVNzUTJK?oc=5",
+      "published": "2025-12-22T08:00:00+00:00",
+      "source": "Qatar Tribune",
+      "description": "Al Duhail take on Tractor FC in Tabriz &nbsp;&nbsp; Qatar Tribune"
+    },
+    {
+      "title": "Preview: Tractor FC (IRN) v Al Duhail SC (QAT) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUHF0aV9yWHlRMHVBTWc3aGN4enNQekU0RnNXOWlFRVZ1TmhHOGFIYXJIV2ticzg4WnZwNmxuN214Q3JoazU3bV9ETFFBRDlGb3dob1NuS3RHTXZDVDBnRjh3UHh1NXAteG8wUC1iV2NoZWFOMXRCYko3R1hSMEt6NzJPVXNDbWxMb2s5SXdvM0xHSldGbzFHLXY4S3R4OElHc1VFYTBTOWlybnU5N2Jz?oc=5",
+      "published": "2025-12-21T08:00:00+00:00",
+      "source": "The AFC",
+      "description": "Preview: Tractor FC (IRN) v Al Duhail SC (QAT) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "Nasaf Qarshi vs Tractor FC live score, H2H and lineups - Sofascore",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hczRQUzM0U2VGMlRpamlfVmhvaU5ndjdZLW5FZC1VNlBfdWRfeUV5a2YzLWdTMXlUelFyZzBZWEpldGJtVHJQYUhWd3BwSzAydHZuaDBDajR1d3U1Y2VhZmJ6RlQwc2Z3dFVGT1J1RDVxWG5pcGJRS3c1YXI?oc=5",
+      "published": "2025-11-24T08:00:00+00:00",
+      "source": "Sofascore",
+      "description": "Nasaf Qarshi vs Tractor FC live score, H2H and lineups &nbsp;&nbsp; Sofascore"
+    },
+    {
+      "title": "MD5: PFC Nasaf (UZB) 0-1 Tractor FC (IRN) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUHFOOGhqMkV0bVNvVWd1VUNQYjFuN1UzSmpxSl9IQk9TbERhazFFcWEyZWNPN0x5RkxJd0owcDNxdlZqWTdMc3laX2R4Q1R3dkI5Z2Z5alp6WjNuZGVsSTFidWFRSUNVZGlaM3lpU0FSNGJUdXo4YUo0OGhocHZJWU1aMFdzNGRVYmhOY3VZVU5fV25Cdk9SYlNqOFpwXzd4aWpDM0drQlQ?oc=5",
+      "published": "2025-11-24T08:00:00+00:00",
+      "source": "The AFC",
+      "description": "MD5: PFC Nasaf (UZB) 0-1 Tractor FC (IRN) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "Preview: PFC Nasaf (UZB) v Tractor FC (IRN) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdG9uenFUeEtQbm04ZkNLYnJjejdGODdPQklVVklabUhZcEFDcjFyUTlpUXpOUjlmZFhMVXlQNTQtby1yMGRBTmtWYmVnTTdFdk94UTE0SXZhRnpNcWREbmpJQkN0b1lDNGZzOVBRWGh4bnZQWmluOHk0a0JDeUNEaVpzaXFnRXpobTU1VXpKVzF1eUthT2E0NlNfOHpXSUpocC1qUWRWa3EyRGc?oc=5",
+      "published": "2025-11-23T08:00:00+00:00",
+      "source": "The AFC",
+      "description": "Preview: PFC Nasaf (UZB) v Tractor FC (IRN) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "AFC Champions League Elite - MD3: Sharjah FC (UAE) 0-5 Tractor FC (IRN) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMHpNbGJUOUwwWFFUYnJFQWg0eld4cHRJTDlZNmE3NlppaXQ1NWpRd3c0N194Y1FRTnpSaTBGV2pUbTNnQk42VDNqZkVmNWo1OGhBUzZYYnNoR2N0MzhNcU56V0lnWURoRkR5MkRid0hLWHA2bnotRmVUOGJ4Vjd4QXRWZXBsdXJzWjFYNXE4Y1d2cUhiWUhnRzIyV0pmOXlBWlY4ellLQW5aUQ?oc=5",
+      "published": "2025-10-20T22:02:10+00:00",
+      "source": "The AFC",
+      "description": "AFC Champions League Elite - MD3: Sharjah FC (UAE) 0-5 Tractor FC (IRN) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "Preview: Tractor FC (IRN) v Al Wahda FC (UAE) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX2VINTZpX3JpU25zMVlDY0RpWHJSaWVaWWU0WWRmUm1jaHpzSXhaUFVCSEdLcHlBRU9UU00wYXJ1ZDJhSHpEN2RfWXEzZUZMVC1xOVNNSkhKcjQ0WTI1VmctdEVpdzIyQjZZbVd6UkVYREJnUnh5UVlEVDVzajJzTkk4aUlqU0p2alUxZVB5QmM1Nm5fQmRQbHpyTzFDRVk5T29lcVBTeDh2eFJ2cEE?oc=5",
+      "published": "2025-09-30T07:00:00+00:00",
+      "source": "The AFC",
+      "description": "Preview: Tractor FC (IRN) v Al Wahda FC (UAE) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "MD2: Tractor FC (IRN) 0-0 Al Wahda FC (UAE) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSGFZVXhCemJLdUtQTWt5NHdTS3lpd3pRaGp6V2ZMQkpBLVVxbWdfQ001UjF5ZHZMX1ktdVZwdURVNDJKSHFfdTFWVWs4Zjl2bmJzQUltejFhSTB3a1U5WHc5T2tjMks4QnJDbGdlb1lJMkU3Yy14WVllUmJyMkpHWTVnQzdCVVdMemlVQmI1ZFJpWEF1cFpIM0tEYm1oYlY3N1pWMHJmS1cyYWM?oc=5",
+      "published": "2025-09-30T07:00:00+00:00",
+      "source": "The AFC",
+      "description": "MD2: Tractor FC (IRN) 0-0 Al Wahda FC (UAE) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "Tractor FC vs Al-Wahda FC live score, H2H and lineups - Sofascore",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HTGR4ZjBBYmMwakRabFlsZk9Od21wZFRsUC0zTWRmRWRYZlQyZnFsYkdrM0dvVXBWZ2otanJuSVQxSURPU1o0MW1xR1JIbUlRb2d4X3pOSDhVaS15VjlLU0RnQUZBLUJhQWhWRTlTejZzbURKbFNPTVg3ZHY?oc=5",
+      "published": "2025-09-29T07:00:00+00:00",
+      "source": "Sofascore",
+      "description": "Tractor FC vs Al-Wahda FC live score, H2H and lineups &nbsp;&nbsp; Sofascore"
+    },
+    {
+      "title": "Tomislav Strkalj (Tractor FC) vs Shabab Al Ali — 13' - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOazFKM3BTMFdQVmhFQ3B6aHppbGdZTkdjcnVTanpfaDlzOTR1NWNnOVlSZkdnTmxnbmRFT1JleG5wdVdCNnA4TE1xVXZHb08zbG5WQmkzaFV1V3VVeFYzSEVRQ1QwLVpiaER5R0llYUZYa3BjU3lOajVhS1VteFkzRmFzcFRNSmpGUjhVWEthTERsVVlXUmpUdWh2T0RiV3llenl1THdiNkZRWHM?oc=5",
+      "published": "2025-09-23T07:00:00+00:00",
+      "source": "The AFC",
+      "description": "Tomislav Strkalj (Tractor FC) vs Shabab Al Ali — 13' &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "MD1: Shabab Al Ahli (UAE) 1-1 Tractor FC (IRN) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMHNLM1JyRTQtZnQybzdfTEwzbFU2XzNYYVB1MHJxcXIyYUtoS0hval9ibEExZGttQi1iWnZSSTJLZ1dsTjRRSWppZ05HcnQ0UGc3ZFJnam5XUnJBYmI4WlUzdDZLbTFwemJZeGVQd3VFdTAwbzI1RHlseEV4WDNRTU9TRVJkanpyTFNkdW5KOXBFWW9BVFdTQlhwcS1DMEtWemVyMzh3SUo1dG43UTBv?oc=5",
+      "published": "2025-09-17T07:00:00+00:00",
+      "source": "The AFC",
+      "description": "MD1: Shabab Al Ahli (UAE) 1-1 Tractor FC (IRN) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "Preview: Shabab Al Ahli (UAE) v Tractor FC (IRN) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOamxmaGlwc29mbFJrTmpQQU9OdGdOYW8yMllWb19CaFpvY0lxeE4ySVNSVWdnbzdPZXZKckdQZG1ra3ZpUHpYekpkdFpaQl9QWE1JODltMjA4LU5UMWJzS0h1dGdmN1N3cEF2ZlBGSDEwLWp6QUQzWWdOeW5VWEJQbVd5NFUzQlhZYjJ3cTd0U2hZaGx2eGhFaXpEYXNrV0I1VkktcE9zVU5LYjRDOHBCZmdR?oc=5",
+      "published": "2025-09-15T07:00:00+00:00",
+      "source": "The AFC",
+      "description": "Preview: Shabab Al Ahli (UAE) v Tractor FC (IRN) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "Tractor FC vs Al-Sadd live score, H2H and lineups - Sofascore",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15RnRDS3N3TC0zNHhEb1lZM3NXWmkzRW9PR1JNd3lhLXhCY1lkQ2F0c2d2WEY2LTJDTHdBU2ZiNFYwRDZXRWJrMHQ5VG42b0V2RWZ6SHViRmo3Q1UzQ3RMVE9LSUpvZG1GVHloeFFJQV9wZFZJeHc?oc=5",
+      "published": "2025-08-18T03:20:23+00:00",
+      "source": "Sofascore",
+      "description": "Tractor FC vs Al-Sadd live score, H2H and lineups &nbsp;&nbsp; Sofascore"
+    },
+    {
+      "title": "Iran's Tractor Sazi: The world’s most followed football club by Turkish fans - Türkiye Today",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcy1ZeDJmRnN3ODZYUlVDajBrZUl2ODFka0RlX1BMc0FtU0dmUnI3WDNGcWl5MjZvTG9Xc0Qxc3FZenhoZ055OU1qN1hCYTQ4MWNfTmZyVnNQT2pVMWZ2SkJOR2lCVG40aVdKSDlZYS1tekt0eHRzV2NoR2xGNHQ1TGl3Zkw1Q194anZEVVlnQjllQ0l1SUFXUG1qdDFvMWxwUGNhQWxEam40YW5ySmJyS2ZWLWlQUQ?oc=5",
+      "published": "2025-06-27T07:00:00+00:00",
+      "source": "Türkiye Today",
+      "description": "Iran's Tractor Sazi: The world’s most followed football club by Turkish fans &nbsp;&nbsp; Türkiye Today"
+    },
+    {
+      "title": "Qarabag football club of Azerbaijan ready for friendly match with Tractor FC - GünAz TV",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1mRFVla0QyZ1RkYmtYWWN6d3NpU2dtR0NvTUp5WW5vaUxiX2E1OU5MYnhldWhNYXo5UWZlUFBXLWR2cjNVVlE?oc=5",
+      "published": "2025-06-08T07:00:00+00:00",
+      "source": "GünAz TV",
+      "description": "Qarabag football club of Azerbaijan ready for friendly match with Tractor FC &nbsp;&nbsp; GünAz TV"
+    },
+    {
+      "title": "Tractor FC - Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNelUteG1DOWlGS3dNd25VOEI3M2M3VlFXdEpBUWhHbEhZVkMxTUIxb1ZjZS1SUHJ5bFBfRHFjVzVkQk5Lcks4NHJ2TXlBMGVKTUdFWTR5NFZnbTFCbHd6RVduRXdGRGZ0aGtTZWo4anJWTEoxWmRnMzhlbjlXLTJzMDdaaDFXdw?oc=5",
+      "published": "2025-05-18T03:26:11+00:00",
+      "source": "Transfermarkt",
+      "description": "Tractor FC &nbsp;&nbsp; Transfermarkt"
+    },
+    {
+      "title": "Tractor SC complete journey to upset Iran’s establishment and claim historic title | John Duerden - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaWpXdFlMb3o5S2pmUjNNMFN0S25kaFdsWVQzcEpadlhwcU9DRmpNVHBXdWxpUjFpblY4OUxQNzlqOENpUmpiTEcxUUtiSDZnS3VUR0QyZm9mMF90OFNjYTlhMUY5aTJuRzJxZ2psZUhLc3J5akhXVV82UUgzMG9rUFNueW1Iczd3VXVrN285aFpDNks2MVU3RzRFaUNhbUotb1ZtalpySDRjcTVUZFZTRmJjSjVLS2hwRlBkUUtPUWhLRWxBWGhXNmRGRnAyUzR3dXQ4Ug?oc=5",
+      "published": "2025-05-14T07:00:00+00:00",
+      "source": "The Guardian",
+      "description": "Tractor SC complete journey to upset Iran’s establishment and claim historic title | John Duerden &nbsp;&nbsp; The Guardian"
+    },
+    {
+      "title": "QF - 1st Leg: Tractor FC (IRN) 0-0 Al Taawoun FC (KSA) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOVRTT1NZYkxiRk5zaDBsVGFyeHRGdHU0b0Z2N3lXUHVoUjdKNGgtdU5qZi1mSmRHWnB3MUpCdlgtSlFMbXdQWTAwcUxCeVo0NDVmc0NuSVBVeGFhOXpNT1R0OGwzanlsTnh5a1JfQlpid2FCbjZIY2pFVVROZGtKb0hNcHM1SDU0blFzZkxHd1pub3lOanJWdF96TWpDSjJud3JoeEVONzhGdXlyMER4dTJCc3M?oc=5",
+      "published": "2025-03-05T08:00:00+00:00",
+      "source": "The AFC",
+      "description": "QF - 1st Leg: Tractor FC (IRN) 0-0 Al Taawoun FC (KSA) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "Preview - QF (1st Leg): Tractor FC (IRN) v Al Taawoun FC (KSA) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbGhFUndYSi1xQ2ZxLXJxTW1EZDM5UG05cEFZRTBKZW9sMTRqNFZUU0ktQ2VQcXZFR1Q2SkNUZ0N6djBpbUtaY3pnY1hiWmRERWg5OUJnRzVkazZMZlEtSWs0bHQ2NWpnanNoajR6eENqbHAwY2Jlc0hiOTFVYkhOZEs1cTV6eTlISUM3ZlhaZ1ItdDJVQ18zcEFBeEVCeDEwWHhPSGFwc3B1Nnp6aW9RSnhHUWMwV2dKVm9lbw?oc=5",
+      "published": "2025-03-03T08:00:00+00:00",
+      "source": "The AFC",
+      "description": "Preview - QF (1st Leg): Tractor FC (IRN) v Al Taawoun FC (KSA) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "Preview - R16, 2nd Leg: Tractor FC (IRN) 2 v 1 Al Khaldiya SC (BHR) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ3VuX3cxanZIS29faS0zMzBpMFMwSGtyOUFULWlkcXdCZUJxS3VTUFRQQ044WHV2elBBQmpvaTZMU0RyNjNfQ19vRUtoRWRIb1dVXzBMZXBMcHc0dnhLN3FRSHNQN243ZC05bTZVakxDclZsai1NZ3NBTlR6TWFnZExrcjlYNDhRNzlrR2p5N2JmU1Z1cGRDa2x0S2dCbFRBWE0zV29HSFNwalpOU28yUE1TRVFDWFZlRHFoSVFtQU85YXhP?oc=5",
+      "published": "2025-02-16T08:00:00+00:00",
+      "source": "The AFC",
+      "description": "Preview - R16, 2nd Leg: Tractor FC (IRN) 2 v 1 Al Khaldiya SC (BHR) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "Group A - MD5: Tractor FC (IRN) 3-3 Al Wakrah SC (QAT) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTVlIS1ExX29EbDZRT01BMGJ3WkNLMW9neDFqNGZNS18yc2hEZExCSjNYVnV0V3NWbUtQYnFPQXdWbUptMFNqQXpNdEZsbG9TVUpCbk1rV2w4VHNpSUMwWjAteWdBVHU3c1JDcmhzTjhaX0ZMMUpaX0hPMXlVa2I0djFWTGQ3Q3BWMFdMNi1OTXVsU0J4UXpGNUN1MDRwb28wdWM1SmlpS1hQdUZMT3ZkWGNEN0Y?oc=5",
+      "published": "2024-11-27T18:39:56+00:00",
+      "source": "The AFC",
+      "description": "Group A - MD5: Tractor FC (IRN) 3-3 Al Wakrah SC (QAT) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "\"Tractor FC\" has the seventh biggest fanbase - GünAz TV",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1yM0h4dFpMTUQ2Q0taSXA2SDdiVDhNbXJnbnVWYVF5cjI4dzl4enItVk9ralVPT3RaWUktWEhTdE1Rd3FjWWc?oc=5",
+      "published": "2024-09-05T07:00:00+00:00",
+      "source": "GünAz TV",
+      "description": "\"Tractor FC\" has the seventh biggest fanbase &nbsp;&nbsp; GünAz TV"
+    },
+    {
+      "title": "The logo of Tractor FC has been updated - GünAz TV",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1SVlloZGNOaHdScUNHSS1pWVFJNmZrTTl3cUI1N3pyLW1iSGUzRG8yRnY5NF9taVBJek0tU1VtWUNqeXZTQmc?oc=5",
+      "published": "2024-07-30T07:00:00+00:00",
+      "source": "GünAz TV",
+      "description": "The logo of Tractor FC has been updated &nbsp;&nbsp; GünAz TV"
+    },
+    {
+      "title": "Al-Gharafa vs Tractor FC live score, H2H and lineups - Sofascore",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WOVNldHdDcjJQRG1qZE9pcU5UMW1RODRMdXhxLV9LUnIxVkRYbmhCM0lEU2FIXy1xcmEzU25XSGdQci02YU80NXF1MTJJWTFfbWVMM2puZDFraUFkTDE0ems3V3JHTnJRS1FMMmhVSjRuRnhUNkdoSnJn?oc=5",
+      "published": "2024-07-17T16:39:14+00:00",
+      "source": "Sofascore",
+      "description": "Al-Gharafa vs Tractor FC live score, H2H and lineups &nbsp;&nbsp; Sofascore"
+    },
+    {
+      "title": "Iraqi striker Muhannad Ali joins Iranian Tractor FC - 964media",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBxZTR2VVJnVTM3YnlBakFJZWVNTmo4VlpEVml4OEpiSk9aZzAzaG5mSENidFhCLXlWODFLc1YzMzhQaUJO?oc=5",
+      "published": "2024-07-17T07:00:00+00:00",
+      "source": "964media",
+      "description": "Iraqi striker Muhannad Ali joins Iranian Tractor FC &nbsp;&nbsp; 964media"
+    },
+    {
+      "title": "Tractor FC vs Nassaji Mazandaran FC live score, H2H and lineups - Sofascore",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTExOamRHc2VCQ1h3dkxoUDJMV181SUU3TmFWY3JjVHJ4c25jeldJbU9mZWFaQlNXSlZfcTVMb3NqM0REeG9OYmh4TkVkQm9TXzBaMFhQSnJMSUk0YUFVYW1nTWtzdm1yd3FXR2NhRzRXdW1yNXZBcGdoWnNrQTF1RWg2UzNHMEFvcFE?oc=5",
+      "published": "2024-07-16T17:41:41+00:00",
+      "source": "Sofascore",
+      "description": "Tractor FC vs Nassaji Mazandaran FC live score, H2H and lineups &nbsp;&nbsp; Sofascore"
+    },
+    {
+      "title": "Tractor FC condemns terrorist attack on Azerbaijan’s embassy in Iran - azərtac",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZUNnd3hodFhERVhoY1lTbDVNSnRDaU1uaWIxX0JlYy0xUWh1Qnl5bldoWGlZQXplT3k5VXFjUWUwMnpLakZfcGtDTGw3SU1EU2lnWXZHaWlNWXVMb3RQZHpCR2ppNEx0cXZ5b2RyOE9jckdmaHFldnFfVm5vTGFhVmQ3d2E2UEUybWxlZ3UxeXJ4T1NmeWxoV1F6c2pyV0tYMEJrTVRB?oc=5",
+      "published": "2023-10-04T14:58:46+00:00",
+      "source": "azərtac",
+      "description": "Tractor FC condemns terrorist attack on Azerbaijan’s embassy in Iran &nbsp;&nbsp; azərtac"
+    },
+    {
+      "title": "Playoff: Tractor FC (IRN) 1-3 Sharjah FC (UAE) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTVQ3TGZtMGRVUFJPUHQzcHRhN2NkeUhfbHZiREZVdmpKSGNlLU1rNmdMcUR0RVVhZFEyQWxSZDloQ3pJQnFFOUk0LTRLbmNhN1NHSUg0cmcyVHNiX1ZfR29kWEtOV3NmWDR5U1lvZzlvaWxYTHlaZlBBem5vZnlyQzdTOGFTSlRxMXF1b2hVV2UteXo3T3hVTFlVd2d3N0xoZUUtUGl3Ukt3REE?oc=5",
+      "published": "2023-08-23T07:00:00+00:00",
+      "source": "The AFC",
+      "description": "Playoff: Tractor FC (IRN) 1-3 Sharjah FC (UAE) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "Tractor FC - Club profile 23/24 - Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ3dBd3h2SEtYYTV4VFZzcE02U3dvMER0RWZGN3B4OTlYRUxlNFliVmRIdloxdmZzX3V3cklyc3B4SlBPODE4LU1ab3NfTXlwNnY4MEw4Y3VlM21WY3FKU3dwQjhIZGFZclVzeG9jeHJMOTBra0ExODI0V1NuVVhUcWhTOWF2QQ?oc=5",
+      "published": "2023-05-17T15:54:24+00:00",
+      "source": "Transfermarkt",
+      "description": "Tractor FC - Club profile 23/24 &nbsp;&nbsp; Transfermarkt"
+    },
+    {
+      "title": "Tractor FC condemns terror attack against Azerbaijan's embassy - AzerNews",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBobkpVeWNoVW1NTzZRSmdWZmRmUkpkaHRzMWI1ZG42YUlORFEzWVgyRHMzYUFtMDh2WXNTMWNXRFM2bUMxMWwzNU5xSl9sajFOSXR5Wg?oc=5",
+      "published": "2023-01-28T08:00:00+00:00",
+      "source": "AzerNews",
+      "description": "Tractor FC condemns terror attack against Azerbaijan's embassy &nbsp;&nbsp; AzerNews"
+    },
+    {
+      "title": "Entry of fans of Tabriz's Tractor FC into stadium restricted - Apa.az",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUEpyelhndC0tMGtPVzhMRFhuSzI1OFRXTnNkbEVSejJRdU9veXIyVHdrUkpmdTBWM2dSc3E4aEdHVFd5VzJucEhUY2tDYUVZeGdsbC12Zm5KNUlqaHlDRXR1eGRIRlZ2amJkVGFEZVRnMDRmNlZDcXJQQWVVRmhIaWduNTZfWUpXN1g5N2FXeUd1Ujg0TkNPMA?oc=5",
+      "published": "2022-05-21T07:00:00+00:00",
+      "source": "Apa.az",
+      "description": "Entry of fans of Tabriz's Tractor FC into stadium restricted &nbsp;&nbsp; Apa.az"
+    },
+    {
+      "title": "Tractor FC - Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVTJscmlJei1aSWd2NXdOd09WdThKbnZSR3liMXpBSEN4RFNPQjNoRFpQYUViMU9CMnNVOUFhTUZJTmJyVFlwa0plUGo5ZEpodmtCNVRpU3k1Q3o3RGxJWkk4SHVncXNLenBaOGZqc1FnbXZaMTVwMEJ4XzNUZDVrZ2JIZHJEZw?oc=5",
+      "published": "2021-04-24T07:41:47+00:00",
+      "source": "Transfermarkt",
+      "description": "Tractor FC &nbsp;&nbsp; Transfermarkt"
+    },
+    {
+      "title": "Tractor FC - Transfers 26/27 - Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IVmJDb3N3WHcxY2VrTXR3Y1pPdzBRZHBaZ2U2SHlMQVhydW11NkJWX01WQUUyTTJSQWc5T3Z3emFCLW01YXJYVGdIUE83aTlyZDd4emYzbTF6Z055dTJjNXF4VnE4RnBLaG1STVZxcEc?oc=5",
+      "published": "2021-03-25T00:17:35+00:00",
+      "source": "Transfermarkt",
+      "description": "Tractor FC - Transfers 26/27 &nbsp;&nbsp; Transfermarkt"
+    },
+    {
+      "title": "Tractor SC voted Asia's Most Popular Club - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRUh5WXE1cFAycUtFRDViMTBtTm5mZ2dyb0JaZVh0ZC1ieEpNOFpJTnFrSVh1d3JRUVdjS2tWRTNzQnEwTmNtcEJkUjk3QzdaWk13NGdYUS1lbURreTdXR0o2cmJ3QUxuY3JFN2p4SjhMWjVzaVNwUTM5TU1qal9XLTI4bTBZaEhtZHc?oc=5",
+      "published": "2021-01-02T08:00:00+00:00",
+      "source": "The AFC",
+      "description": "Tractor SC voted Asia's Most Popular Club &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "Tractor SC voted Asia’s Most Popular Club - Aznews TV",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kNEUyWDJfTl85U21iYnFBODNHWjlnYmFoOURyX0x3M01VVEFqd3ZfNzAzanJZckxDVWtIR3J3azlqc2xPTDhnVnFzMndGdXlBTTlmQjhsdjVqa3JjVncwb1dnQ2FjTHQ2X2c0WURhOHTSAXZBVV95cUxPVVV3YmlzZ0N2ckZBeHBsMV84RjZMdEc4WDhueXNIaHVZZVNBa0daMExESllKMmRoRXBrb3hhN0w5cDM5R0Jvc0U0cnNEajhFNld4N0ZmbDAwdmFpUWxqQkZPTVdnWXJaeE5PUVEzbEJFeVEzSENR?oc=5",
+      "published": "2021-01-01T09:37:13+00:00",
+      "source": "Aznews TV",
+      "description": "Tractor SC voted Asia’s Most Popular Club &nbsp;&nbsp; Aznews TV"
+    },
+    {
+      "title": "The search for Asia's Most Popular Football Club: Tractor SC, Persepolis FC through to final - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWldsd19GNDVwblByQmVtN2xRX1FsN09ZVzlrc2hSME92bWlQd3oyRnNBQzlUbVgzdkhPTFVLMnh0d2V1eER6V0JiSGRZRlBDOWl4YnFCU2p3Y0FvbFdyYWdpd3g1UDB2S1dHcjJ0bHlUWE5JNHV6LURjZFQ1RTVEUmttRTg0VVZXcmdrS2gzZEwxR2l1MkFTTU9JRUlmcG13U21HRnZnMlE5c1FKRDRrWER2cTg3OEVsX1Brci1zdW5kY0hMTS1ZblR0MA?oc=5",
+      "published": "2020-12-20T08:00:00+00:00",
+      "source": "The AFC",
+      "description": "The search for Asia's Most Popular Football Club: Tractor SC, Persepolis FC through to final &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "Tractor FC - Stadium - Yadegar-e-Emam Tabriz - Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxakI3V3RtSk84T1h5T2lFVGtDMVgydmVCSnVyeXlsWWlEdU1JeG1KSkhITHNRbzAzcmk1QzlPaWZGWV9CRFo0UzE0ck9YSDl6VGxDdnh5UkhPQlNJZE1wQXJ3b0tkYnRPR09VM19R?oc=5",
+      "published": "2019-09-12T09:18:54+00:00",
+      "source": "Transfermarkt",
+      "description": "Tractor FC - Stadium - Yadegar-e-Emam Tabriz &nbsp;&nbsp; Transfermarkt"
+    },
+    {
+      "title": "Tractor FC - Club profile - transfermarkt.us",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5manMtanhZalQwMVBBeVdHNG5Hblh2QnJEMnIwVDZfdHN5Si1iQXk0c0dXYjZERUR6QV91R3UtbzNvUmF1dU1nOU9ORjhPTFNGV3JJSzNiXzFPR0p4N0NGOEY4NERkMTRNcWtPajBHaFc?oc=5",
+      "published": "2019-08-25T16:14:12+00:00",
+      "source": "transfermarkt.us",
+      "description": "Tractor FC - Club profile &nbsp;&nbsp; transfermarkt.us"
+    },
+    {
+      "title": "Tractor FC - Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOHFraTl0YklIUnZJbld1RTBoYzJVQkt1cWxaVmtqTzNhMFNiV0wzajdBUUM5ZGtSSy02djRFZDd4bzJqczhQcDNMLTdWa1VyTG1hLWFUSlhTS0R0WTNVb3loWmozSE8wNlB5RXNGMF9HVWxkTkpfcnprdnBtOWFFd0R6Z3RTdw?oc=5",
+      "published": "2019-08-25T14:44:51+00:00",
+      "source": "Transfermarkt",
+      "description": "Tractor FC &nbsp;&nbsp; Transfermarkt"
+    },
+    {
+      "title": "Tractor FC - Club profile - Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oc2l2S05mM2ludjJJRXA4blVmd1FmRVNQVGlMXzBjenNaOEVJVmpvUzF0eE5xVDE0UWlyeGFGRWJPVWdXckhMVnBUYmt2X1hvc2hGYnFPR3lWN3FIWE1GNXltTVNEU2ZXQmFlSElVMnBtZw?oc=5",
+      "published": "2019-08-25T13:40:22+00:00",
+      "source": "Transfermarkt",
+      "description": "Tractor FC - Club profile &nbsp;&nbsp; Transfermarkt"
+    },
+    {
+      "title": "Tractor FC - Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOWVmaFZ4dHV6ZDFKYVFld0xsTFFOalE2MlUzUjBvSXc4aHg3dHBNcGUxYUFaVUduZEtRWXRhOUF5ck9HaDhGODJvOGZfYk5JeTBFbGZuTV9sNVlDR1M1RnR2LUtFNDlmVDlxTTV3ZVdkLVB2blhvSUYwal9OQ2RBdm9Dekp3QQ?oc=5",
+      "published": "2019-08-25T08:21:54+00:00",
+      "source": "Transfermarkt",
+      "description": "Tractor FC &nbsp;&nbsp; Transfermarkt"
+    },
+    {
+      "title": "Tractor FC - Club profile 19/20 - Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOY0txY3paOFgtVkVNalRMVE83MzRDUk9JWFFlTi1GandBX0ZTTklxRHc0bXJ1YWNLUk1XN241NmV4aGUtejJXTUprc3RzZ2FGdGdGUktwSDFvWHh2Rzl5d2h1SmhZY3N1U2hSMWtoTkxOTFVSeVl4U3pZQnl4VFFUWERfaGc1dw?oc=5",
+      "published": "2019-08-24T22:54:53+00:00",
+      "source": "Transfermarkt",
+      "description": "Tractor FC - Club profile 19/20 &nbsp;&nbsp; Transfermarkt"
+    },
+    {
+      "title": "Tractor FC - Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbEJtclcyUmg4YkxZWEx2cGVQNzhVOHA3X0RNYkFDZWstcmtsY3VfTFZlX3MtSk1NTWlGNlFDUTMydnhxb0xIZmNKUGh0cVluSjJNRWhEbWZSWXBwTHIxT3FwZFQ4RFdjckYtMlo4M1JqWlJISXJXTGpQVmQ4ZlEzZnREREFNUQ?oc=5",
+      "published": "2019-08-24T20:09:13+00:00",
+      "source": "Transfermarkt",
+      "description": "Tractor FC &nbsp;&nbsp; Transfermarkt"
+    },
+    {
+      "title": "Tractor FC - Club profile 18/19 - Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTHRuT21fLVNrWWE3OWdEZDdmQmFUM2xHMGdPdk42a043Y2pUQ1ZSb1pLSVBzVmFheHRhYkZ6bkZkaXE1U0lFaTNGX01iX0dzblNPZGNremZzWjNhbDIzYmpPN0IxdzNTLXZCdXNHMXU2TnNkWlc5MC0wXzVSTXlJQTVKcFp3Zw?oc=5",
+      "published": "2019-08-24T14:17:37+00:00",
+      "source": "Transfermarkt",
+      "description": "Tractor FC - Club profile 18/19 &nbsp;&nbsp; Transfermarkt"
+    },
+    {
+      "title": "Tractor FC - Detailed squad 26/27 - Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrS2pDUlo2Z3BpR0hYRjdFZXFBMjhrRTRWYTRVOEw3WW1Ua3VWVVBoWGg0enJYd29Vc3J5cXNnYW5Gd2Ezalp1Q1VidGdFLTRpXzJWY2l6UWVSbnZpVTkzZmVLMkR4YmhRNWdZ?oc=5",
+      "published": "2019-08-23T01:49:49+00:00",
+      "source": "Transfermarkt",
+      "description": "Tractor FC - Detailed squad 26/27 &nbsp;&nbsp; Transfermarkt"
+    },
+    {
+      "title": "Scottish football player signs contract with Iran Tractor Sazi FC - Mehr News Agency",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb0JjNjNPVmVqRFVCU3NrcGNaeDhob0dQUHVFNmptdmxjWFpSRzFfU2tJOUJlLU5tM3N3VjVnVW81RE5ldDJYUG03bTR5SS0tcTJmVm1NVE5IazU1UEV5OTNXVGJTc0RrT0VsazJNN2hidXhuM0dJajBQZTZBV2EydkxmcWQ3S2FjQWNBQk1sVnpNOEZYVGFmSkc5TVZBeWM?oc=5",
+      "published": "2018-08-15T07:00:00+00:00",
+      "source": "Mehr News Agency",
+      "description": "Scottish football player signs contract with Iran Tractor Sazi FC &nbsp;&nbsp; Mehr News Agency"
+    },
+    {
+      "title": "Ramin Rezaeian linked with Tractor Sazi - PersianFootball.com",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQWZxN2ZJZ2N0bDFtbUN5bW1hRm11bnBycmR3T1VCa3RqWTNGblFoSklpVFUwQmtyUmxqYURJaFFKMm1IbV8ya1E4TnFuTU5IbzRjeS15RnhlYUZWNFN3MEZzUFNEdGwwU0JYXzFpRU0tUTZ2RG1XQ3R6MWVRYmctUXV1N0xlZExBUk40bVh6S1dUUQ?oc=5",
+      "published": "2018-08-03T07:00:00+00:00",
+      "source": "PersianFootball.com",
+      "description": "Ramin Rezaeian linked with Tractor Sazi &nbsp;&nbsp; PersianFootball.com"
+    },
+    {
+      "title": "John Toshack joins Iran’s Tractor Sazi FC as head coach - Mehr News Agency",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOGhNN2hhR0lqeVFaRFRiRzZTWjFFMEdJZ1lxcEt2cEJJU04tbTJrSEV5RWdSazR4ckJnc3N1VXZpSXRLSFBaVDhTZkFNb3MxR25PODNHYjNEQUZ1ajc0T1RzMFhaOF96a3dkbk1UU3NtTGg3OUwwSEhSM0VWNzVRS2tGZlM3MV9GdmVuYldFaTJLcXVWSGc?oc=5",
+      "published": "2018-06-09T07:00:00+00:00",
+      "source": "Mehr News Agency",
+      "description": "John Toshack joins Iran’s Tractor Sazi FC as head coach &nbsp;&nbsp; Mehr News Agency"
+    },
+    {
+      "title": "John Toshack appointed Tractor Sazi manager in three-year deal - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE96OHZQbFp5ckJOLXloTll2bG1aS1dMY2lnV1JaLUpQQ1NzM2k0M09yQW9CMG9iVWM0eDVOcDdGcEhFdWo3Z1RIQ0NybG1RdUxoQ0VZQUlzRmM?oc=5",
+      "published": "2018-06-09T07:00:00+00:00",
+      "source": "BBC",
+      "description": "John Toshack appointed Tractor Sazi manager in three-year deal &nbsp;&nbsp; BBC"
+    },
+    {
+      "title": "Tractor Sazi Tabriz vs Al-Gharafa - Mehr News Agency",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9PaENCeF9QelJ5RjBHenZfSzRlSC1nRXRmSXM1YmxwVjVuSGEzUVNRM01QR2xaRjZvN1RGQ2t1WU96NGVTZTFKWXYzSDl2Sm5YejZhU2J6ejRjMmhrQjl2QWcxOVVQalM5VUltSElyaFY2c0M3Rmx0Nktn?oc=5",
+      "published": "2018-04-18T07:00:00+00:00",
+      "source": "Mehr News Agency",
+      "description": "Tractor Sazi Tabriz vs Al-Gharafa &nbsp;&nbsp; Mehr News Agency"
+    },
+    {
+      "title": "Turkish Football Coach Ertugrul Saglam Signs With Tractor Sazi - Financial Tribune",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWVE4ZFp5UjFLUGU3U2tHYTdJbEFCSXVvYkVFbTNBeXNKZTZBT1AxX3hlX1ZOaWwtS1JiUVNENDJoRm5vcjdhYnZ2SUg5UWJWZ01tMlIzNVU5SUhwYkN1TXFtSFRDN3p0UnNKVERMeXdyQTF0aUdwRTdPMHRtSXhnS3NwRkwzU3ZTUWRPa0N5Y3QtdXN0TjBHVVBEc0ZETEpQWUJUU3JfTFRSNWppdkpkMmlDcw?oc=5",
+      "published": "2018-01-19T08:00:00+00:00",
+      "source": "Financial Tribune",
+      "description": "Turkish Football Coach Ertugrul Saglam Signs With Tractor Sazi &nbsp;&nbsp; Financial Tribune"
+    },
+    {
+      "title": "Turkish coach Ersun Yanal linked with Iran’s Tractor Sazi - Tehran Times",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVnROWkdIRGswRm9qLWJnczhCNDE2NzBCSlFiQVpQUHhiRGhyQ19abVVtV25hOGtzbkstSGpGV0IwTVktX0FaanBPM3FmbHo4QkUxb3d6YUJ3UjVzeUxUanFuamlfMVBQUzRXSWktLVFzWDU0OVlkN3IyNWM3QmV1bERzN05FcG9ZbWZ5V2NkbkdTbjc5QmRKUHZpdk85dw?oc=5",
+      "published": "2018-01-16T08:00:00+00:00",
+      "source": "Tehran Times",
+      "description": "Turkish coach Ersun Yanal linked with Iran’s Tractor Sazi &nbsp;&nbsp; Tehran Times"
+    },
+    {
+      "title": "Tractor Sazi defeats Pakhtakor in Tabriz - Mehr News Agency",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUFJ1NkxjVnZneHZaZHdYeGtxR1ZKVDZHTFBadXVqZWJvUTUzSWgzS1JIOEI1ajQ0bjZWQVBHQTNHQWVGc3I2SFBEbFBva0xXMDdXblJ5TWJ4UFJmMmNvejlmN3RFUDFNa0xxRmx6OXhjemZONkxOWV85aHZNb3JFSEln?oc=5",
+      "published": "2016-04-07T07:00:00+00:00",
+      "source": "Mehr News Agency",
+      "description": "Tractor Sazi defeats Pakhtakor in Tabriz &nbsp;&nbsp; Mehr News Agency"
+    }
+  ]
 }
