@@ -1,8 +1,15 @@
 {
-  "updated_at": "2026-11-30T10:37:46.608651+00:00",
+  "updated_at": "2026-11-30T23:42:45.173331+00:00",
   "source": "Google News RSS; broad Persian and international searches without a fixed date limit",
-  "count": 130,
+  "count": 116,
   "news": [
+    {
+      "title": "گزارش نتیجه تراکتور و ذوب‌آهن در تبریز؛ گل‌ها و جریان بازی ۷ آذر - آسیانیوز ایران",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTjJQY0k0aUU2RmZlMnVuT3ZMdFNuVHA5MGllcGdCTWtNUUt3OVMtN1VWemdPSDFTYl8xVXVueUdTWXZsWEd5MFJnQ1lNSERoVl9xM09mbVBxMmdqeThWSWlpdXNINFRETkN0SXM1N1N2Q2RJOHd0M2V1ZUk2dnZXRGtydlpscUEyV1NDWnR3SUJwcmNGY1dXa1lfb0w5WUZwUUE?oc=5",
+      "published": "2026-11-30T17:53:06+00:00",
+      "source": "آسیانیوز ایران",
+      "description": "گزارش نتیجه تراکتور و ذوب‌آهن در تبریز؛ گل‌ها و جریان بازی ۷ آذر &nbsp;&nbsp; آسیانیوز ایران"
+    },
     {
       "title": "ذوب‌آهن کابوس بزرگ ستاره تراکتور - vista.ir",
       "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQakdQOUZGNlF2MlJ2ZjJ1c0RXTURNZmtwRWxkS3J5RjZFd2hkQndzU01MLThya1RidE15cUVCSEdadEZRaFAtbEVuV0NDY1lXUXVvQVdka04tUDJqeWRZNU8ydDVIUmYwUDdnLW9VekxUOTJ6cVZGLXAtV1RVaWJYZWN1SmhyRjRSQmtzX3VGVjlDVlk3SXdRRlhfRzZjai1VRVNLNTBLTThRWDRmYWIwRE83RmZCVGJfZ3RJYm1FWUNDQjNmOVdhX0hsY09naFJIcVBSQWJHU0hJY0o4VTdCblBmMW83dWZQR2FieTZ1aHRpNC1YQTJrRWdGbm03OHJ2RDFwTHB2bkVHdm9fakFyTHpmX0loMjh5Z0ktdk15QXBvT2djVFE?oc=5",
@@ -16,13 +23,6 @@
       "published": "2026-11-29T02:18:34+00:00",
       "source": "vista.ir",
       "description": "بازگشت فوری فولادی‌ها به اهواز/ شمارش معکوس برای جدال با تراکتور &nbsp;&nbsp; vista.ir"
-    },
-    {
-      "title": "استارت تغییرات در تراکتور؛ بازوبند کاپیتانی برای دنی هم شگون نداشت! - شهر خبر",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Mb0xZLU9UbDN2MHI3UWhRQzMwMkVuZnlNSjI3YUJTaDU4SFBHcWdrWW9DOUJoSmQyb0MyNjd6WUNpSFJ0MFJtb25NUU5jdTVqaURYYVJMZ0NXYkQ1bGc?oc=5",
-      "published": "2026-11-28T15:22:00+00:00",
-      "source": "شهر خبر",
-      "description": "استارت تغییرات در تراکتور؛ بازوبند کاپیتانی برای دنی هم شگون نداشت! &nbsp;&nbsp; شهر خبر"
     },
     {
       "title": "خلاصه بازی تراکتور 0-2 ذوب آهن - فوتبال برتر",
@@ -51,6 +51,13 @@
       "published": "2026-11-28T14:10:31+00:00",
       "source": "ایلنا",
       "description": "ویدئو: خلاصه بازی تراکتور 0 – 2 ذوب‌آهن &nbsp;&nbsp; ایلنا"
+    },
+    {
+      "title": "تراکتور در سراشیبی سقوط؛ دومین شکست پس از فاجعه آسیایی - صبح فوتبالی",
+      "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxQSEJTaERPajVSbWRNNUJlaTFJamlOdFZELU5GY1ptU08xT2xNZHZEVnBibGNwODQyQm91anFWeG00VmpFUkJpOFhxd0pDdl9TTjN5aGhaSE9aSzVSMGZabTk0cG5sSGJCeWZ1cVRqdTBlMm1LRm1odGZvUGhPM0JRSjM4UUpxLV9sTUppUWFueXdXT0t2RndFeHBoTzZaYzczM2FydmgwQ01GZm9rS3hEUnI1ZkhvTld3UG16RG5kVDJpNWZNZEJxLVl0bFQtSFRuY05YWnEySHVudEdIclBoVHZFVmk5enVVdW9GYWtndWVKNlloRzAtNzVwSEZQWXc4TnNzZ05CSU5ZSnZ2WTZIc3FyVWhtQjdKWVE4V3RSZzg4bGpQMFBIOEFzV3R4eEF5ZWNzVHhnV3MtSm9Ia2tMcjZQNmt1bG1yb1lhUHlpc05yMnVwUWpvYWdpSkRRTEZJc2ZIMC1OcW1XSEVuWkFFa2dxMUgyeTV3bDlIODVDOWlBaENJX1k3ZWh2YmE1TmxpNEllc2dGSW1lT1c3MG1Xam9STXNWelZkN3BfTjNRd3NqTjBZS3JRd3lab3FNUQ?oc=5",
+      "published": "2026-11-28T14:09:53+00:00",
+      "source": "صبح فوتبالی",
+      "description": "تراکتور در سراشیبی سقوط؛ دومین شکست پس از فاجعه آسیایی &nbsp;&nbsp; صبح فوتبالی"
     },
     {
       "title": "تراکتور 0-2 ذوب‌‌آهن؛ بغض ربیعی مقابل چشمان نکونام ترکید - فوتبال ۳۶۰",
@@ -123,13 +130,6 @@
       "description": "ترکیب تراکتور مقابل ذوب‌آهن در هفته چهاردهم لیگ برتر اعلام شد &nbsp;&nbsp; خبرگزاری دانشجو | SNN.IR"
     },
     {
-      "title": "ترکیب احتمالی تراکتور مقابل ذوب آهن اعلام شد - شرق",
-      "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxNNWJweVNPN0U3cHNvb0c0bkg2Tk9ubm9zTTJ2U015Q0dpRjhJMjQtQk1tRUNqZjctWTdxdEJLOXJuLTJTYXduSzVfczM1eC1xNDJuMlhmbVNERFJhLWdNNkJCVXdGU2VZYmxvWWd5Q19iOHFROVlzY25fdlhCMFFRXzhldi0yRXdDUDFmUldGZmE0eWk2amJQRV93Vm1UbFNmdUNFSTd1SGpBU3VJQ3oyZlFXU0Q5S0d3SVVIZUdOUTZpd0hzTlY0ZHFFNThiS0hJekptbDR1bVJjb21nak9xWXlvbHNDcDNaRGNrY1dBcEVSb2tHRnZOeXQ1MmdhZ1FRbkExeFdudXdSVlh1RWs0RDZFUkk5dHBLRTV2Q3MwZUFtenRHLUpvbktERldQYlBJSk1uNFkwbllTalNja2dERzFacEhfZFlHQVBYT0Q5ZkVWR0hFdm9QdDNRRWhrWFd2SG1ucERtejNydWIzM0RCNUJkOElSZTZCRWRwUVNuY192aTlmVHRReHJkZDRxcUZlU3NfQlpUZFh1RVBHLVM5bUZ4am5TZXd0cjhSbUk3TFNOSDhKUUlYZ21sT2g?oc=5",
-      "published": "2026-11-28T09:03:11+00:00",
-      "source": "شرق",
-      "description": "ترکیب احتمالی تراکتور مقابل ذوب آهن اعلام شد &nbsp;&nbsp; شرق"
-    },
-    {
       "title": "آخرین اخبار - بازی تراکتور ذوب آهن - vista.ir",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMDFLbUpRQzVmdUpoTzhKd0NhQmdsaXVnYTVjWXozc3pXdVBMS3RpOTljYkYzZnJpVUlTMkNyOGxjRnNWMXE1RU9OcHdVOExEcXZZeldHVHJYNXhVUHUtalFvbGQ4TmQ4VENmRUlOc2NlVWxKQzc4VEdrNWREclVqbmp2UldzaGVqRWpLUlNNdW1QT0dWT3FhUG80cDhHUUtIUVEyRWN6SDdOR08yVy1ZUWQtSFpScUQ0T0VJVERIT0dlN3My?oc=5",
       "published": "2026-11-28T06:42:07+00:00",
@@ -151,13 +151,6 @@
       "description": "MD5: Tractor FC (IRN) v Al Wasl FC (UAE) &nbsp;&nbsp; The AFC"
     },
     {
-      "title": "AFC Champions League Elite News: Tractor Sazi vs Al-Wasl Confirmed Line-ups - FootballPredictions.NET",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOXc3aGZ6MDN6NHQ3SE1FVktKSjhkT0RFLUpvYWJuQUR1bGNPNDdHRnhlNk9uWkEyMjZkT3lLT2JHVmYzQXhmUE1WY1ZnUmNWS3RQZXdIcGVsQTdhSmpibl9iX2hlVDFpQk5mMEluVW0teUhyY05lbWpYX2lFYVJfWE1PWQ?oc=5",
-      "published": "2026-11-23T15:45:22+00:00",
-      "source": "FootballPredictions.NET",
-      "description": "AFC Champions League Elite News: Tractor Sazi vs Al-Wasl Confirmed Line-ups &nbsp;&nbsp; FootballPredictions.NET"
-    },
-    {
       "title": "Preview: Tractor FC (IRN) v Al Wasl FC (UAE) - The AFC",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVjVTTGNPWHhaMWhqVFpmMEc1cUVzWl9JdjdZUmxKOEI5RTNvUkxwR3dpUWNMbkNvZjZQQjR0T2ZlVks4Q1d5enlCSTYyNUJNcTJScTdyNG1hQlhIeVhiX2tJcUtvSnZMZVZpRDM5Qk1uejNTdHlqWjlPTFFNcG1OUUI4ZUlaUHNqREZ2WUV6MlplUnRBWVcwellDN1M4SFZ5aU9QYzd2RWF4QlJ4?oc=5",
       "published": "2026-11-22T05:57:21+00:00",
@@ -172,13 +165,6 @@
       "description": "MD3: Al Ain FC (UAE) 2-1 Tractor FC (IRN) &nbsp;&nbsp; The AFC"
     },
     {
-      "title": "AFC Champions League Elite News: Tractor Sazi vs Neftchi Farg'ona Confirmed Line-ups - FootballPredictions.NET",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSm5uVDhQV2lKVG1RZUFXbVJablNMWDZTOE9XVThDQ2JYdTZUUDNRWVRRYm8tdGhKT2MxZEdiMERoVEw0eHN4VjFxT3pTTzZrV1d0Wl81cFBWb2ZpYWlsc25fWWFtRUhZSXJYekZQZjVFcWFtdHh6UUQ4RC1pRi1fNG9obGVDMlJXZi1UajlR?oc=5",
-      "published": "2026-11-05T00:21:44+00:00",
-      "source": "FootballPredictions.NET",
-      "description": "AFC Champions League Elite News: Tractor Sazi vs Neftchi Farg'ona Confirmed Line-ups &nbsp;&nbsp; FootballPredictions.NET"
-    },
-    {
       "title": "MD4: Tractor FC (IRN) 2-2 PFC Neftchi (UZB) - The AFC",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVGk3RDNSa2R6YnJDaGNwZEZXYUlfNE1fcmQ0M0hmdDRSNkdiWlB5U0FVVFlreWJwSTlub3pmeXBya0JuYTdKNlc0NFJGUUdjYXFVOWJNekp5UVZGM1BUampxZHo4TWwyUGdHWC1RRWZQWG1mSDdVSzhXcGR2YjZBTWJsNTZFVmdjX0RORlVGRFJLaUVaeVd2cHNXTElGYnRtRVN1QWVkdnZuZ1E?oc=5",
       "published": "2026-11-03T08:00:00+00:00",
@@ -186,25 +172,11 @@
       "description": "MD4: Tractor FC (IRN) 2-2 PFC Neftchi (UZB) &nbsp;&nbsp; The AFC"
     },
     {
-      "title": "Tractor Sazi vs Neftchi Fergana Prediction: Cautious Iranians won't keep the match low-scoring - Telecom Asia Sport",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSUFrNFBkM1YxcUtSeFFZSFhuUzZrS1lLZFh3OHkyOF9JYlRjdVZLckJ2ZDdUMm9RZVJpMmhReHJ0OS04MlVoSUxrZ1dqdTZaWVJ3dGNtTnZ3MVdzdWlpT2hrSmNtX0lMckdIVEloQjlQcjJGa0w2TTRaQVh1eE45b2x5bDBsYzFRU3VUZ2tOVnNUNnBxYlBYMjV0QUVJZm9sU2VrSDVXMTFhaW44WEhIWG1SS2k2REFpSlhzVlgyajIyZThidVVsS2JpdmZKWVVKRkhzZjdIQnJkU2c?oc=5",
-      "published": "2026-11-02T08:00:00+00:00",
-      "source": "Telecom Asia Sport",
-      "description": "Tractor Sazi vs Neftchi Fergana Prediction: Cautious Iranians won't keep the match low-scoring &nbsp;&nbsp; Telecom Asia Sport"
-    },
-    {
       "title": "Preview: Tractor FC (IRN) v PFC Neftchi (UZB) - The AFC",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVUxNc2FzbVRPdXZWSFJtNEhVaDkxWTF1MGVLRnU1dVFPanhhazV1c3Nab0MtSU56dFVzRUFDa0xSX1lTZjBXMnRXZGNvVkpIblRvQ2hCMlNfYnc2RW5MZi1TOXJOazk2bnRsRGRxakxZbXZHakY5cjJNUGh1V0Fka0NtWW1qVkhtSkZmS1JZT3VMZGNmSThYb1Nqd3MtSjZpeGRTc1dWSjdORDg1SVE?oc=5",
       "published": "2026-11-01T07:00:00+00:00",
       "source": "The AFC",
       "description": "Preview: Tractor FC (IRN) v PFC Neftchi (UZB) &nbsp;&nbsp; The AFC"
-    },
-    {
-      "title": "AFC Champions League Elite: Al Ain beats Tractor FC [VIDEO] - PersianFootball.com",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaW5iM25SNEYzY1lUbnR0dkIySkRZR0xmaVd3MGVpLWs4WjBHNFFNZTNSNWljU25Pc3ZQYUpXZG0tZUdmcDFjNEExVFB3Z2Z1ZlNvYVVONklKQVRvYk9DQ0dqdVE1dGRBUU00TFBCNTNTVEx0VWxtclhoampIcXlqeGNPd2dHT2VXR21wTklkeXJjX2ltR3ViNW9uSDVsQXVhTEVHTXpMY0U?oc=5",
-      "published": "2026-10-29T07:00:00+00:00",
-      "source": "PersianFootball.com",
-      "description": "AFC Champions League Elite: Al Ain beats Tractor FC [VIDEO] &nbsp;&nbsp; PersianFootball.com"
     },
     {
       "title": "AFC Champions League Elite: Al Ain beats Tractor FC to maintain perfect start; Title holder Al Ahli edges past Al Gharafa - Sportstar",
@@ -219,6 +191,13 @@
       "published": "2026-10-27T07:00:00+00:00",
       "source": "The AFC",
       "description": "MD3: Al Ain FC (UAE) 2-1 Tractor FC (IRN) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "#ACLElite | Al Ain FC (UAE) 2-1 Tractor FC (IRN) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZGwyNjlENm5wd19rYjFYOGF6cHkwVmtjOHNpUkNwVnlqYzRlU0lIdWR5MmMwWFBpT3lsTGRHQ2Ztc1JUVTlnV01fa2l0UC1udzA5Y2ZiLWtKdWd5SjlLd05tZjJVTkZJbXVGdm9NLUQxSjVtNkpTbUw1enRUSzh4cV9qaDZSQnhad1J1dVNXTU45aVA5RVJNZmJoZEVtZ1BleEZpUGFNbzFWTG1CbGo1XzRsMVA2Zw?oc=5",
+      "published": "2026-10-27T07:00:00+00:00",
+      "source": "The AFC",
+      "description": "#ACLElite | Al Ain FC (UAE) 2-1 Tractor FC (IRN) &nbsp;&nbsp; The AFC"
     },
     {
       "title": "Al-Ain vs Tractor FC live score, H2H and lineups - Sofascore",
@@ -247,13 +226,6 @@
       "published": "2026-10-22T07:00:00+00:00",
       "source": "Sofascore",
       "description": "Tractor FC vs Sanat Naft Abadan live score, H2H and lineups &nbsp;&nbsp; Sofascore"
-    },
-    {
-      "title": "Tractor Scores, Stats and Highlights - ESPN",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QN1Q5Z3FZRnhxVlF6TkFFYWhwVHRGVUtsVHNtX2Z1MGMzVG1BOXhGMExFNV90VXJvbkZ0Z0Y0NHcyNUtnRnA0TzFBZ0RKV3lBZ25CenZTeEZMNkZWV2Jja2hfTnVqdw?oc=5",
-      "published": "2026-10-17T22:44:22+00:00",
-      "source": "ESPN",
-      "description": "Tractor Scores, Stats and Highlights &nbsp;&nbsp; ESPN"
     },
     {
       "title": "Tractor Sazi FC - Sanat Naft FC, - Azadegan League - Match sheet - Transfermarkt",
@@ -298,6 +270,20 @@
       "description": "MD1: Shabab Al Ahli (UAE) 1-0 Tractor FC (IRN) &nbsp;&nbsp; The AFC"
     },
     {
+      "title": "#ACLElite | Shabab Al Ahli (UAE) 1-0 Tractor FC (IRN) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSUVtSUtSNTVGZjV0R3NJZTcxeU1qVzJiTEg0UUVBV3RMQ3Z5UDJQelRLZVVaQXFjTnpTSmg1Q1p1cmlseFN4ZXRmQ2tYbEhFdGdzaXpXeFdmb191LXdQQ2lJU0tlRnlTS2RMUWJ2dnFtQXZ5dENMMi1WMmhqNUc3NHBmQVVibmE0S29UY3BrTGU1UXNfQXNYdHJGZ09JYUdzbXhvX0RWc0ozQWhyVUEzQVQzbGhPY2EydnNvNw?oc=5",
+      "published": "2026-09-15T06:10:11+00:00",
+      "source": "The AFC",
+      "description": "#ACLElite | Shabab Al Ahli (UAE) 1-0 Tractor FC (IRN) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "MD1: Shabab Al Ahli (UAE) v Tractor FC (IRN) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQS1wRHJ3ajJmNHQtSWFORWNnbGkwc0dnNGZNVEtaNFBEdTRGTTBRY0ExSlBXWjhZUXd4elRkZGNfR3RrOEF6QUZ2eTRINzMzZVhKeWZqZnFVdXpHdExlMVZkcTcxRU9ZNVZ3b1UyS2Z3NXVXZEVNendMcTZ5TVZFRE04U0J0Y0t0MjVKVkw2TTZrMXBIdnlGa2FTOEtHVzNudFJsRm44OWJHbUN0elRaYg?oc=5",
+      "published": "2026-09-14T17:53:56+00:00",
+      "source": "The AFC",
+      "description": "MD1: Shabab Al Ahli (UAE) v Tractor FC (IRN) &nbsp;&nbsp; The AFC"
+    },
+    {
       "title": "Shabab Al-Ahli Dubai vs Tractor FC live score, H2H and lineups - Sofascore",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOemNMZlBRMWtjRmpHbU42MGpZeW5hXzNXaW1UaUxLVF90NE5LWDVGVmUwTzVoSm0xUUZvell5Zndnb1hncUszRFk0ZmdQT1hrZnROTzY2T01aTGZEaTllSUtWemJGLXNMb21JMm43emIwUUpMcnFuazkyQjNfdFpRd3lZZ2x4Sjl5?oc=5",
       "published": "2026-09-14T07:00:00+00:00",
@@ -310,13 +296,6 @@
       "published": "2026-09-13T07:00:00+00:00",
       "source": "The AFC",
       "description": "Preview: Shabab Al Ahli (UAE) v Tractor FC (IRN) &nbsp;&nbsp; The AFC"
-    },
-    {
-      "title": "Tractor FC vs Neftchi Fergana live score, H2H and lineups - Sofascore",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNX0VPZFhtY1RnMlpXMURoMXhLUlFwWFZkd1NhbEtXWWcyNzg4WHUzSU5uUDNxNi1LWTFiU1JnYmNtUGZtdDFGeHJ6eW42M0VUZTRMb1g4dkw0YjJUaE9NekY3eUpOcnlNYXlYS1J3M3ZSOW9MV3NUR2pacTl5WGJOMA?oc=5",
-      "published": "2026-08-20T12:12:12+00:00",
-      "source": "Sofascore",
-      "description": "Tractor FC vs Neftchi Fergana live score, H2H and lineups &nbsp;&nbsp; Sofascore"
     },
     {
       "title": "Tractor FC vs Al Shamal SC live score, H2H and lineups - Sofascore",
@@ -389,13 +368,6 @@
       "description": "Iran's Tractor FC run out of gas to exit Asian Champions League &nbsp;&nbsp; NST Online"
     },
     {
-      "title": "Shabab Al-Ahli Dubai FC vs Tractor SC Prediction and Betting Tips | April 14th 2026 - Sportskeeda",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLTE0U0R2MGtNVTNlVmtFNXlIMG1hQVhHeWdCTTNhQlMzU0xrcFpaS0dENWNYMi1yZ1QwRU9qMTBhNERhOWRmY1h4cjIyWkNnWHRHb19ZQUJGc09feUt6dzZ5RklmeXVlVXh0Qy05LVQxOHBQaXlCZW9nYWdpVnRzS2YtSmtqVFBfOGllMHhyX1FFbF9JUmxhNlRRRFRuRTduT204VzlEWC1RN1pkby1JNU8tMFI?oc=5",
-      "published": "2026-04-14T07:00:00+00:00",
-      "source": "Sportskeeda",
-      "description": "Shabab Al-Ahli Dubai FC vs Tractor SC Prediction and Betting Tips | April 14th 2026 &nbsp;&nbsp; Sportskeeda"
-    },
-    {
       "title": "Iran's Tractor FC run out of gas to exit Asian Champions League - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeFlUa1FLRzczd3RGdFVHRXlTUzJzek80UHJoR0RMTHA2TzFyQldvVFc0YWtWSmw3UjMtX2oxdUU0dEI4UmtaLVBBaDBxWnZFYVlIODVQeGM4Z183Z2lwTWt3OXhCWnhUOEtfQUhRS1B1VDRZblFzZTZEUDEtcGxSeDRSNmxMZ25qUG9kbE5icXQ1WmcyeEVnekZHNXoyVENvLVh1WVZUS1FYUQ?oc=5",
       "published": "2026-04-14T07:00:00+00:00",
@@ -403,18 +375,18 @@
       "description": "Iran's Tractor FC run out of gas to exit Asian Champions League &nbsp;&nbsp; Reuters"
     },
     {
-      "title": "Iran's Traktor arrives in Jeddah for ACL round of 16 amid war - ESPN",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTnBBa2YyTU5RclNwTHYyWDlsLXNfZW9mQnpMVEFKSnpnVllWUHd1cDFSbjJ6Q3RfMlVvNEc2anFwU2FiVnZmblhid3hUQV84TjI0X2hKVHc3c0R0UERVNzE0TnJiWGExaHZfZjBEWWZwc1pGUVpOR1FPcHBIeXpPbkJqY3JjbG9PdEF4TTdhcW1vTFZvalZ3?oc=5",
-      "published": "2026-04-13T07:00:00+00:00",
-      "source": "ESPN",
-      "description": "Iran's Traktor arrives in Jeddah for ACL round of 16 amid war &nbsp;&nbsp; ESPN"
-    },
-    {
       "title": "R16 - Preview: Tractor FC (IRN) v Shabab Al Ahli (UAE) - The AFC",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ1AtaVc1QXlXUG14VV8wcWFHS1hPUDdiMFFKOVo0Z2pqaTZaT2VjRzBUS0l2V2cyUnh5dVdDWWhyV0NJRE0xc3JTVWVxeUowQnItTG9TaFlJeC1FWHJKRTJfb1ZldGFiVDRCSDdCRVZka1BlQVc1N29FNDVtVmhxcDZMSGtMclBrWHNadzZTSm52bGJiZUJSNDE3NGhLTDdIelRrRmcwY1pXWTgyaVZQcDZYWkEyRU0?oc=5",
       "published": "2026-04-13T07:00:00+00:00",
       "source": "The AFC",
       "description": "R16 - Preview: Tractor FC (IRN) v Shabab Al Ahli (UAE) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "Iran's Traktor arrives in Jeddah for ACL round of 16 amid war - ESPN",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTnBBa2YyTU5RclNwTHYyWDlsLXNfZW9mQnpMVEFKSnpnVllWUHd1cDFSbjJ6Q3RfMlVvNEc2anFwU2FiVnZmblhid3hUQV84TjI0X2hKVHc3c0R0UERVNzE0TnJiWGExaHZfZjBEWWZwc1pGUVpOR1FPcHBIeXpPbkJqY3JjbG9PdEF4TTdhcW1vTFZvalZ3?oc=5",
+      "published": "2026-04-13T07:00:00+00:00",
+      "source": "ESPN",
+      "description": "Iran's Traktor arrives in Jeddah for ACL round of 16 amid war &nbsp;&nbsp; ESPN"
     },
     {
       "title": "Asian Champions League Elite: Iran’s Tractor FC in line for Saudi quarter-final - South China Morning Post",
@@ -429,6 +401,13 @@
       "published": "2026-03-25T07:00:00+00:00",
       "source": "Al Jazeera",
       "description": "Asian Champions League quarterfinal sends Iran’s Tractor FC to Saudi Arabia &nbsp;&nbsp; Al Jazeera"
+    },
+    {
+      "title": "Tractor FC (IRN) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWG95MEtCR3RZSXBfbWFjODZnd3dFQUtqUkUzcDlkRmhHeFlMaGxFYmw5cnJUUFJtaUU2NENzUS1iUHB5bmdNSWpwb202N0FDWk94WmhEMDlOY3ZJemtnYlhZN2llU1dGSkphd0RGUXRUTjZUWm9Tb19IZm85cFRjdQ?oc=5",
+      "published": "2026-03-05T23:56:30+00:00",
+      "source": "The AFC",
+      "description": "Tractor FC (IRN) &nbsp;&nbsp; The AFC"
     },
     {
       "title": "MD8: Al Gharafa SC (QAT) 0-2 Tractor FC (IRN) - The AFC",
@@ -473,6 +452,13 @@
       "description": "MD6: Tractor FC (IRN) 2-1 Al Duhail SC (QAT) &nbsp;&nbsp; The AFC"
     },
     {
+      "title": "#ACLElite | Tractor FC (IRN) 2-1 Al Duhail SC (QAT) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRGxwVVZPNnVIeERIQTRsMUgzSDhva1FOeVRmOVlxclljamJ4dEF3TEMzMURsMV85bnlSMnE5UU1wdG9UM2hLb0VIODVUV2ZTZ3piT2JNbkVXc0dZTU9nQlo3VEd5X2lSYTVXQ3J1Qy1xRU0ta0JPazViVVdQSmVnZkhrak1qOUhjdzV3eHd0czhlRk9oWlh5eThIZlpwVUxQQTBPTmVXUTg5VF9hMVAweVMxdmdQaWw5R3c?oc=5",
+      "published": "2025-12-23T08:00:00+00:00",
+      "source": "The AFC",
+      "description": "#ACLElite | Tractor FC (IRN) 2-1 Al Duhail SC (QAT) &nbsp;&nbsp; The AFC"
+    },
+    {
       "title": "Tractor FC vs Al Duhail live score, H2H and lineups - Sofascore",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Vang2aUcxWXN6S0NKdGt6b0YxZmRrX2xjREh3b1lLVUYxUkMtNDRuUS1xUUpQc3hHNW5yUW1pdUExN0hjYU4wWXRyaUwzNXZpLW8zOW5Na3NNTVhycW9oenNoTGZJbFgzUjRfS3ZTa1JiVnZualg0NA?oc=5",
       "published": "2025-12-22T08:00:00+00:00",
@@ -485,6 +471,13 @@
       "published": "2025-12-21T08:00:00+00:00",
       "source": "The AFC",
       "description": "Preview: Tractor FC (IRN) v Al Duhail SC (QAT) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "#ACLElite | PFC Nasaf (UZB) 0-1 Tractor FC (IRN) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbEc4ZExxU29FTnNST1pSVW9QY3NFMGI2OHREZEtaTmhtM2NRQnVGUmtEclZqOTNJclV6MWh3UlhmZzhNTGlEVFdmVUNNY0tFOVJ3NFJIRHFNYlI5dnNnTkVGWXhzdU8tTUFLaGQ2RWluQ21sOXhYWXRLSGNTbVRKaExudkw2eWNNbzJkVnhoX1MxNnFUVjNzM3JMRVV0Sk9tQXlWS3JCNW1iMmY4SVJRalVkWk5QQQ?oc=5",
+      "published": "2025-11-25T08:00:00+00:00",
+      "source": "The AFC",
+      "description": "#ACLElite | PFC Nasaf (UZB) 0-1 Tractor FC (IRN) &nbsp;&nbsp; The AFC"
     },
     {
       "title": "Nasaf Qarshi vs Tractor FC live score, H2H and lineups - Sofascore",
@@ -557,13 +550,6 @@
       "description": "Preview: Shabab Al Ahli (UAE) v Tractor FC (IRN) &nbsp;&nbsp; The AFC"
     },
     {
-      "title": "Shabab Al Ahli to face Tractor Sazi in AFC opener - Sharjah24",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oYnBCTXR6YUZKdVVzVXBEZWJNU2ZPUmdBaFhIREtOUy1mMGpfeEJMd3ltRndtdGRWM3NtZ2M3anc5eUNLaWQ2d29mbWUtVDkyQUVLeFJuVEpWZ1U?oc=5",
-      "published": "2025-09-15T07:00:00+00:00",
-      "source": "Sharjah24",
-      "description": "Shabab Al Ahli to face Tractor Sazi in AFC opener &nbsp;&nbsp; Sharjah24"
-    },
-    {
       "title": "Tractor FC vs Al-Sadd live score, H2H and lineups - Sofascore",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15RnRDS3N3TC0zNHhEb1lZM3NXWmkzRW9PR1JNd3lhLXhCY1lkQ2F0c2d2WEY2LTJDTHdBU2ZiNFYwRDZXRWJrMHQ5VG42b0V2RWZ6SHViRmo3Q1UzQ3RMVE9LSUpvZG1GVHloeFFJQV9wZFZJeHc?oc=5",
       "published": "2025-08-18T03:20:23+00:00",
@@ -578,11 +564,25 @@
       "description": "Iran's Tractor Sazi: The world’s most followed football club by Turkish fans &nbsp;&nbsp; Türkiye Today"
     },
     {
+      "title": "Tractor FC - Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNelUteG1DOWlGS3dNd25VOEI3M2M3VlFXdEpBUWhHbEhZVkMxTUIxb1ZjZS1SUHJ5bFBfRHFjVzVkQk5Lcks4NHJ2TXlBMGVKTUdFWTR5NFZnbTFCbHd6RVduRXdGRGZ0aGtTZWo4anJWTEoxWmRnMzhlbjlXLTJzMDdaaDFXdw?oc=5",
+      "published": "2025-05-18T03:26:11+00:00",
+      "source": "Transfermarkt",
+      "description": "Tractor FC &nbsp;&nbsp; Transfermarkt"
+    },
+    {
       "title": "Tractor SC complete journey to upset Iran’s establishment and claim historic title | John Duerden - The Guardian",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaWpXdFlMb3o5S2pmUjNNMFN0S25kaFdsWVQzcEpadlhwcU9DRmpNVHBXdWxpUjFpblY4OUxQNzlqOENpUmpiTEcxUUtiSDZnS3VUR0QyZm9mMF90OFNjYTlhMUY5aTJuRzJxZ2psZUhLc3J5akhXVV82UUgzMG9rUFNueW1Iczd3VXVrN285aFpDNks2MVU3RzRFaUNhbUotb1ZtalpySDRjcTVUZFZTRmJjSjVLS2hwRlBkUUtPUWhLRWxBWGhXNmRGRnAyUzR3dXQ4Ug?oc=5",
       "published": "2025-05-14T07:00:00+00:00",
       "source": "The Guardian",
       "description": "Tractor SC complete journey to upset Iran’s establishment and claim historic title | John Duerden &nbsp;&nbsp; The Guardian"
+    },
+    {
+      "title": "#ACLTwo | QF, 2nd Leg: Al Taawoun FC (KSA) 2-2 AET (2-2 AGG; 4-2 PSO) Tractor FC (IRN) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVnc5MWtWanpGNDRHdjJtRmYyNjM5cWNtc25vNXdramNTcEswMUQwQjRuVy1pSk9Dc2k1amIwT3BjVTlNZS15MlFHQXVSc2xBajJuWnFGN1plNG1RdUl2VldWd0JQNVMyaElpMFJ1NWEtc1B6NU5PeEFYS2pXN0JoNDFXU2JVRW10QU1KQUhpc3BFaUdPbHQ2aHR2OV9nY0JTZl9zYkJXY2QwbHN0XzlNdkxVUVQ0SzJ4eXJQc3NOYWxQTVRnU3lzUk1aTHhoMkVrUy1Ed2xpUWFQOGhtNkpB?oc=5",
+      "published": "2025-03-12T07:00:00+00:00",
+      "source": "The AFC",
+      "description": "#ACLTwo | QF, 2nd Leg: Al Taawoun FC (KSA) 2-2 AET (2-2 AGG; 4-2 PSO) Tractor FC (IRN) &nbsp;&nbsp; The AFC"
     },
     {
       "title": "QF - 1st Leg: Tractor FC (IRN) 0-0 Al Taawoun FC (KSA) - The AFC",
@@ -599,6 +599,13 @@
       "description": "Preview - QF (1st Leg): Tractor FC (IRN) v Al Taawoun FC (KSA) &nbsp;&nbsp; The AFC"
     },
     {
+      "title": "R16: Tractor FC through despite stalemate with Al Khaldiya - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZmNyQUFxNWNMQ2QyMy1ER2RzRzAwYko3bU9WNDJ2eWw5TlduYl9EOWxaOVF6UGF3clhPNG9rSFRUcnJSdzFLMDk0S0JnUEEtc1J5YWsyVFhxdWwyTEhsVWFUU3hpU1RCZ191d2pNeVYyR3NmNVQyX205ekxjVkVadEZPMXNPdEhIRFR3dnRJcUlLeF9QZFlLSDZ3T0w1NWRDelFaV2ViU2k1NU95c3M4LWF6R2RzTkJDSDBpMUFDdnA3UQ?oc=5",
+      "published": "2025-02-19T08:00:00+00:00",
+      "source": "The AFC",
+      "description": "R16: Tractor FC through despite stalemate with Al Khaldiya &nbsp;&nbsp; The AFC"
+    },
+    {
       "title": "Preview - R16, 2nd Leg: Tractor FC (IRN) 2 v 1 Al Khaldiya SC (BHR) - The AFC",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ3VuX3cxanZIS29faS0zMzBpMFMwSGtyOUFULWlkcXdCZUJxS3VTUFRQQ044WHV2elBBQmpvaTZMU0RyNjNfQ19vRUtoRWRIb1dVXzBMZXBMcHc0dnhLN3FRSHNQN243ZC05bTZVakxDclZsai1NZ3NBTlR6TWFnZExrcjlYNDhRNzlrR2p5N2JmU1Z1cGRDa2x0S2dCbFRBWE0zV29HSFNwalpOU28yUE1TRVFDWFZlRHFoSVFtQU85YXhP?oc=5",
       "published": "2025-02-16T08:00:00+00:00",
@@ -606,18 +613,32 @@
       "description": "Preview - R16, 2nd Leg: Tractor FC (IRN) 2 v 1 Al Khaldiya SC (BHR) &nbsp;&nbsp; The AFC"
     },
     {
-      "title": "Tractor FC demolish FC Ravshan in AFC Champions League Two - Mehr News Agency",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWktIUjZCTDBoY0wwaVZ3OHkxX2EyU3liNVMyNWJuRmNWVW43VFhKdnprTXZqc2RpTV9vcUlTM3pNTzNYcjZ6RnpGaGtCMXdKMmJMZEJ2dm95YnhUZnlJeHZBdlpOaHRkMVdiY3JqbjJiVERQS2FHdU1QeG5VNDVYTkg4Y3FSV2E1d1o2MmtzdHVLV0VKSHE1cDRn?oc=5",
-      "published": "2024-11-07T08:00:00+00:00",
-      "source": "Mehr News Agency",
-      "description": "Tractor FC demolish FC Ravshan in AFC Champions League Two &nbsp;&nbsp; Mehr News Agency"
+      "title": "R16, 1st Leg: Al Khaldiya SC (BHR) 1-2 Tractor FC (IRN) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSkgxMms1dDd2T3dfZllIX0lLSktqVVRyUjJMZTgtN2VacTgxaDFpYV9VSWtxT0p5OTY0NHc0dUxiM1otb3A5UzZFOWFrRTRkc0ZsV3FNVEl3T0loVEtSTFRNa3M4VUpnTWNQYVBTcGl5Z3hUMVhxdU81NFhQV3Y5b0VpY0JCSVkySHkwak0zQTdWMlFOR2M0S1FCV0lkTl95OFNBWGNJQ09QRzZPWU5jRkhsZkN3MzA?oc=5",
+      "published": "2025-02-12T08:00:00+00:00",
+      "source": "The AFC",
+      "description": "R16, 1st Leg: Al Khaldiya SC (BHR) 1-2 Tractor FC (IRN) &nbsp;&nbsp; The AFC"
     },
     {
-      "title": "ACL 2: Tractor SC cruise to comfortable win over Qatar’s Al Wakrah [VIDEO] - PersianFootball.com",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX056Ui1mT2VuUUJjOFZuUmNRM2ZWUG5MWHRJVVZQSFBlYkM4c3BxSTBRZEhvaU9nTXo5UUszT1NMMlBlOEtpVlprN1NNTnlSbmNGNmJKNk9OWU5Yck9MaFhwdGlwaFYwbm15Z1R0RWFzYXkwYnJMdDQybVAwUHYySlZ5dVVRVXRhU01tXzl1ZVdlYXByQjFFa0g2MzFSRzZNOElNVHM2T0NObzB3dlNKQ3Fhbk8yTTEzRTZF?oc=5",
-      "published": "2024-09-18T07:00:00+00:00",
-      "source": "PersianFootball.com",
-      "description": "ACL 2: Tractor SC cruise to comfortable win over Qatar’s Al Wakrah [VIDEO] &nbsp;&nbsp; PersianFootball.com"
+      "title": "Group A - MD5: Tractor FC (IRN) 3-3 Al Wakrah SC (QAT) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTVlIS1ExX29EbDZRT01BMGJ3WkNLMW9neDFqNGZNS18yc2hEZExCSjNYVnV0V3NWbUtQYnFPQXdWbUptMFNqQXpNdEZsbG9TVUpCbk1rV2w4VHNpSUMwWjAteWdBVHU3c1JDcmhzTjhaX0ZMMUpaX0hPMXlVa2I0djFWTGQ3Q3BWMFdMNi1OTXVsU0J4UXpGNUN1MDRwb28wdWM1SmlpS1hQdUZMT3ZkWGNEN0Y?oc=5",
+      "published": "2024-11-28T08:00:00+00:00",
+      "source": "The AFC",
+      "description": "Group A - MD5: Tractor FC (IRN) 3-3 Al Wakrah SC (QAT) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "Group A - MD3: FC Ravshan (TJK) 1-3 Tractor SC (IRN) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ0hQemdnWUtSOURPZE0tUGdQMlhqanVBTVU1Mjk5Ql8tQjhIUDBiSUZNTWZHMXhWWDZsYXpHWF9haTVjQnE2OU5QRFZCampfZU42dm9kd2llV3FZZWp6cHFXcWQtSGt3X1VuRlFYamt2aGVQOThVSUF2YndMeEtGZXBpWFRYb3ZfUnVBaE9jRldJV2gxYVE3dzFVWm1TWllJT0Z3Q2tmUjdYX3pKekkzR2tB?oc=5",
+      "published": "2024-10-24T07:00:00+00:00",
+      "source": "The AFC",
+      "description": "Group A - MD3: FC Ravshan (TJK) 1-3 Tractor SC (IRN) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "Group A: Al Wakrah (QAT) 0-3 Tractor SC (IRN) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRFVQMm4wNmZYeHJEZnFyWm12TFEyYkRzc3pSeWpGODUweDNRckxFdFFLU3JReXdoMzVCT1hfalEyZGMzNS05eUFQdndpamlaVVJXeE1pWUx2M21yNUZMU2xaUHRCNGJHM3lqVkVvcFVfWkkxb3g1RlozdG9SVzR2LS1SRUZKXzJLcklEbnVqOUVwYS1YdGI1MjNiRm02RURuRk90WjFraWc4OGc?oc=5",
+      "published": "2024-09-19T07:00:00+00:00",
+      "source": "The AFC",
+      "description": "Group A: Al Wakrah (QAT) 0-3 Tractor SC (IRN) &nbsp;&nbsp; The AFC"
     },
     {
       "title": "Al-Gharafa vs Tractor FC live score, H2H and lineups - Sofascore",
@@ -634,11 +655,11 @@
       "description": "Tractor FC vs Nassaji Mazandaran FC live score, H2H and lineups &nbsp;&nbsp; Sofascore"
     },
     {
-      "title": "Esteghlal vs Tractor Sazi - Mehr News Agency",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SQS1uV2Z3bVlKUW9PTWFneUlhamJGU21vOWxpcDdEbFY1UllQQUMxRzJuWkxrcnBGeG9UbDhwNkZJcXMyaGtYTFZ2eFU2RTNhYnotZHVDRy02QXRRZmFfWVhhUnlNam1Yc1dxMml3SQ?oc=5",
-      "published": "2023-11-11T08:00:00+00:00",
-      "source": "Mehr News Agency",
-      "description": "Esteghlal vs Tractor Sazi &nbsp;&nbsp; Mehr News Agency"
+      "title": "Playoff: Tractor FC (IRN) 1-3 Sharjah FC (UAE) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTVQ3TGZtMGRVUFJPUHQzcHRhN2NkeUhfbHZiREZVdmpKSGNlLU1rNmdMcUR0RVVhZFEyQWxSZDloQ3pJQnFFOUk0LTRLbmNhN1NHSUg0cmcyVHNiX1ZfR29kWEtOV3NmWDR5U1lvZzlvaWxYTHlaZlBBem5vZnlyQzdTOGFTSlRxMXF1b2hVV2UteXo3T3hVTFlVd2d3N0xoZUUtUGl3Ukt3REE?oc=5",
+      "published": "2023-08-23T07:00:00+00:00",
+      "source": "The AFC",
+      "description": "Playoff: Tractor FC (IRN) 1-3 Sharjah FC (UAE) &nbsp;&nbsp; The AFC"
     },
     {
       "title": "Tractor FC - Club profile 23/24 - Transfermarkt",
@@ -653,6 +674,55 @@
       "published": "2022-12-09T06:47:06+00:00",
       "source": "www.footballtransfers.com",
       "description": "Tractor FC squad: players, values (ETV) and contracts &nbsp;&nbsp; www.footballtransfers.com"
+    },
+    {
+      "title": "Vincent Aboubakar (Al Nassr vs Tractor FC) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeExwbUhQbTFiUnVkLTk1M09lblhaRTIxUFZwWUtjbzRydk94MG4yTDluNjJGVlUzcEFRcW52UDBRUmNCczUwUkkzWno0S1hCcW1sNHBTa19yNEZHYXM4M2xGaUU0MGRLYk5DWWtpWnFnZ1RoTWp2R1A2Zl8xYjFFSXU3R1hzaUR2ZGtxR1pHQVFBand6YzNWcU0wZE1jUU1ySU0yUTFhdw?oc=5",
+      "published": "2021-09-16T07:00:00+00:00",
+      "source": "The AFC",
+      "description": "Vincent Aboubakar (Al Nassr vs Tractor FC) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "Aboubakar stars as Al Nassr defeat Tractor FC to keep AFC Champions League dream alive - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOd216amNwRmJRTkNjN2JrcnhzSTl3OEVhcFZ1NWZfYkQ4Y2dJanNVWDZtem91NF9aVXRrblR1dXFBd0RWR0dHOER6R18weWlTM0stNm03cHA3TmFsdjBGQW4tcFlXVWV5cjBwOWhHeXJ0U2tncWM5UGJGNWJWb3d1RjBUVzhHeUJQczhpZXd3TVVyTGhrVTRpNVVjSjZFbE8yQ2RkN2k2d1c3U2NMU3pCcDNtT01uR2RLdFFTWll0aUZTd2RNYW9DcVJBNC13Smhib3l5YkMzODJvalVOcDNhTVJUcw?oc=5",
+      "published": "2021-09-15T07:00:00+00:00",
+      "source": "The AFC",
+      "description": "Aboubakar stars as Al Nassr defeat Tractor FC to keep AFC Champions League dream alive &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "Tractor FC - Club profile 21/22 - Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaFlGM2JjSFl5dmdmRkRQTnpVdjZoUDV3LXBGWlFZZjh5cGhlU0hWZVBmeTZ1ZHlfUXdJVXd1Zzl3Q2l2WGZwTW5PUnBoVjNtMld0YklfQ3F0cW9NUzRIMjNlZ3duS1VTNVppaW1zV2xsZy04eks0LWlCTXZuUjJPY1NVdlFhQQ?oc=5",
+      "published": "2021-09-02T11:31:16+00:00",
+      "source": "Transfermarkt",
+      "description": "Tractor FC - Club profile 21/22 &nbsp;&nbsp; Transfermarkt"
+    },
+    {
+      "title": "Mohammad Abbaszadeh (Pakhtakor FC vs Tractor FC) - AFC Official Website",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVk9mdkNIYXdxM21zUHdhMVF5MjYtY3VsdlM1RVNhQUF4LVZRWHZwSkVHeU11ZGYtOURxZlc3YUc0X3dva1h1YXoxUkFEeFhqTDNmTnV5X1MtZlRHREJRM290VXk2WHRtSXdJcnQ5VVdtSFozZWZjak1oYnZkNENPSGNhOG9sTTUyWE5TSEY0Sm5FQ09MMnBUMW9SbTU1cG5XbTA3UnMtY29MSjJ4TE80?oc=5",
+      "published": "2021-05-04T07:00:00+00:00",
+      "source": "AFC Official Website",
+      "description": "Mohammad Abbaszadeh (Pakhtakor FC vs Tractor FC) &nbsp;&nbsp; AFC Official Website"
+    },
+    {
+      "title": "Tractor FC - Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVTJscmlJei1aSWd2NXdOd09WdThKbnZSR3liMXpBSEN4RFNPQjNoRFpQYUViMU9CMnNVOUFhTUZJTmJyVFlwa0plUGo5ZEpodmtCNVRpU3k1Q3o3RGxJWkk4SHVncXNLenBaOGZqc1FnbXZaMTVwMEJ4XzNUZDVrZ2JIZHJEZw?oc=5",
+      "published": "2021-04-24T07:41:47+00:00",
+      "source": "Transfermarkt",
+      "description": "Tractor FC &nbsp;&nbsp; Transfermarkt"
+    },
+    {
+      "title": "Preview - Group B: Air Force Club, Tractor FC out to end pursuit of AFC Champions League triumph - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNdVJDaWtIYTJLVm13LVpBdkdkTl9JS0NxVTgyTEQ5UUxXcjVOMmNJZWRSdkU1N2czSkY0NEhPZjgtVGcyT2Y1YjNwcXFIN2VQVHBzMW1nSWljLVpwcm16aHdhdkYzYmZDdTZlUXlpVFRGM3hCQWxYR1kzSl95c0lLS3JEOXVYODFjSk5BR0hPUElvYjN3Q3YzblZXNXhoV294bjh4Uk12blpVaFNJdUZFNE1vZUN1TUQ4UUhYQU9xa0FOUGt5LUs0WGprbEU2T0tRS0NkTnpIVXk2T0FLR1NpUE5nVmlMV0tvVldsUC1R?oc=5",
+      "published": "2021-04-20T07:00:00+00:00",
+      "source": "The AFC",
+      "description": "Preview - Group B: Air Force Club, Tractor FC out to end pursuit of AFC Champions League triumph &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "Group B: Tractor FC, Sharjah in AFC Champions League deadlock - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT203Mmc0aXhTS3BEZ2o3bExBcWRmdnUzYXA0Z2hqd3hXWnhMRnRIZXB6Tm12Uk01X09lbjkxZ3hlQTFKOTdKek1mUUMxZnN5OWV5ZWp3S2MwTC0ybXdSRnk3TmZrZmo1SWdFQnVVRm9xajZpb3Vod2FDNEE2VTBwNV9aRS04eUpYdHA0Wml2WEduSVlkSXNxb291bk9QOXozN3RCLVBaQVZleFpmMWNhX1ozX01obnQ3TVUxYUd4bw?oc=5",
+      "published": "2021-04-18T07:00:00+00:00",
+      "source": "The AFC",
+      "description": "Group B: Tractor FC, Sharjah in AFC Champions League deadlock &nbsp;&nbsp; The AFC"
     },
     {
       "title": "Tractor FC - Transfers 26/27 - Transfermarkt",
@@ -676,27 +746,6 @@
       "description": "The search for Asia's Most Popular Football Club: Tractor SC, Persepolis FC through to final &nbsp;&nbsp; The AFC"
     },
     {
-      "title": "Tractor FC is the spirit of Azerbaijan - Aznews TV",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mU3k2clI1X1pDcXdkRXJKVlpweDBnbl9BbnhQa21ELUxNenlYY21ZQm40TkRwajczMFg0Q243akpsaHpjUEJvLVIwNzdmV0dpMXZqa0FFYzlRTGdHUjVGeFFKX0tTLXZ4UkljZTNB0gFzQVVfeXFMTlQzZTJpN1dfbVlCTU51NUtTbV9ZQ010UHFYRlIwRFBwei1oZWNCMEV0T19IQmpZWkJNUnExNHRSR3g2ZTE3dmUxd0FRZWJHVXp0TGVBMkItRGgxV29qR0tfZlROVDJOeHVxZlBtcE9YdG5Jcw?oc=5",
-      "published": "2020-09-04T13:27:47+00:00",
-      "source": "Aznews TV",
-      "description": "Tractor FC is the spirit of Azerbaijan &nbsp;&nbsp; Aznews TV"
-    },
-    {
-      "title": "Tractor FC - Club profile 20/21 - Transfermarkt",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbkpob09PZEVKZVBPZVpxbDlDcTNuRnFTLW9kMTlCZElwTUJyc2hkWXlvR0U0TlBlUFF2R3BmMGFxd0dRRnNWM0tnYllDM08ycVZpYmFDMm9KMkJMcFktZGp1M0I3Si11WFh2NDRFNWZOc2k4N05LeDB6YVE0OERENGlfbVcxQQ?oc=5",
-      "published": "2020-09-04T11:48:09+00:00",
-      "source": "Transfermarkt",
-      "description": "Tractor FC - Club profile 20/21 &nbsp;&nbsp; Transfermarkt"
-    },
-    {
-      "title": "Tractor FC - Schedule 26/27 - Transfermarkt",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxNWFlTEFKVjk3M0p1T2Nmc19XNmotbVZ0Ny1fcXpfWW5QNVkyR0h5NHZzMGlacWtjVFFhanZ6X2ZfREs5ZGdyMHBfT0ZMa25rSDRqMUlFMEtHZEdyOERjMHg2WWRHNUFDVkRJYTFIb24?oc=5",
-      "published": "2019-09-13T01:23:38+00:00",
-      "source": "Transfermarkt",
-      "description": "Tractor FC - Schedule 26/27 &nbsp;&nbsp; Transfermarkt"
-    },
-    {
       "title": "Tractor FC - Club profile - transfermarkt.us",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5manMtanhZalQwMVBBeVdHNG5Hblh2QnJEMnIwVDZfdHN5Si1iQXk0c0dXYjZERUR6QV91R3UtbzNvUmF1dU1nOU9ORjhPTFNGV3JJSzNiXzFPR0p4N0NGOEY4NERkMTRNcWtPajBHaFc?oc=5",
       "published": "2019-08-25T16:14:12+00:00",
@@ -718,67 +767,32 @@
       "description": "Tractor FC - Club profile &nbsp;&nbsp; Transfermarkt"
     },
     {
-      "title": "Rubin Kazan forward Shekari signs for Iran's Tractor Sazi - Mehr News Agency",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZDJ1c1hjR2lxcHZadVFKeGs3dmJwMDZ5cFhjcjFjT2VXV3JyV0lIczU0OVBkQi1jY0ZZMHhxWHY0ZU9aLXpMbXk4aThoLVpHNzdfVzltcFJjb1pJZmZISTFxeDZGbTByS2pvZzMwUDdJenRfY3hTS2JfTmVpWUM0X1F6UnY2RVBEdnRESmRjVHZSWE1UZFdDdQ?oc=5",
-      "published": "2019-07-10T07:00:00+00:00",
-      "source": "Mehr News Agency",
-      "description": "Rubin Kazan forward Shekari signs for Iran's Tractor Sazi &nbsp;&nbsp; Mehr News Agency"
+      "title": "Tractor FC - Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOWVmaFZ4dHV6ZDFKYVFld0xsTFFOalE2MlUzUjBvSXc4aHg3dHBNcGUxYUFaVUduZEtRWXRhOUF5ck9HaDhGODJvOGZfYk5JeTBFbGZuTV9sNVlDR1M1RnR2LUtFNDlmVDlxTTV3ZVdkLVB2blhvSUYwal9OQ2RBdm9Dekp3QQ?oc=5",
+      "published": "2019-08-25T08:21:54+00:00",
+      "source": "Transfermarkt",
+      "description": "Tractor FC &nbsp;&nbsp; Transfermarkt"
     },
     {
-      "title": "Tractor Sazi terminates Kevin Constant contract following failed medical tests - Mehr News Agency",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOVViUFNxbDhmZ0JHOHVtemlWSXJtNWdnbF9Qal9sOWhEMDlRZjFkYklNMDQzeGhTTXZMYWRVTTZzZXkxdFFHbm5aRWtPSW9Jamhnb0toQlQzVmhLZklsOE8tWnh1czNLQkdlUEVscGx4THNOMkRoekVUVzhGY0szekhGV1ZRLVl6c2xVVzg3NE11dVVGYll5NVRjdzZndzhhTGc?oc=5",
-      "published": "2019-06-02T07:00:00+00:00",
-      "source": "Mehr News Agency",
-      "description": "Tractor Sazi terminates Kevin Constant contract following failed medical tests &nbsp;&nbsp; Mehr News Agency"
+      "title": "Tractor FC - Club profile 19/20 - Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOY0txY3paOFgtVkVNalRMVE83MzRDUk9JWFFlTi1GandBX0ZTTklxRHc0bXJ1YWNLUk1XN241NmV4aGUtejJXTUprc3RzZ2FGdGdGUktwSDFvWHh2Rzl5d2h1SmhZY3N1U2hSMWtoTkxOTFVSeVl4U3pZQnl4VFFUWERfaGc1dw?oc=5",
+      "published": "2019-08-24T22:54:53+00:00",
+      "source": "Transfermarkt",
+      "description": "Tractor FC - Club profile 19/20 &nbsp;&nbsp; Transfermarkt"
     },
     {
-      "title": "Iran’s Tractor Sazi eye Yoann Gourcuff: report - Tehran Times",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMEx2OVVkNmJ0czZ0RXBEcnlvaUVMYWVsZDk0OW9MQkV0UHVLa2FkaGdTV0VTQTZWZ29JWXRWUFloQWRnbEhOSlhCTVN0bkhtdXlaWDJFeER0MjlwazczQzJ5Z2h4Q1Z2V2dVb0dBWVpsMmVlN1hXTVFuM2Z5WjJQdElyYlZDLUxpZ0VWaktR?oc=5",
-      "published": "2019-04-14T07:00:00+00:00",
-      "source": "Tehran Times",
-      "description": "Iran’s Tractor Sazi eye Yoann Gourcuff: report &nbsp;&nbsp; Tehran Times"
+      "title": "Tractor FC - Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbEJtclcyUmg4YkxZWEx2cGVQNzhVOHA3X0RNYkFDZWstcmtsY3VfTFZlX3MtSk1NTWlGNlFDUTMydnhxb0xIZmNKUGh0cVluSjJNRWhEbWZSWXBwTHIxT3FwZFQ4RFdjckYtMlo4M1JqWlJISXJXTGpQVmQ4ZlEzZnREREFNUQ?oc=5",
+      "published": "2019-08-24T20:09:13+00:00",
+      "source": "Transfermarkt",
+      "description": "Tractor FC &nbsp;&nbsp; Transfermarkt"
     },
     {
-      "title": "Tractor Sazi Keeper Mohsen Forouzan Suspended until Further Notice - تسنیم",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHhtcFFPZVlvZjhuczVjNFFSUVRUOGVZVy1OODNQSVFrYkZNSEREX2pSUjdGMUtZZlBrSGY5UURRbFZ6Q0FjdVZJUEZXQVZmZUFWWUtNQlhzc25tTFNCRXBrUTY2dEZ4ZGhmcGRXVmNySXJfYndoZGNheUVLRjJ0NHhYYmJhR3E3d251X0hfX3lLR0xSZWRxblhWa0VkTC1IQ3dRSUpLTVBJWnlkcE5XV0s3UUVsWUhkc0dz0gHAAUFVX3lxTE5WV2JSZS1zUjQ2RHkxTXJaTUp0d0RBV0FRSGVsNGNoV2tqbVRLYzNObjAtT3JQaXNiSzF4WXlUSVpMM1JOa0xuQlJZNjliOUxhaTBpZ1ljZm5TMjh5bUtSc0J1RnZsMmNvWlJlLVc4Tzk5Yl9Ta2tEYXREaUxmbzJoajhOMzYwb2dtbG93dHBLQjYtYUlvZ3U3WmxPQXRtMUNhREc1dlVmbTBHS2ppcHYwLXhjclhkWEtxaE5MM0NEMw?oc=5",
-      "published": "2019-04-13T07:00:00+00:00",
-      "source": "تسنیم",
-      "description": "Tractor Sazi Keeper Mohsen Forouzan Suspended until Further Notice &nbsp;&nbsp; تسنیم"
-    },
-    {
-      "title": "Turkish pop singer Ilyas Yalcintas to dedicate song to Iran’s Tractor Sazi - Tehran Times",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV1AxSnFDU1BncmkyWjZTbjF3bkp6NGRnc3ZxQ2xMVF84WTh0NjM1UXdRNHJ3cFRiTWZFdDV2TzVzR2w2T1JxNGlCZ0JPU0dvd3U1SkpDUWJfemxVSExaUTZNTFA3Y2FubVZJck5tdWJyaGt6azBsbmIyWDlFa20tZkpBem1WM0RQVzB0YVhsUWNjYkV0RXIwVHZKc1ZtM0NqeUhV?oc=5",
-      "published": "2019-03-11T07:00:00+00:00",
-      "source": "Tehran Times",
-      "description": "Turkish pop singer Ilyas Yalcintas to dedicate song to Iran’s Tractor Sazi &nbsp;&nbsp; Tehran Times"
-    },
-    {
-      "title": "Sepahan edge Paykan, Tractor Sazi beat Esteghlal - Tehran Times",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX0VtVUQtb2E5dXlxZWxsRzRsNTRBMDRXdlZWbnVHVE03c1J6VG5zRVJDR00waGhCSHBqelNvM0tjamFFNnBzSk5DdE5oZ3dUclJsN1ZFY3NzQXVmanRZWGdnWUVWN29YOXRtaVNiSWlTenRqVlNXeGtDWmt3bkhpTU1aQ0thRElsM295NlNwdHI?oc=5",
-      "published": "2019-02-15T08:00:00+00:00",
-      "source": "Tehran Times",
-      "description": "Sepahan edge Paykan, Tractor Sazi beat Esteghlal &nbsp;&nbsp; Tehran Times"
-    },
-    {
-      "title": "Former AC Milan player signs with Tractor Sazi - Mehr News Agency",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdHFaMTlZNFRSQnVvY0VrY3NVSXV5TDktSnpOZk01NktZNGtlRWwtR1AtTXRQU2ZKdV9WbUhORGtUY1FlU0l0TkRFcDh4NU9EQnRLdk55cTJrWVQtemZYejdmMlpPOFpzbVZxWnVGRDIwYnloTkdDXzhXa0ZCQVlOZkpXbDFVRUJtdFE?oc=5",
-      "published": "2019-01-05T08:00:00+00:00",
-      "source": "Mehr News Agency",
-      "description": "Former AC Milan player signs with Tractor Sazi &nbsp;&nbsp; Mehr News Agency"
-    },
-    {
-      "title": "Anthony Stokes on way back to Tractor Sazi after performing U-turn - The Scottish Sun",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTFVVX2ZpYkN2LWk1V1JmZFhYZzI0c0xSbzhERDg2Y2h5Uk5XcGRqdC1WaWwwYUd4MU00bDg4MnhEYW0xSllDUXk0b2h4ZHBTQzVjV3BRTzRIX1lfTEo4UVFuR0F3QU1vMHAwOG95STFLMERIMmhIS1h6NGtqUjF2OWpJN1J1Uzh2YUJzOUUtSndUQVpoWEM4a0pHQ0hNdlFkU2Z3UTZkcWl3cUZUS0pyc01qX1kwUQ?oc=5",
-      "published": "2018-12-25T08:00:00+00:00",
-      "source": "The Scottish Sun",
-      "description": "Anthony Stokes on way back to Tractor Sazi after performing U-turn &nbsp;&nbsp; The Scottish Sun"
-    },
-    {
-      "title": "Former Celtic star Anthony Stokes reported to FIFA for quitting Tractor Sazi - Daily Record",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVlp5UHJyT0RiemRPRWp3RWRqLW42ZHdYaTdCMjh3Y18tbW1kNXI3dTBhQk1XalFlN3MwM2ZKQ3RwWFotV1B1YWVrYnl4NG9DUkl1b29LRnR0VTlIcjFHWDRwZmdFQTJteDhER0J0OFRoRGdtWnZOdU15dndFNHA3Z3FEUkszMnJZM1JJWjk3bGpQN3MwQWltVHZLWFZHM2pLNW5lSDJDU25SOHh3cDRV0gG0AUFVX3lxTE5VTk45YlRuTFVnLVBYY2VpQXl0eFZZUXg4ZXNhSTZVb25LeGxHRVVZLWs0eW9BQXg5T2tBdWVnOGFyUkxTYkhjcnBXa1E1cXNoZ0R1cGctY3pUbzA0blVLNk1NOWlvUDJpMG5RWmFOWk9lam9YUDdrUWxWa2xPN0hwckUwUGV2Ym1QbTBGaEU4RmpTeUVvdk9QMmF2bXdSUDN5aTNIVGJ5Z2VMRF9kSXlZd1RiRw?oc=5",
-      "published": "2018-12-05T08:00:00+00:00",
-      "source": "Daily Record",
-      "description": "Former Celtic star Anthony Stokes reported to FIFA for quitting Tractor Sazi &nbsp;&nbsp; Daily Record"
+      "title": "Tractor FC - Club profile 18/19 - Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTHRuT21fLVNrWWE3OWdEZDdmQmFUM2xHMGdPdk42a043Y2pUQ1ZSb1pLSVBzVmFheHRhYkZ6bkZkaXE1U0lFaTNGX01iX0dzblNPZGNremZzWjNhbDIzYmpPN0IxdzNTLXZCdXNHMXU2TnNkWlc5MC0wXzVSTXlJQTVKcFp3Zw?oc=5",
+      "published": "2019-08-24T14:17:37+00:00",
+      "source": "Transfermarkt",
+      "description": "Tractor FC - Club profile 18/19 &nbsp;&nbsp; Transfermarkt"
     },
     {
       "title": "Scottish football player signs contract with Iran Tractor Sazi FC - Mehr News Agency",
@@ -788,13 +802,6 @@
       "description": "Scottish football player signs contract with Iran Tractor Sazi FC &nbsp;&nbsp; Mehr News Agency"
     },
     {
-      "title": "Kilmarnock star Lee Erwin has begged Steve Clarke to allow him to join Tractor Sazi - The Scottish Sun",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYmp5Q29QbGNKTmVoN1d4M21zd0hHU1BDYWtUMHllRWxwbzlYMUlFRzJ3R2NaWHQ3NEFma3NFdkI4eTFhTjFjMFlZYlhIN3RWUlZveTNMZV9CYWpaN0tSVXU5d1dxeHVfN0pXeTBJbmxCSk56MHRvdG5ZTEQtS3k3aGFRNXJxRVgzTDdrRzIzYWVYbXBobW5UendiWkozdV9ndGRxTmF3?oc=5",
-      "published": "2018-08-11T07:00:00+00:00",
-      "source": "The Scottish Sun",
-      "description": "Kilmarnock star Lee Erwin has begged Steve Clarke to allow him to join Tractor Sazi &nbsp;&nbsp; The Scottish Sun"
-    },
-    {
       "title": "Ramin Rezaeian linked with Tractor Sazi - PersianFootball.com",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQWZxN2ZJZ2N0bDFtbUN5bW1hRm11bnBycmR3T1VCa3RqWTNGblFoSklpVFUwQmtyUmxqYURJaFFKMm1IbV8ya1E4TnFuTU5IbzRjeS15RnhlYUZWNFN3MEZzUFNEdGwwU0JYXzFpRU0tUTZ2RG1XQ3R6MWVRYmctUXV1N0xlZExBUk40bVh6S1dUUQ?oc=5",
       "published": "2018-08-03T07:00:00+00:00",
@@ -802,116 +809,11 @@
       "description": "Ramin Rezaeian linked with Tractor Sazi &nbsp;&nbsp; PersianFootball.com"
     },
     {
-      "title": "Transfer news: Tractor Sazi drop bombshell - Tehran Times",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRDJyUXd2OVFVdTAxVFBBOVBicm5DaXIzek9jcC1BZ2pFcU52WG9qNkZBRkw0Qm0wMnNMb21aSmRZd2NUTG9vdUowVFRqX25mOGw1NHhfRHVCSEMxVzhCU05hTFJmdWhPOFBIWDBlMnNyM29lOVJzMnc5OHhXcC0xOGVqUEd2bG9L?oc=5",
-      "published": "2018-08-02T07:00:00+00:00",
-      "source": "Tehran Times",
-      "description": "Transfer news: Tractor Sazi drop bombshell &nbsp;&nbsp; Tehran Times"
-    },
-    {
-      "title": "Anthony Stokes joins Englishman Harry Forrester at Iranian club Tractor Sazi - FourFourTwo",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQkFtM0drcFpvQ2RhVGFDd0lnSmxOSDNZVVZZU1ZJRjcyVVhYRjNpbTlzUW96X0pobkVEZ2tuRnUzREZVWGN5X2RoMDRxT3FJTWlqMkJsdjY1dlVzb0diYlNTUE5ZdmduTkJiT2pSajJXQlNQcHZMS1l3dXhHMXJTVW9uMEpkR05NOHJaOFlrS1JjaVhMSGp0cWM4d2hnSlNyVnE2QUpwdFJFdHdndTZZ?oc=5",
-      "published": "2018-07-20T07:00:00+00:00",
-      "source": "FourFourTwo",
-      "description": "Anthony Stokes joins Englishman Harry Forrester at Iranian club Tractor Sazi &nbsp;&nbsp; FourFourTwo"
-    },
-    {
-      "title": "John Toshack joins Iran’s Tractor Sazi FC as head coach - Mehr News Agency",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOGhNN2hhR0lqeVFaRFRiRzZTWjFFMEdJZ1lxcEt2cEJJU04tbTJrSEV5RWdSazR4ckJnc3N1VXZpSXRLSFBaVDhTZkFNb3MxR25PODNHYjNEQUZ1ajc0T1RzMFhaOF96a3dkbk1UU3NtTGg3OUwwSEhSM0VWNzVRS2tGZlM3MV9GdmVuYldFaTJLcXVWSGc?oc=5",
-      "published": "2018-06-09T07:00:00+00:00",
-      "source": "Mehr News Agency",
-      "description": "John Toshack joins Iran’s Tractor Sazi FC as head coach &nbsp;&nbsp; Mehr News Agency"
-    },
-    {
-      "title": "John Toshack appointed Tractor Sazi manager in three-year deal - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iaENUSjgwak9OTnRQS0FwY2dDTm9KSVlzR3ZyVW5VN1hralBGNWpaV0tzS3M3Q3gxdGFyQjNzZ3pVdWVzOVRYZjV1eGtDcFRWVGJ3UzFR?oc=5",
-      "published": "2018-06-09T07:00:00+00:00",
-      "source": "BBC",
-      "description": "John Toshack appointed Tractor Sazi manager in three-year deal &nbsp;&nbsp; BBC"
-    },
-    {
       "title": "Tractor Sazi Tabriz vs Al-Gharafa - Mehr News Agency",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9PaENCeF9QelJ5RjBHenZfSzRlSC1nRXRmSXM1YmxwVjVuSGEzUVNRM01QR2xaRjZvN1RGQ2t1WU96NGVTZTFKWXYzSDl2Sm5YejZhU2J6ejRjMmhrQjl2QWcxOVVQalM5VUltSElyaFY2c0M3Rmx0Nktn?oc=5",
       "published": "2018-04-18T07:00:00+00:00",
       "source": "Mehr News Agency",
       "description": "Tractor Sazi Tabriz vs Al-Gharafa &nbsp;&nbsp; Mehr News Agency"
-    },
-    {
-      "title": "Al Jazira hang tough to remain in ACL hunt after Romarinho earns 1-1 draw at Tractor Sazi - sport360.com",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVmtPaDIzU3UwQm5yRWhXbkF0RTVFTGxNTWl1MHZ5LVEwS3ZkOVRVT29MWjhYSlZmUUZOVTlMSjV6dmI1TlM2N0M4Mko2NWg5YzVTUHl4OHEyMWptRU9lQVlNaTJwVTJCTkNfNlp5VnFKc1RLTEhybWRKSXZCOG0yb01yREd1N2VyR2YwRTFkZEVETkdpZENqR0JkVGM1VjJTWklDalVXYWVCaEhDbU9veGYtWk42ckhzSjgwenlzazVXRVc4Y18tSFZJcTdwY29Bel9uVDBzZGV3VEpEUjdZWXUyWW82OGxydkE?oc=5",
-      "published": "2018-03-13T07:00:00+00:00",
-      "source": "sport360.com",
-      "description": "Al Jazira hang tough to remain in ACL hunt after Romarinho earns 1-1 draw at Tractor Sazi &nbsp;&nbsp; sport360.com"
-    },
-    {
-      "title": "Turkish Football Coach Ertugrul Saglam Signs With Tractor Sazi - Financial Tribune",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWVE4ZFp5UjFLUGU3U2tHYTdJbEFCSXVvYkVFbTNBeXNKZTZBT1AxX3hlX1ZOaWwtS1JiUVNENDJoRm5vcjdhYnZ2SUg5UWJWZ01tMlIzNVU5SUhwYkN1TXFtSFRDN3p0UnNKVERMeXdyQTF0aUdwRTdPMHRtSXhnS3NwRkwzU3ZTUWRPa0N5Y3QtdXN0TjBHVVBEc0ZETEpQWUJUU3JfTFRSNWppdkpkMmlDcw?oc=5",
-      "published": "2018-01-19T08:00:00+00:00",
-      "source": "Financial Tribune",
-      "description": "Turkish Football Coach Ertugrul Saglam Signs With Tractor Sazi &nbsp;&nbsp; Financial Tribune"
-    },
-    {
-      "title": "Turkish coach Ersun Yanal linked with Iran’s Tractor Sazi - Tehran Times",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVnROWkdIRGswRm9qLWJnczhCNDE2NzBCSlFiQVpQUHhiRGhyQ19abVVtV25hOGtzbkstSGpGV0IwTVktX0FaanBPM3FmbHo4QkUxb3d6YUJ3UjVzeUxUanFuamlfMVBQUzRXSWktLVFzWDU0OVlkN3IyNWM3QmV1bERzN05FcG9ZbWZ5V2NkbkdTbjc5QmRKUHZpdk85dw?oc=5",
-      "published": "2018-01-16T08:00:00+00:00",
-      "source": "Tehran Times",
-      "description": "Turkish coach Ersun Yanal linked with Iran’s Tractor Sazi &nbsp;&nbsp; Tehran Times"
-    },
-    {
-      "title": "IPL: Persepolis beat Tractor Sazi - Tehran Times",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0ZXhKb2V2TzNUd2k2SWlEbWlmb3lQOXhSYXllVDVjd0dnSkJFREdGTExVQUtOWmdCYXJYbFp3VGMxY3ZYZFp5TzFYRUtWVnB0bnVjcGM3OWlJZ2J0NWllOGRfTldpa1NrODNEeXF3aDdNeWJ3VlJxVm1MczU?oc=5",
-      "published": "2017-12-29T08:00:00+00:00",
-      "source": "Tehran Times",
-      "description": "IPL: Persepolis beat Tractor Sazi &nbsp;&nbsp; Tehran Times"
-    },
-    {
-      "title": "Tractor Sazi win Shohada Cup - Tehran Times",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lZVFWRC0zclNGYThQRWQwS3VlVENVdDZXZm9lOFB4UFg0OXEycTh5TkR3bGtGZzJzX0hKT0lVeFQxUDVDeGp3ZUdhd1BJM2JmYzlodWthdGN5S0ZFdjFGeUFIOVZZanNJUGFCeTlDWFM1YkF1bno0?oc=5",
-      "published": "2017-11-14T08:00:00+00:00",
-      "source": "Tehran Times",
-      "description": "Tractor Sazi win Shohada Cup &nbsp;&nbsp; Tehran Times"
-    },
-    {
-      "title": "Tractor Sazi beaten by Saba in Iran Professional League - Tehran Times",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaFdrVmJnZlNIWDdUbEZwUFkwM05rR0pZVlpzdk1DWTNSMjFTOVYxR1dONVpaUmlmeTItamNYa0VrOU05U1FYN19IWmJJZnYtci1HNlVtLWVoOE1saVNxc0Z2cUw4U0RXT3dqeGFJenBfdk84RmtncHppcE1yQWZhd3EwRnlJcGxmMlA2S01EQW1RNnJ1U1dKLTdPUQ?oc=5",
-      "published": "2017-04-07T07:00:00+00:00",
-      "source": "Tehran Times",
-      "description": "Tractor Sazi beaten by Saba in Iran Professional League &nbsp;&nbsp; Tehran Times"
-    },
-    {
-      "title": "Karrar Jassim returns to Tractor Sazi - Tehran Times",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcGl1V3JQVWxXajhzUUtFaEk0TnMtOXBzMXFXY1c5d245YXM1dVF0VTNxQS0zQXFWa1VwdUtvbzVfRUdDZjBXNm1zNU9zNGRvdGcxTjVfaWowNC1KNWFjRC1CTlpFbURFNnI2UXZSV2owcU8wdVVaSzQ2dm1OWEVxWVhJNA?oc=5",
-      "published": "2016-06-22T07:00:00+00:00",
-      "source": "Tehran Times",
-      "description": "Karrar Jassim returns to Tractor Sazi &nbsp;&nbsp; Tehran Times"
-    },
-    {
-      "title": "Azerbaijani fans prevent Varazdat Haroyan’s transfer to “Tractor Sazi F.C.” - Armenpress",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hUHNoS1poamJES1BPRGc2ZEhVaEZ3OFZ2RkFTRjdVZTc1a3dEd3pJeEU2OFE4dmxnMFI5VDdRUzdqTVk0WElaQXpMb1ZMYzdL0gFWQVVfeXFMT1hhUlRub0pNR1dKYVc2TTgxam5XUDBOaGdMd0REVGc3MTFfRmR4ejRmMlFvS2RZaGo1ZkdRYlpFLWxzbjd0WmUycHhqQno2aXB0RUVrZnc?oc=5",
-      "published": "2016-06-07T07:00:00+00:00",
-      "source": "Armenpress",
-      "description": "Azerbaijani fans prevent Varazdat Haroyan’s transfer to “Tractor Sazi F.C.” &nbsp;&nbsp; Armenpress"
-    },
-    {
-      "title": "Iranian Tractor Sazi F.C. signs Varazdat Haroyan of Armenia - Armenpress",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52dG5GbWxCZ2lodjd3bmN2SnplTlh1TVdmUTdsM2h5dzk4WU9MNnRNTk8xVGxTakZpTXR5TTBPaUVFRWxGa3N4QU84anBaTVJO0gFWQVVfeXFMUDBzMDhlS1pCMUFsV3ZiY1Iyc3Y2Y0hYMEE3SzRNSG1SellCQkhneDdvRVA1MDV4X3J4OW1Kc3htUC1XZUZjdjlMRFJadngyS1I1aDhMZ2c?oc=5",
-      "published": "2016-06-07T07:00:00+00:00",
-      "source": "Armenpress",
-      "description": "Iranian Tractor Sazi F.C. signs Varazdat Haroyan of Armenia &nbsp;&nbsp; Armenpress"
-    },
-    {
-      "title": "Al Nasr cruise to victory over Tractor Sazi in AFC Champions League last-16 opener - sport360.com",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTldHVF9SemJHdl96VVdETy1OT1FvNHBEc0hYMHlITFUzMEFWZlIyZDc3TzU0MWptN04ydks3eVBneEtoWjRZb3B6ZEVXYWJRbHQ4MXFfRkh0WVAzeE43bTdNcklDUzdmOWVEYjBjelpUWktsMjZFdm5sT3lnTWxRWVN0azE0Nlk5VFdyNUhLUGNQYTVsbkp2cUNUc1RHU2RNVXNiYnNSdU5MampPWnVwdmZBN1dKMWU2ZGZMQW9wOEVscHBZM1poT1A2ZFg?oc=5",
-      "published": "2016-05-17T07:00:00+00:00",
-      "source": "sport360.com",
-      "description": "Al Nasr cruise to victory over Tractor Sazi in AFC Champions League last-16 opener &nbsp;&nbsp; sport360.com"
-    },
-    {
-      "title": "Tractor Sazi defeats Pakhtakor in Tabriz - Mehr News Agency",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUFJ1NkxjVnZneHZaZHdYeGtxR1ZKVDZHTFBadXVqZWJvUTUzSWgzS1JIOEI1ajQ0bjZWQVBHQTNHQWVGc3I2SFBEbFBva0xXMDdXblJ5TWJ4UFJmMmNvejlmN3RFUDFNa0xxRmx6OXhjemZONkxOWV85aHZNb3JFSEln?oc=5",
-      "published": "2016-04-07T07:00:00+00:00",
-      "source": "Mehr News Agency",
-      "description": "Tractor Sazi defeats Pakhtakor in Tabriz &nbsp;&nbsp; Mehr News Agency"
     }
   ]
 }
