@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-05T00:12:57.664642+00:00",
+  "updated_at": "2026-12-05T07:48:20.469968+00:00",
   "source": "Google News RSS; broad Persian and international searches without a fixed date limit",
-  "count": 158,
+  "count": 159,
   "news": [
     {
       "title": "دو بازی، شش امتیاز؛ پاسخ غافلگیرکننده استقلال به سرمربی تراکتور - vista.ir",
@@ -39,13 +39,6 @@
       "description": "ویدیو| حمید مطهری پاسخ نکونام را داد: آمار بازی در می‌آید و تیم برتر مشخص می‌شود! &nbsp;&nbsp; شهر خبر"
     },
     {
-      "title": "خلاصه بازی فولاد 0 0 تراکتور|فوتبال برتر - خبرپو",
-      "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNM2IyZFB1WDh4dUVaeEhKNmVhSlFFX1hsRUtqajRHMjZZbF83cWRGRkdjQk41a1dvdndydDZIbzJZTXZRTnNHS3l1RklycHBoVllkeERxTUtqeXdzNlZoOWlFcFJNNVdQUHFlNVpPNU1IYXMtQnVLaEJmNmhkOGl4RjBxV0xuMEt2LVg3MkMzWV9Mb1hRbGQyamsta1AwLWRRamdEcl9yMmRscnNGU05seWhzZEkzWnFjbjdPSnM3UVRRWmgxbHdSYWZkRG50QkRPc2hJM1c5SDBZSFhxQzFFM1RBVnJsM3ZyeHNhamdKYVkycFFxeWIzQlZiVWNZSHBUXzRNMGI4eTR4VXRFNmItSk1SN19xTHFmYjFVSWI5elVLT1d0SVNxU1Y2TExsS00ya2dHN0Z5ZVNHUnJjby1mbng5VGZ6SXBQVzJpZjNn?oc=5",
-      "published": "2026-12-02T16:58:09+00:00",
-      "source": "خبرپو",
-      "description": "خلاصه بازی فولاد 0 0 تراکتور|فوتبال برتر &nbsp;&nbsp; خبرپو"
-    },
-    {
       "title": "خلاصه بازی تراکتور و فولاد - خبرگزاری دانشجو | SNN.IR",
       "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbHVmXzJhTjNleWdVeW9Qb1k0MmdlMlB6U1Q4bXVJLXFVYXJ5RjFxTTZ6Qy1CM0NIZWY2WnhTTHRDcC1UQlM3bTc4c2RxV21SWTlEZXhTTUwtWGxVVVFWRjZKc0R1YlN0TVJPai02aE1ULXF0aG5oQmdkRWhyX1A1WFZQSkFwZC0taHBZc3FFSG50b0cwSmdTWGZIc2c2TkdVY2xrOGJ0SkkxeDFld3NUUURwdkEzTnJ1Smt4MTNHcFkzWnZmOHpuaXdjdG5VT29mTGphd3UzSjNnS2w1RjBBSXZ1TFFsczJ6WmFxc0o0NXZUNDNXOTU3ZlV5OA?oc=5",
       "published": "2026-12-02T15:47:12+00:00",
@@ -53,18 +46,18 @@
       "description": "خلاصه بازی تراکتور و فولاد &nbsp;&nbsp; خبرگزاری دانشجو | SNN.IR"
     },
     {
-      "title": "فولاد خوزستان 0-0 تراکتور تبریز/ استمرار بحران در تراکتور؛ تساوی بدون گل در اهواز مقابل فولاد - vista.ir",
-      "link": "https://news.google.com/rss/articles/CBMirwVBVV95cUxQMFdtbVREMVRxUThIYWhtU3hMZEVwb3Rad2tSRk5jZGljcjREeHhkN2lhOVVqR1BNMUwzTkctc2dmN3ppM2xsZEk3R0xhcmtGRlBmbzVoc0ZIVThjdml0dXNiLXF6eDYzaEJOTFprWXFxTzdJd1lSck9zRHJDTVY4NUp1Yy1pNG9mNkxnczIwWjdfWEVxdjhYbmlmbk5tM21MMXl2Q0RiWEVINkExREpXUlZ0YVpWV3BKc2VKdUkwMmZlbkdoekd3YkxvZlB4SE5hQmxqa1d5ZmZVZjh2M0NwZ0dnZUpTaklMTnBnVjM3aXNaU3UyMkFILVZDNHdnRThUUVgxdUUwMDVRUFNTODFxVk1BTm83MzZ0YmFxUEo5a2RpLU1xSzRtazdhaUY3R05oWUIxa0ZYRzljbHlkWnpRQThYd3RSNjVFbmlnVHBSYjRBWVpJc2I2TDhTaHJvUXZySnZMTzR2YV9vRjFzcVZrRlVIY2pHcXhRREpVZzBIVjFMT1JZM0hPX01WaFVrdHhfb2t2ZnFEaFcyS2tiT2lsTGFxbF9kMTZNcUNJTEhtRWExaTM5eGNVcVdtbE5sWkVydUk0NUNwb0ZkNEpTSHFIYnN1dWdrMTJIR2lyZGFZcjBodzFaOERURjVYWDViQUJUWUhtV25ydzBQc05ZZElWZGRaa0JTbjNHVl84WmRnNkd5a2hFdHA0eU1hMzltTl8wbzRMT05YVkI4Q3gxR2x5c2MzV0xtd1NxRWlMQk5xNnEwdlhfcWRCeTQwOWQtRVhTS0g2UnBQYTdwU3pJQ1FiQUNZLXZ6bG1TV2thRGZDNjFNcnVMdWEzM1JIRnRxSzFOellYNjE3N1EzZzFOdVVXQjVGaUxRdWxQQVctTk5HSVo4Ml9OaGdYQWlQUVBLWEU?oc=5",
-      "published": "2026-12-02T15:44:16+00:00",
-      "source": "vista.ir",
-      "description": "فولاد خوزستان 0-0 تراکتور تبریز/ استمرار بحران در تراکتور؛ تساوی بدون گل در اهواز مقابل فولاد &nbsp;&nbsp; vista.ir"
-    },
-    {
-      "title": "ویدیو| خلاصه فولاد ۰ تراکتور ۰/ جنجال، عصبانیت و خشم فراوا|خبرورزشی - خبرپو",
-      "link": "https://news.google.com/rss/articles/CBMitwhBVV95cUxNNlFhNFl2T0JCRXREWGdzdXhNY2VsQ0M2ODZVSS1xa3FxLUM5U2d4U0RBQXBIRUdIUmpwN0EyT2kwRzBLUGdnY3NkNW85NnB5dkY3UGsydVJxaHI3YmxtMjJtcjVpbXVMNU9DX3VWYTBabjh5aTNienJaMVJaM0lwRUZvV0Z2NlQ4WDlGLVdNWDJWNF9FZDBqTVZESFZzNGFmVVY0TE02TkVfUEx3cVpwRWVoR2xCQW1ESzFHUVUxb0tpci1SUm5RZzItYW1OVFFubVdFbUtrNDFiMDBSd0dKYW9vMnJKUG13X29FQ284R2c2bmZBX1VjQ3RuN3Z1bVY3YTBUWFVFZHZGUFVYcUdOeTV3a1BrSV9vNDQ2YjF2TkNHbDV4Vmk5eW1zMDNIUzR1akE2Q3R1dkVtUWFqLXB4eW5lb05OVEJSSHJWX0tsbURRNi1hNl9QY1lndno5UXNVc3owX1hpdmtPQk9jbm15bDRFZDA1eUdaZ1lMMFg4aDJFNG1VaW5scVo0ODlEOExBVVNIbDdVMWI5Tk1ISW5wSXVhd2FwMTR5TGEwSFdpWkRQUGtfSnBtZGhHclc0a2tqekhWWEVKZ1l5U05peURTWElteGJWQXVHZ2x3STM5ZnBXYVktR3NydEZrMklRdEp2dVlFU3N5TDBpaVR6NU1GWDFkUjZrSENmTlhQOWdhTzZ1OERCX3ZoaGdwU0VyTUFJWXlIZUxLXzB3cGlNMC1ab0M4UnEtUlRGT0l6d2h6dUVKSFFjaWJ1RTJHSTE4eUZMMzJsV3hPMi1xZldkY2d6RmxLR3BWdUwxTVpBc3k3ZURhbEZ6eHFZMGwybnBtc3U0dzlSRUltS3hLNm9zX0hVWFJpOUx2ZTRhZUZMb2gzQ2Jxa1RJT0xMREpfSVpZLTlVWGh6VFpYSktORWZBOGxHRlBEWmtjdk5SMnRqTTk1OFhGSDVlY0pvd25EY05CUUR4M0Yzc3dOaU5zdm5Ua1BJV3phcVRjMm9lWnlEY0M4b3dQeWZpeTZEMFdSZGlPLWR1TjJPX3cwUUZIN3I0OWlCX3hMVWJYaTEyMGllU3FXeUpTNWVVR2hWT2VTNFBwZUcta0FDcU9fOC1pdi1jMkpiUHljbVA0RklqYmh2RzFoX1puNGRRd3d5bXU2OHJ3VW9RTDNIWklRLVE1Sk45WFBqS25FQlpPc2M3bXdJZ0hqZm5JVUpuS0ZSS0t0U0FQN3VscjdrdkdRb1A2d1gtVmw5OFhvOEpfaFpUOGFPZTR6QmtLNkk4ZE5OOGJsNW9DT2pJYzZRdVZhcXJKanctekpjeUM2and0Znd2dzkwbkRIUElqMDVXZklmYmV0YWJ3VGVtNXdXRk8yaTctNm5sclV4STBSbkxKV1VLTjJEOGhGME1UeVNMLW4tZmZqR2I1UkNrbl82bWxOdw?oc=5",
+      "title": "ویدیو| خلاصه بازی فولاد ۰ - تراکتور ۰/ جنجال، عصبانیت و خشم فراوان - خبرپو",
+      "link": "https://news.google.com/rss/articles/CBMi_gZBVV95cUxNdUYzSUVDQkI5U0pfQ3ROZ0liS0dmM3FqQkppZjdXMXJNQlFPNzVvbk11aVpPUkVTOUpaNkVxNjJVZGFIYlF3TnlnWXprazdqb1RLQTZXblZrRzI2Q2ZxYmNnV1pnOGxvVlgzOThaQkVURGxDYkQ4RjJQQWJnMGJ3Rk1MQzlyZm5BS3JtcjY0YXpfMkE5VExYXzNpbUNkZzBRbXhhUTBOZzZadUg3VjJQcTNlZElOMFBjVjB6TTRvWTBhQmpQa25NRnRaTHNtR1R5cVBJN3BBTHcyYUF2UEJMcUFxVHpOTHZLWXdBTGJuWEpxVDdDcWRXYU5aQV9HNXdORldWZmo2cFNldkRUSFpNYURmUHN5aUR2V1p0cDhVcndTWmU0dG1NWWhadDlydmJWOXgyN0p5djNERmt4WVB4bkVUYTdZSmJib09VUVVYdXZOUnVmd1R2OEZpWl8tb2d5aEFlenhVLWRndmZLQURldURMZkRIV3BMbm43WnJqM0xndkg0R1NkNlR2aTZQUXB5VXE2cmN3dVM1Yno3MmduMlZuVGUtR0tkWmZIbk1xVkJ6eVBkUE5HeHo0d1BhNEpubFUxMURiejVmel9BNTczUi04WUNKWWtnNVphN3RCR3EzX3phYzE1ZUl1UUhGRnJMTXF0U2lJYnZ2U0lCU0kxOURWb3FJVXJOR0o2Z0w3V2w4MTZ4MHFFWERtVm9uLThvUjRLRnVUQ0FGZ1g3TlVsWHVSSkpvamVCT3FjTkxnUE9Td3p4VGpSd2xZQWNmSFZxNlliNFpoTF95S2h1Q3djbGVjenlFd2lVWm50Y2x4U0dpVm51aWUyQUo3LUltTW5Ya0pacjBHeU5uZkRPNEZHaGE5OUpkeERKZE5WcUdqNTgzX2M3WWp4ckhpUS0tMWdiZU5hdld6TndBN0VfM3FrS0YyWTRza3Myckxnd2tjT2tsLWhwRWRBdGR2bXpmZmhSdElHOE9vYzB5TVYtTVR1b3NkNGpFcWJJbFpyUllacEw2QTZ1N05QS0ZxZ0JkdXpmdUNDN3M4NzN5UFBPS2dRRFgtN3lEZ3pLYmI1V0JWMDdxbU9YWDZQaUxLWDJsZWFpUXFjVVFGMEZobU55UERUX2hzZm5UbURocU5IS3FzMndXeTY5cWJPRmhaeTFLNFV3eTlVaENVaTdoZ2gxYWc?oc=5",
       "published": "2026-12-02T15:43:06+00:00",
       "source": "خبرپو",
-      "description": "ویدیو| خلاصه فولاد ۰ تراکتور ۰/ جنجال، عصبانیت و خشم فراوا|خبرورزشی &nbsp;&nbsp; خبرپو"
+      "description": "ویدیو| خلاصه بازی فولاد ۰ - تراکتور ۰/ جنجال، عصبانیت و خشم فراوان &nbsp;&nbsp; خبرپو"
+    },
+    {
+      "title": "جدول لیگ برتر پس از تساوی تراکتور - صبح فوتبالی",
+      "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPcnQ1NjdxVTFXQkJCcUpMcnFkbnBjc2duM0pBS0VGcXV3ekR5ZmFuRlF6NXFVX2ZDd0pNVzhtSXZnd3AyYkNYa1hRb0dka1kxNkhMMHpMVVJaQkhMWE5zTFByUXVQUnprY056Yk1ydTcwWWh6T3VFWF9UdFB4WWR0NGt2NGZNbEZCTV9KMXR2YnRBUU84NEI0ZjhXRnVqc0I4aTJJMWZvdGFnU2plUFpETy0tZ3YwZ1NyalZPNlA1NWF0dkNUVFJESm1Zc1BqYThkMzBEYWpSdnFmV2U4ODZVWkxUNU1JTFozOTVKaWMwWlBKWkVKd1JPZlJiWHNxZ2FxU0ZwU2xYaWJwbVpmQ2lIYUpGVVFuc28zbzlFUDBlc1V4LU9RRVJXcThhZzJVTmpPWHc?oc=5",
+      "published": "2026-12-02T15:38:53+00:00",
+      "source": "صبح فوتبالی",
+      "description": "جدول لیگ برتر پس از تساوی تراکتور &nbsp;&nbsp; صبح فوتبالی"
     },
     {
       "title": "خلاصه بازی تراکتور تبریز و فولاد خوزستان + فیلم - خبرگزاری دانشجو | SNN.IR",
@@ -82,7 +75,7 @@
     },
     {
       "title": "نتیجه بازی فولاد و تراکتور در هفته پانزدهم لیگ برتر؛ تساوی صفر صفر - عصر ایران",
-      "link": "https://news.google.com/rss/articles/CBMiigRBVV95cUxPVjcxUy1kTWw2VklhUkx1aXE4cDJuTmdmeHBKWkdpc2FaTDJjMElGSXpNTS1QenJGWm5CRjViRjRFRndMVERUVzJCSVpkbjJvdmpYSUREdU9MSUJjVklHeDRoUzdnbGZTcV9ITEd6cUZxUzJnYW5xdWt4Rl9vZ0hoRExzQzRsVzhLcDRIZm92YUVxczlVT25KYjJIZEV5XzlPb3N4enJKcEREaTJWVTBRTVBIY25MX21JZmhDM08wNTVFT19tQkFzUWtsdl90aWpNMlNneUFBZjlDeTQ3YWg3bkZZUmZDeG9reFlLYUZqa19wbXRKR2pOQXFIMVplNUZ6MVdrNEpPZUhjNnpwSU5ZRkMyRkh2Q25sSGtzSWMxXzBoOGhXTzRHVUxrWjJiVVJqSkdvcHZ0LWJXQ2dtSlBlMWp5Skc2VjlyWHdqemZCclBtYnlULXZ6XzJlZHo0alB3SmJmYjhUeTB2Tm83cUhVeXdTY0tzR3QxeWpwbHNLcGRxUDJqYjJIWHA5dUxBcnc4dW1POXczT2NnSFcwS0NwYWxid0NoUjdlbGZxTGxzSzZTUFdESHJ1S09iMFFESnZiWEREUWtSeVpzcE54TEZXWDJsLXBLRjlBUWRVazFoRkZ5YnBHSkFOQ3B5NVlmRm9BTl9kelNlck5Xc2ZXQ0NtbjFLd29xdHZPR1HSAVZBVV95cUxPWE9CV24xSGlZQUFLaU9KSEtRelFkTmRUdFpuVnkxaFF2QkVvTDhqN3h2QS1DeVNHWkd1a0ZxeTlqXy1tXzhqRVZUTDRiUllHQkl0ZFloUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiigRBVV95cUxPVjcxUy1kTWw2VklhUkx1aXE4cDJuTmdmeHBKWkdpc2FaTDJjMElGSXpNTS1QenJGWm5CRjViRjRFRndMVERUVzJCSVpkbjJvdmpYSUREdU9MSUJjVklHeDRoUzdnbGZTcV9ITEd6cUZxUzJnYW5xdWt4Rl9vZ0hoRExzQzRsVzhLcDRIZm92YUVxczlVT25KYjJIZEV5XzlPb3N4enJKcEREaTJWVTBRTVBIY25MX21JZmhDM08wNTVFT19tQkFzUWtsdl90aWpNMlNneUFBZjlDeTQ3YWg3bkZZUmZDeG9reFlLYUZqa19wbXRKR2pOQXFIMVplNUZ6MVdrNEpPZUhjNnpwSU5ZRkMyRkh2Q25sSGtzSWMxXzBoOGhXTzRHVUxrWjJiVVJqSkdvcHZ0LWJXQ2dtSlBlMWp5Skc2VjlyWHdqemZCclBtYnlULXZ6XzJlZHo0alB3SmJmYjhUeTB2Tm83cUhVeXdTY0tzR3QxeWpwbHNLcGRxUDJqYjJIWHA5dUxBcnc4dW1POXczT2NnSFcwS0NwYWxid0NoUjdlbGZxTGxzSzZTUFdESHJ1S09iMFFESnZiWEREUWtSeVpzcE54TEZXWDJsLXBLRjlBUWRVazFoRkZ5YnBHSkFOQ3B5NVlmRm9BTl9kelNlck5Xc2ZXQ0NtbjFLd29xdHZPR1E?oc=5",
       "published": "2026-12-02T15:27:53+00:00",
       "source": "عصر ایران",
       "description": "نتیجه بازی فولاد و تراکتور در هفته پانزدهم لیگ برتر؛ تساوی صفر صفر &nbsp;&nbsp; عصر ایران"
@@ -137,6 +130,13 @@
       "description": "فیلم خلاصه بازی فولاد و تراکتور + گزارش بازی &nbsp;&nbsp; vista.ir"
     },
     {
+      "title": "داستان ناتمام رامین رضاییان و تراکتور؛ ستاره‌ای که هرگز به تبریز نرفت اما روی ۹ گل مقابل تراکتور تأثیر گذاشت - vananews",
+      "link": "https://news.google.com/rss/articles/CBMimAZBVV95cUxPMDBac2E4bUo1YU9yRWdOak5Jdmk2NDRteWRiMldqeWFBOWUweUdCN1dxekMtUDV6SG1iU184djhpWDQ2Z2Uzc3RoTGloUzdTR0R1WFNxdVpqQy1CUjF4SFlkbzZma3hJXzdaS2wxMWJBYWN1dThFWEQ1TWp4SW5LRzRuS2lZQ3F4U1ZXRHk0UGMwS25kdElXYjB0WXFPX0NJT1c5STNkcEV6YWtKOWlaS1FLT05iQWMyQmVVdVJwYklEcWEwZXdVM0I0aDZxd3BRX0gxejg2bmRuMG14SGstYU83aDJsbGw1aldpZUFUTGNxeWRBNkZrdWR0QVlRcjJXV3Q1czgtbUxibjFFUFZ3Q0xFVTFKeW05TjJadnJzRHhuWmEzUnJMOEhBSXU2NUVrQVJvTDFobzhndVFubkxCc2dsalhMRTBZRkcxVURzRHd6TGNWamgzSmgtbnZFQnhHTVQ2R1NFaHNjbWVHdDRLaElvYjcyTTktclVkMG5RbGp6QkV5dzhoS2FLZVNGSlNlMm5RUFh0bDB0c1R6eFBjbkNjSWxvSmhqSVhFZkNhV05sWHVCdlhhNlhzOWRJc29VcGVyRVUxR2FyWnQwZkdWYVFQbFdPNjhYblZ4WjVaM0hFNUlvSVdKRVY1VnBhWnc3U01UeW5yLWJaVDJKdFljcDdSYVNYWFFMRXFlZUd5bHZFR3NVZ0RXcTRwSGRaaDdSN1p2bl85NUVCX2RMcXFpcm5IbUswdV91T0FETlBsNFBCSVJYSm1wRFNzTmJZdHhNM0UxbGFRZEhraDhGUjd6SndhREVJRzB1Z1hxaVVpQmNYNVNJRWFkbnZhNWV5cDFrNl9XbDhWTTZIQWVsaVJpMGFYWmNzaXhOVDR6T1p4SzBLa2FkcXplMUNCa1NyenBTdDV0T2ZYb1VjRjFDMXFUUjVLLTF5LU9UNmp6cEtoeDd3ZTQ1dFUxSzRXS05sa0NpSklFd1dRTl9YWlFkTGx5UWxOSnVDUDJLQnlMbkRiVDRRRzk1ZDg1Q0hFaG04UWp6cVNhRS1uNnM?oc=5",
+      "published": "2026-12-02T07:41:35+00:00",
+      "source": "vananews",
+      "description": "داستان ناتمام رامین رضاییان و تراکتور؛ ستاره‌ای که هرگز به تبریز نرفت اما روی ۹ گل مقابل تراکتور تأثیر گذاشت &nbsp;&nbsp; vananews"
+    },
+    {
       "title": "آمار درخشان رضاییان برابر تراکتور در سایه انتقال‌های نافرجام - فوتبال برتر",
       "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1lc2FEQ3kwNktRbEdKNndONW55ZW5nWUtKenBVT1dqblJtc1FYN0RhTEIxV1ZFby1YVms1SWJzZnnSAT9BVV95cUxNdDE3RkNtZkZZbEwtRWxzLUdXamJqQV9US0JDZ3RIdllLVUZMN2xsT19Fc01hUXhQZjV6NVA3WjQ?oc=5",
       "published": "2026-12-02T07:31:48+00:00",
@@ -177,13 +177,6 @@
       "published": "2026-11-09T04:21:14+00:00",
       "source": "Sofascore",
       "description": "Mes Shahr Babak vs Tractor FC live score, H2H and lineups &nbsp;&nbsp; Sofascore"
-    },
-    {
-      "title": "AFC Champions League Elite News: Tractor Sazi vs Neftchi Farg'ona Confirmed Line-ups - FootballPredictions.NET",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSm5uVDhQV2lKVG1RZUFXbVJablNMWDZTOE9XVThDQ2JYdTZUUDNRWVRRYm8tdGhKT2MxZEdiMERoVEw0eHN4VjFxT3pTTzZrV1d0Wl81cFBWb2ZpYWlsc25fWWFtRUhZSXJYekZQZjVFcWFtdHh6UUQ4RC1pRi1fNG9obGVDMlJXZi1UajlR?oc=5",
-      "published": "2026-11-05T00:21:44+00:00",
-      "source": "FootballPredictions.NET",
-      "description": "AFC Champions League Elite News: Tractor Sazi vs Neftchi Farg'ona Confirmed Line-ups &nbsp;&nbsp; FootballPredictions.NET"
     },
     {
       "title": "MD4: Tractor FC (IRN) 2-2 PFC Neftchi (UZB) - The AFC",
@@ -240,6 +233,13 @@
       "published": "2026-10-26T17:50:32+00:00",
       "source": "The AFC",
       "description": "MD3: Al Ain FC (UAE) v Tractor FC (IRN) &nbsp;&nbsp; The AFC"
+    },
+    {
+      "title": "Al-Ain vs Tractor FC live score, H2H and lineups - Sofascore",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41U3hUNmd2NWxaRE1lYWxrNm9HTHdJWV9weFdhVGdGM2dvR0tvanYtaWpleUJqV19yTXh5Sk1EY1hWZEg0X0pZbWNNa3ItM3NZZ3AtZHRLSHFfTi1IQ1BqMEFONXFpYk1JNG1NUldUTDVHRTNx?oc=5",
+      "published": "2026-10-26T07:00:00+00:00",
+      "source": "Sofascore",
+      "description": "Al-Ain vs Tractor FC live score, H2H and lineups &nbsp;&nbsp; Sofascore"
     },
     {
       "title": "Preview: Al Ain FC (UAE) v Tractor FC (IRN) - The AFC",
@@ -578,13 +578,6 @@
       "description": "MD5: PFC Nasaf (UZB) 0-1 Tractor FC (IRN) &nbsp;&nbsp; The AFC"
     },
     {
-      "title": "Nasaf Qarshi vs Tractor FC live score, H2H and lineups - Sofascore",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hczRQUzM0U2VGMlRpamlfVmhvaU5ndjdZLW5FZC1VNlBfdWRfeUV5a2YzLWdTMXlUelFyZzBZWEpldGJtVHJQYUhWd3BwSzAydHZuaDBDajR1d3U1Y2VhZmJ6RlQwc2Z3dFVGT1J1RDVxWG5pcGJRS3c1YXI?oc=5",
-      "published": "2025-11-24T08:00:00+00:00",
-      "source": "Sofascore",
-      "description": "Nasaf Qarshi vs Tractor FC live score, H2H and lineups &nbsp;&nbsp; Sofascore"
-    },
-    {
       "title": "Preview: PFC Nasaf (UZB) v Tractor FC (IRN) - The AFC",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdG9uenFUeEtQbm04ZkNLYnJjejdGODdPQklVVklabUhZcEFDcjFyUTlpUXpOUjlmZFhMVXlQNTQtby1yMGRBTmtWYmVnTTdFdk94UTE0SXZhRnpNcWREbmpJQkN0b1lDNGZzOVBRWGh4bnZQWmluOHk0a0JDeUNEaVpzaXFnRXpobTU1VXpKVzF1eUthT2E0NlNfOHpXSUpocC1qUWRWa3EyRGc?oc=5",
       "published": "2025-11-23T08:00:00+00:00",
@@ -634,18 +627,18 @@
       "description": "MD1: Shabab Al Ahli (UAE) 1-1 Tractor FC (IRN) &nbsp;&nbsp; The AFC"
     },
     {
-      "title": "Preview: Shabab Al Ahli (UAE) v Tractor FC (IRN) - The AFC",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOamxmaGlwc29mbFJrTmpQQU9OdGdOYW8yMllWb19CaFpvY0lxeE4ySVNSVWdnbzdPZXZKckdQZG1ra3ZpUHpYekpkdFpaQl9QWE1JODltMjA4LU5UMWJzS0h1dGdmN1N3cEF2ZlBGSDEwLWp6QUQzWWdOeW5VWEJQbVd5NFUzQlhZYjJ3cTd0U2hZaGx2eGhFaXpEYXNrV0I1VkktcE9zVU5LYjRDOHBCZmdR?oc=5",
-      "published": "2025-09-15T07:00:00+00:00",
-      "source": "The AFC",
-      "description": "Preview: Shabab Al Ahli (UAE) v Tractor FC (IRN) &nbsp;&nbsp; The AFC"
-    },
-    {
       "title": "Shabab Al Ahli to face Tractor Sazi in AFC opener - Sharjah24",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oYnBCTXR6YUZKdVVzVXBEZWJNU2ZPUmdBaFhIREtOUy1mMGpfeEJMd3ltRndtdGRWM3NtZ2M3anc5eUNLaWQ2d29mbWUtVDkyQUVLeFJuVEpWZ1U?oc=5",
       "published": "2025-09-15T07:00:00+00:00",
       "source": "Sharjah24",
       "description": "Shabab Al Ahli to face Tractor Sazi in AFC opener &nbsp;&nbsp; Sharjah24"
+    },
+    {
+      "title": "Preview: Shabab Al Ahli (UAE) v Tractor FC (IRN) - The AFC",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOamxmaGlwc29mbFJrTmpQQU9OdGdOYW8yMllWb19CaFpvY0lxeE4ySVNSVWdnbzdPZXZKckdQZG1ra3ZpUHpYekpkdFpaQl9QWE1JODltMjA4LU5UMWJzS0h1dGdmN1N3cEF2ZlBGSDEwLWp6QUQzWWdOeW5VWEJQbVd5NFUzQlhZYjJ3cTd0U2hZaGx2eGhFaXpEYXNrV0I1VkktcE9zVU5LYjRDOHBCZmdR?oc=5",
+      "published": "2025-09-15T07:00:00+00:00",
+      "source": "The AFC",
+      "description": "Preview: Shabab Al Ahli (UAE) v Tractor FC (IRN) &nbsp;&nbsp; The AFC"
     },
     {
       "title": "Iran's Tractor Sazi: The world’s most followed football club by Turkish fans - Türkiye Today",
@@ -809,13 +802,6 @@
       "description": "Playoff: Tractor FC (IRN) 1-3 Sharjah FC (UAE) &nbsp;&nbsp; The AFC"
     },
     {
-      "title": "Tractor FC - Club profile 23/24 - Transfermarkt",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ3dBd3h2SEtYYTV4VFZzcE02U3dvMER0RWZGN3B4OTlYRUxlNFliVmRIdloxdmZzX3V3cklyc3B4SlBPODE4LU1ab3NfTXlwNnY4MEw4Y3VlM21WY3FKU3dwQjhIZGFZclVzeG9jeHJMOTBra0ExODI0V1NuVVhUcWhTOWF2QQ?oc=5",
-      "published": "2023-05-17T15:54:24+00:00",
-      "source": "Transfermarkt",
-      "description": "Tractor FC - Club profile 23/24 &nbsp;&nbsp; Transfermarkt"
-    },
-    {
       "title": "Tractor FC condemns terror attack against Azerbaijan's embassy - AzerNews",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBobkpVeWNoVW1NTzZRSmdWZmRmUkpkaHRzMWI1ZG42YUlORFEzWVgyRHMzYUFtMDh2WXNTMWNXRFM2bUMxMWwzNU5xSl9sajFOSXR5Wg?oc=5",
       "published": "2023-01-28T08:00:00+00:00",
@@ -935,6 +921,13 @@
       "description": "Tractor FC &nbsp;&nbsp; Transfermarkt"
     },
     {
+      "title": "Tractor FC - Detailed squad 26/27 - Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrS2pDUlo2Z3BpR0hYRjdFZXFBMjhrRTRWYTRVOEw3WW1Ua3VWVVBoWGg0enJYd29Vc3J5cXNnYW5Gd2Ezalp1Q1VidGdFLTRpXzJWY2l6UWVSbnZpVTkzZmVLMkR4YmhRNWdZ?oc=5",
+      "published": "2019-08-23T01:49:49+00:00",
+      "source": "Transfermarkt",
+      "description": "Tractor FC - Detailed squad 26/27 &nbsp;&nbsp; Transfermarkt"
+    },
+    {
       "title": "Rubin Kazan forward Shekari signs for Iran's Tractor Sazi - Mehr News Agency",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZDJ1c1hjR2lxcHZadVFKeGs3dmJwMDZ5cFhjcjFjT2VXV3JyV0lIczU0OVBkQi1jY0ZZMHhxWHY0ZU9aLXpMbXk4aThoLVpHNzdfVzltcFJjb1pJZmZISTFxeDZGbTByS2pvZzMwUDdJenRfY3hTS2JfTmVpWUM0X1F6UnY2RVBEdnRESmRjVHZSWE1UZFdDdQ?oc=5",
       "published": "2019-07-10T07:00:00+00:00",
@@ -982,6 +975,20 @@
       "published": "2019-01-05T08:00:00+00:00",
       "source": "Mehr News Agency",
       "description": "Former AC Milan player signs with Tractor Sazi &nbsp;&nbsp; Mehr News Agency"
+    },
+    {
+      "title": "Former Celtic star Anthony Stokes reported to FIFA for quitting Tractor Sazi - Daily Record",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVlp5UHJyT0RiemRPRWp3RWRqLW42ZHdYaTdCMjh3Y18tbW1kNXI3dTBhQk1XalFlN3MwM2ZKQ3RwWFotV1B1YWVrYnl4NG9DUkl1b29LRnR0VTlIcjFHWDRwZmdFQTJteDhER0J0OFRoRGdtWnZOdU15dndFNHA3Z3FEUkszMnJZM1JJWjk3bGpQN3MwQWltVHZLWFZHM2pLNW5lSDJDU25SOHh3cDRV0gG0AUFVX3lxTE5VTk45YlRuTFVnLVBYY2VpQXl0eFZZUXg4ZXNhSTZVb25LeGxHRVVZLWs0eW9BQXg5T2tBdWVnOGFyUkxTYkhjcnBXa1E1cXNoZ0R1cGctY3pUbzA0blVLNk1NOWlvUDJpMG5RWmFOWk9lam9YUDdrUWxWa2xPN0hwckUwUGV2Ym1QbTBGaEU4RmpTeUVvdk9QMmF2bXdSUDN5aTNIVGJ5Z2VMRF9kSXlZd1RiRw?oc=5",
+      "published": "2018-12-05T08:00:00+00:00",
+      "source": "Daily Record",
+      "description": "Former Celtic star Anthony Stokes reported to FIFA for quitting Tractor Sazi &nbsp;&nbsp; Daily Record"
+    },
+    {
+      "title": "Kilmarnock star Lee Erwin has begged Steve Clarke to allow him to join Tractor Sazi - The Scottish Sun",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYmp5Q29QbGNKTmVoN1d4M21zd0hHU1BDYWtUMHllRWxwbzlYMUlFRzJ3R2NaWHQ3NEFma3NFdkI4eTFhTjFjMFlZYlhIN3RWUlZveTNMZV9CYWpaN0tSVXU5d1dxeHVfN0pXeTBJbmxCSk56MHRvdG5ZTEQtS3k3aGFRNXJxRVgzTDdrRzIzYWVYbXBobW5UendiWkozdV9ndGRxTmF3?oc=5",
+      "published": "2018-08-11T07:00:00+00:00",
+      "source": "The Scottish Sun",
+      "description": "Kilmarnock star Lee Erwin has begged Steve Clarke to allow him to join Tractor Sazi &nbsp;&nbsp; The Scottish Sun"
     },
     {
       "title": "Ramin Rezaeian linked with Tractor Sazi - PersianFootball.com",
